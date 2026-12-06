@@ -33,3 +33,8 @@ Assessment menilai **perilaku komunikasi yang dapat diamati**, bukan kepribadian
 
 Gunakan [rubrik universal](rubric.qmd) untuk semua performance dan [indeks portfolio](../portfolio/index.qmd) untuk melihat status pencapaian mingguan.
 
+{{< include "../includes/uts-penilaian.md" >}}
+
+## UAS KIPP Triune Academic Commons
+
+[Lihat penilaian UAS](uas.qmd) untuk kontribusi individual, komunikasi dan TAIDA, review lintas tim, kualitas karya, refleksi, dan integritas AI.

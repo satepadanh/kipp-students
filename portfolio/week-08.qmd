@@ -1,8 +1,8 @@
 ﻿---
 title: "Portfolio Minggu 8 — UTS KIPP"
 week: 8
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "15/20"
 assessor_score: "—"
 description: "Makalah pra-UTS dan lima laporan kasus individual."
 categories: [Assessment, UTS]
@@ -28,11 +28,9 @@ Baca [instruksi UTS](../lk/lk-UTS/index.qmd), jalankan ZIP sesuai NIM, lalu isi 
 
 | Tahap | Template untuk diisi | Target sesuai ZIP | Status | Bukti/ID atau bagian yang masih kurang |
 |---|---|---|---|---|
-<<<<<<< HEAD
 | Pra-UTS | [paper.qmd](UTS/paper.qmd) | Kajian empat pertanyaan MBTI/PASK | Siap dinilai | Makalah kajian MBTI, komunikasi efektif, SWOT-like, dan PASK telah disusun. |
 | 1 | [hasil_1_18225041.qmd](UTS/hasil_1.qmd) | Diri; Azka/Budi | Siap dinilai | Laporan lengkap simulasi diri dan tokoh pembanding, termasuk evaluasi dan refleksi. |
 | 2a | [hasil_2a_18225041.qmd](UTS/hasil_2a.qmd) | Azka/Dimas | Siap dinilai | Laporan lengkap simulasi dengan Dimas, termasuk uji ulang dan refleksi. |
 | 2b | [hasil_2b_18225041.qmd](UTS/hasil_2b.qmd) | Azka/Cyntia | Siap dinilai | Laporan lengkap simulasi dengan Cyntia, termasuk uji ulang dan refleksi. |
 | 3a | [hasil_3a_18225041.qmd](UTS/hasil_3a.qmd) | Azka/Fajar | Siap dinilai | Laporan lengkap simulasi dengan Fajar, termasuk evaluasi ASK, SWOT, dan refleksi. |
-| 3b | [hasil_3b.qmd](UTS/hasil_3b.qmd) | Azka/Budi | Belum dimulai | Laporan lengkap simulasi dengan Budi, termasuk evaluasi ASK, SWOT, dan refleksi. |
-=======
+| 3b | [hasil_3b_18225041.qmd](UTS/hasil_3b_18225041.qmd) | Azka/Budi | Siap dinilai | Laporan lengkap simulasi dengan Budi, termasuk evaluasi ASK, SWOT, dan refleksi. |
