@@ -1219,6 +1219,72 @@
     ]
   },
   {
+    "objectID": "portfolio/week-14.html#communication-design",
+    "href": "portfolio/week-14.html#communication-design",
+    "title": "AI-Mediated Communication Design",
+    "section": "Communication design",
+    "text": "Communication design\nDalam pengerjaan portofolio KIPP, saya menggunakan AI untuk membantu memparafrasekan pengalaman pribadi agar dapat disampaikan secara terstruktur dan sesuai dengan kompetensi yang dinilai pada setiap minggu.\n\n\n\n\n\n\n\n\nPerson\nCharacter/role\nObjective dan state\n\n\n\n\nSaya\nMahasiswa dan pemilik pengalaman pribadi\nMemahami pengalaman sendiri dan menyampaikan refleksi dengan jelas; sedang menyusun portofolio\n\n\nDosen/penilai KIPP\nPembaca dan penilai portofolio\nMemahami evidence dan analisis kompetensi mahasiswa; respons penilai belum diketahui\n\n\nAI\nLanguage dan structuring assistant\nMembantu parafrase dan pengorganisasian cerita, tanpa mengambil alih authority mahasiswa atau penilai\n\n\n\n\n\n\n\n\n\n\n\nTugas\nAI role\nHuman responsibility\n\n\n\n\nMenggali pengalaman\nMengajukan pertanyaan pemantik dan membantu mengidentifikasi relevansi cerita\nMengingat dan menyampaikan pengalaman yang benar-benar terjadi\n\n\nMenata cerita\nMemparafrasekan dan menyusun draft sesuai format QMD\nMemeriksa apakah isi dan konteks tetap akurat\n\n\nAnalisis kompetensi\nMembantu menghubungkan pengalaman dengan konsep yang dipelajari\nMemahami, mengevaluasi, dan bertanggung jawab atas analisis akhir\n\n\nSelf-assessment\nMemberikan usulan skor berdasarkan evidence\nMeninjau kesesuaian skor dan evidence\n\n\nPenilaian resmi\nTidak digunakan\nAuthority tetap pada dosen/penilai KIPP",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#prompt-dan-output",
+    "href": "portfolio/week-14.html#prompt-dan-output",
+    "title": "AI-Mediated Communication Design",
+    "section": "Prompt dan output",
+    "text": "Prompt dan output\nInstruksi inti yang saya berikan kepada AI adalah:\n\n“Berdasarkan cerita pribadi yang kuberikan, buat paragraf yang cocok.”\n\nAI menghasilkan draft yang berisi cerita, tabel analisis, evidence, refleksi, dan usulan self-assessment. Saya membaca kembali hasilnya, menambahkan detail yang kurang, memberikan instruksi, serta mengoreksi atau menulis ulang bagian yang tidak sesuai.",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#human-revision",
+    "href": "portfolio/week-14.html#human-revision",
+    "title": "AI-Mediated Communication Design",
+    "section": "Human revision",
+    "text": "Human revision\n\n\n\n\n\n\n\n\nOutput atau tindakan AI\nInput/revisi saya\nAlasan\n\n\n\n\nAI mengusulkan pengisian ulang dan analisis Week 08\nSaya menjelaskan bahwa Week 08 sudah selesai dan dikumpulkan sehingga tidak perlu dikerjakan ulang\nMenjaga scope tugas berdasarkan kondisi aktual\n\n\nDraft Week 09 menjelaskan penggunaan analogi secara umum\nSaya mengingat dan menambahkan bahwa analogi yang digunakan adalah uang, seperti income yang masuk dan keluar\nMeningkatkan kekonkretan dan akurasi cerita\n\n\nAI mengusulkan beberapa pengalaman yang mungkin relevan\nSaya memilih pengalaman yang benar-benar saya alami dan menolak atau mengganti usulan yang tidak sesuai\nMencegah cerita fiktif menjadi evidence pribadi\n\n\nAI menghasilkan draft analisis dan parafrase\nSaya mengoreksi atau menulis ulang bagian yang dirasa kurang sesuai\nMempertahankan pemahaman dan ownership terhadap tugas",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#privacy-authority-risk-dan-alasan-membatasi-ai",
+    "href": "portfolio/week-14.html#privacy-authority-risk-dan-alasan-membatasi-ai",
+    "title": "AI-Mediated Communication Design",
+    "section": "Privacy, authority, risk, dan alasan membatasi AI",
+    "text": "Privacy, authority, risk, dan alasan membatasi AI\n\nCerita pribadi diberikan sebatas informasi yang relevan dengan tugas. Identitas teman dan penghuni kos tidak diperlukan untuk analisis dan dapat disampaikan secara anonim.\nJika screenshot percakapan atau dokumentasi dilampirkan, informasi pribadi yang tidak relevan perlu disamarkan.\nAI dapat melakukan kesalahan dalam mengenali konteks, membuat asumsi, maupun menafsirkan pengalaman. Oleh karena itu, draft perlu diperiksa dan disesuaikan dengan kejadian sebenarnya.\nAI tidak memiliki authority untuk menentukan kebenaran pengalaman pribadi atau memberikan nilai resmi atas tugas.\nSaya tidak menyerahkan seluruh tugas kepada AI karena portofolio membutuhkan pengalaman dan pemahaman pribadi. Input dan analisis saya tetap diperlukan agar saya dapat memahami materi serta mengevaluasi diri melalui pengalaman tersebut.\nEvidence penggunaan AI berupa percakapan selama penyusunan portofolio, termasuk koreksi dan penambahan informasi pada draft.",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#refleksi",
+    "href": "portfolio/week-14.html#refleksi",
+    "title": "AI-Mediated Communication Design",
+    "section": "Refleksi",
+    "text": "Refleksi\nPenggunaan AI membantu saya menyampaikan pengalaman secara lebih terstruktur. Namun, manfaat tersebut tidak menghilangkan kebutuhan untuk melakukan refleksi sendiri. Saya tetap bertanggung jawab atas cerita, penulisan dan pemahaman analisis, serta keputusan akhir mengenai isi portofolio.",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#self-assessment-1",
+    "href": "portfolio/week-14.html#self-assessment-1",
+    "title": "AI-Mediated Communication Design",
+    "section": "Self-assessment",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nEvidence singkat\n\n\n\n\nPerson & Character\n3\nPeran mahasiswa, AI, dan penilai dibedakan\n\n\nObjective & State\n3\nTujuan AI dibatasi pada penyusunan dan dukungan analisis\n\n\nRepertoire, Language & AI\n4\nPrompt, draft, revisi, dan batasan penggunaan AI dijelaskan\n\n\nResponse & Adaptation\n3\nMengoreksi scope dan menambahkan detail pengalaman\n\n\nAgreement, Action & Relationship\n3\nOwnership dan tanggung jawab atas hasil tetap pada mahasiswa\n\n\n\nTotal: 16/20 — Kompeten.",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
     "objectID": "portfolio/week-12.html",
     "href": "portfolio/week-12.html",
     "title": "Community Communication Challenge",
@@ -1318,6 +1384,61 @@
     ]
   },
   {
+    "objectID": "portfolio/week-12.html#community-map",
+    "href": "portfolio/week-12.html#community-map",
+    "title": "Community Communication Challenge",
+    "section": "Community map",
+    "text": "Community map\nDi kos saya sebelumnya, terdapat masalah terkait penggunaan fasilitas bersama. Salah satu penghuni sering meninggalkan bekas memasak di dapur, membawa tamu hingga larut malam, dan mengajak penghuni lain patungan membeli gas meskipun ia merupakan satu-satunya penghuni yang menggunakan kompor.\nSaya dan dua penghuni lain yang tinggal di lantai satu paling merasakan gangguan suara dari tamu. Kami pernah membicarakan masalah tersebut dan menyampaikan keluhan kepada pemilik kos serta penghuni yang bersangkutan.\n\n\n\n\n\n\n\n\n\nPerson\nFact/observasi\nStory/value\nPosition\n\n\n\n\nSaya dan dua penghuni lantai satu\nMengalami gangguan suara ketika tamu datang hingga larut malam\nKenyamanan dan waktu istirahat\nMenginginkan gangguan berkurang\n\n\nPenghuni lain\nTidak menggunakan kompor secara rutin, tetapi diminta patungan gas\nKeadilan pembagian biaya\nKeberatan terhadap patungan\n\n\nPenghuni yang bersangkutan\nMenggunakan dapur dan membawa tamu\nKebutuhan memasak dan bersosialisasi (interpretasi saya)\nMengusulkan patungan gas\n\n\nPemilik kos\nMenerima keluhan penghuni\nPengelolaan fasilitas bersama\nMemiliki authority atas aturan kos dan pengadaan fasilitas\n\n\nStaf kebersihan\nBertugas membersihkan area bersama\nBatas tanggung jawab pekerjaan\nTidak bertanggung jawab mencuci alat masak atau bekas makan pribadi\n\n\n\nStaf kebersihan bertugas menyapu dan mengepel lantai area bersama, mengelap kaca dan meja, serta memindahkan sampah dari tong sampah dalam ke luar. Membersihkan peralatan dan bekas makan penghuni bukan bagian dari tugasnya.",
+    "crumbs": [
+      "Beranda",
+      "Community Communication Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-12.html#tiga-frames-dan-lima-options",
+    "href": "portfolio/week-12.html#tiga-frames-dan-lima-options",
+    "title": "Community Communication Challenge",
+    "section": "Tiga frames dan lima options",
+    "text": "Tiga frames dan lima options\n\n\n\n\n\n\n\nFrame\nFokus\n\n\n\n\nKebersihan dan tanggung jawab\nPengguna dapur bertanggung jawab atas bekas pemakaiannya sendiri\n\n\nKenyamanan bersama\nKebebasan menerima tamu perlu mempertimbangkan waktu istirahat penghuni lain\n\n\nKeadilan biaya\nPembagian biaya fasilitas perlu mempertimbangkan penggunaan dan tanggung jawab pengelola kos\n\n\n\nLima opsi berikut terdiri atas tindakan yang benar-benar terjadi dan alternatif hasil refleksi. Saya tidak menyatakan bahwa seluruh opsi pernah dibahas oleh penghuni kos.\n\n\n\n\n\n\n\n\nOpsi\nTrade-off\nStatus\n\n\n\n\nMempertahankan jam malam dan mengurangi kunjungan larut malam\nTidak perlu perubahan aturan, tetapi membutuhkan kesadaran penghuni\nTerjadi\n\n\nBertemu dengan tamu di luar kos\nMengurangi gangguan di kos, tetapi membutuhkan tempat lain untuk bertemu\nTerjadi\n\n\nPengguna membersihkan alat masak dan sampahnya sendiri\nArea bersama lebih bersih tanpa menambah tugas staf\nPerilaku membaik\n\n\nPemilik kos menyediakan isi ulang gas\nPenghuni tidak perlu patungan langsung, tetapi membutuhkan biaya pengelola\nTerjadi\n\n\nMenetapkan tanggung jawab pengguna dapur dan mekanisme pengingat secara eksplisit\nAturan lebih jelas, tetapi perlu komunikasi dan pemantauan\nAlternatif refleksi",
+    "crumbs": [
+      "Beranda",
+      "Community Communication Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-12.html#deliberation-dan-safeguard",
+    "href": "portfolio/week-12.html#deliberation-dan-safeguard",
+    "title": "Community Communication Challenge",
+    "section": "Deliberation dan safeguard",
+    "text": "Deliberation dan safeguard\nSaya dan penghuni lain membicarakan ketidaknyamanan yang kami alami. Beberapa penghuni merasa keberatan terhadap permintaan patungan gas, seperti yang disampaikan dalam percakapan:\n\n“Yang pake gas dia doang. Kok nyuruh-nyuruh patungan.”\n\nKami menyampaikan keluhan kepada pemilik kos serta penghuni yang bersangkutan. Fokusnya adalah masalah penggunaan fasilitas bersama dan dampaknya terhadap penghuni lain.\nTidak ada perubahan pada jam malam kos. Namun, durasi kunjungan tamu menjadi lebih singkat atau penghuni tersebut memilih bertemu dengan teman-temannya di luar kos. Pemilik kos juga mengisi ulang gas, sehingga penghuni tidak perlu patungan melalui permintaan tersebut.\nTidak terdapat catatan voting atau agreement formal. Perubahan perilaku menunjukkan adanya perbaikan yang cukup untuk mengurangi gangguan, tetapi bukan berarti semua masalah telah hilang.\nSafeguard yang saya usulkan sebagai refleksi adalah menyampaikan keluhan berdasarkan perilaku dan dampaknya, bukan menyerang pribadi penghuni, serta tidak membebankan kegiatan mencuci alat pribadi kepada staf kebersihan.",
+    "crumbs": [
+      "Beranda",
+      "Community Communication Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-12.html#collective-action-evidence-dan-review-plan",
+    "href": "portfolio/week-12.html#collective-action-evidence-dan-review-plan",
+    "title": "Community Communication Challenge",
+    "section": "Collective action, evidence, dan review plan",
+    "text": "Collective action, evidence, dan review plan\n\nPenghuni menyampaikan keluhan kepada pemilik kos dan penghuni yang bersangkutan.\nPemilik kos mengisi ulang gas.\nPenghuni yang bersangkutan mulai mengurangi kunjungan tamu hingga larut malam atau bertemu di luar kos.\nKebersihan dapur membaik. Meskipun terkadang masih ada panci yang belum dicuci atau sampah yang belum dibuang, frekuensinya jauh berkurang dibandingkan sebelumnya.\n\nEvidence merupakan observasi dan ingatan pribadi. Tidak ada data frekuensi atau dokumentasi percakapan yang dilampirkan, sehingga saya tidak dapat mengukur perubahan secara kuantitatif.\nReview plan (usulan refleksi): memperhatikan apakah gangguan suara dan bekas memasak yang ditinggalkan tetap berkurang; jika kembali mengganggu, menyampaikan keluhan yang spesifik kepada penghuni terkait atau pemilik kos.\nAI digunakan untuk menyusun cerita dan mengidentifikasi frames, opsi alternatif, serta safeguard. AI tidak digunakan untuk membuat catatan kejadian yang tidak terjadi.",
+    "crumbs": [
+      "Beranda",
+      "Community Communication Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-12.html#self-assessment-1",
+    "href": "portfolio/week-12.html#self-assessment-1",
+    "title": "Community Communication Challenge",
+    "section": "Self-assessment",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nEvidence singkat\n\n\n\n\nPerson & Character\n3\nMengenali penghuni terdampak, penghuni terkait, pemilik, dan staf\n\n\nObjective & State\n3\nMembedakan observasi, kepentingan, dan posisi\n\n\nRepertoire, Language & AI\n3\nMengidentifikasi tiga frames dan lima opsi, termasuk alternatif refleksi\n\n\nResponse & Adaptation\n4\nKeluhan diikuti perubahan perilaku dan penyelesaian masalah gas\n\n\nAgreement, Action & Relationship\n3\nTindakan nyata terjadi, meski tidak ada agreement formal dan masalah belum sepenuhnya selesai\n\n\n\nTotal: 16/20 — Kompeten.",
+    "crumbs": [
+      "Beranda",
+      "Community Communication Challenge"
+    ]
+  },
+  {
     "objectID": "portfolio/week-10.html",
     "href": "portfolio/week-10.html",
     "title": "Action & Agreement Challenge",
@@ -1411,6 +1532,72 @@
     "title": "Action & Agreement Challenge",
     "section": "Self-assessment",
     "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "crumbs": [
+      "Beranda",
+      "Action & Agreement Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-10.html#desireaction-gap",
+    "href": "portfolio/week-10.html#desireaction-gap",
+    "title": "Action & Agreement Challenge",
+    "section": "Desire–action gap",
+    "text": "Desire–action gap\nSaya dan seorang teman berencana menonton film bersama. Kami berkuliah di kampus yang berbeda dan jarak antara kos kami cukup jauh. Meskipun sama-sama ingin bertemu, rencana tersebut belum dapat langsung dilaksanakan karena adanya kendala waktu, jarak, dan biaya transportasi.\n\n\n\n\n\n\n\n\nBarrier\nPerson dengan authority\nRespons\n\n\n\n\nKesibukan dan keterbatasan waktu saya\nSaya\nTidak dapat menginap di kos teman\n\n\nKesibukan dan keterbatasan waktu teman\nTeman\nTidak dapat menginap di kos saya\n\n\nBiaya transportasi menuju mal di tengah kota\nSaya\nMempertimbangkan kembali lokasi pertemuan\n\n\nPenentuan lokasi dan waktu menonton\nSaya dan teman\nMemerlukan kesepakatan bersama",
+    "crumbs": [
+      "Beranda",
+      "Action & Agreement Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-10.html#options-dan-trade-off",
+    "href": "portfolio/week-10.html#options-dan-trade-off",
+    "title": "Action & Agreement Challenge",
+    "section": "Options dan trade-off",
+    "text": "Options dan trade-off\nDiskusi dilakukan melalui telepon. Terdapat beberapa alternatif yang kami pertimbangkan sebelum mengambil keputusan.\n\n\n\n\n\n\n\n\nAlternatif\nBenefit\nTrade-off\n\n\n\n\nSaya menginap di kos teman dan menonton di bioskop dekat kosnya\nDapat menghabiskan waktu bersama di sekitar kos teman\nSaya memiliki kesibukan lain sehingga tidak dapat menginap\n\n\nTeman menginap di kos saya dan menonton di bioskop dekat kos saya\nLokasi lebih mudah dijangkau oleh saya\nTeman juga memiliki kesibukan lain sehingga tidak dapat menginap\n\n\nBertemu di mal di tengah kota\nTidak perlu menginap dan relatif lebih dekat dari kos teman\nSetelah dihitung, biaya transportasi terlalu tinggi bagi saya\n\n\nBertemu di mal yang berada kurang lebih di tengah antara kedua kos\nJarak lebih seimbang dan tidak perlu menginap\nKeduanya tetap perlu mengatur transportasi dan waktu luang\n\n\n\nSaya mengusulkan alternatif terakhir setelah mempertimbangkan biaya perjalanan. Teman saya menyetujuinya.",
+    "crumbs": [
+      "Beranda",
+      "Action & Agreement Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-10.html#agreement-eksplisit",
+    "href": "portfolio/week-10.html#agreement-eksplisit",
+    "title": "Action & Agreement Challenge",
+    "section": "Agreement eksplisit",
+    "text": "Agreement eksplisit\n\nScope: menonton film bersama di mal yang berada kurang lebih di tengah antara kedua kos.\nOwner: masing-masing bertanggung jawab atas perjalanan dari kosnya.\nWaktu: hari dan jam menonton ditentukan berdasarkan waktu luang kami berdua.\nEvidence keberhasilan: kami bertemu di lokasi yang disepakati dan menonton film bersama.\n\nTanggal dan jam spesifik tidak dicantumkan dalam refleksi ini.",
+    "crumbs": [
+      "Beranda",
+      "Action & Agreement Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-10.html#action-evidence-dan-adaptation",
+    "href": "portfolio/week-10.html#action-evidence-dan-adaptation",
+    "title": "Action & Agreement Challenge",
+    "section": "Action evidence dan adaptation",
+    "text": "Action evidence dan adaptation\nKetika menjalankan rencana, teman saya mengalami kendala dalam memesan transportasi. Saya kemudian membantu memesankan transportasi untuknya, dan teman saya membayar ongkos transportasi tersebut kepada saya.\nAdaptasi ini tidak mengubah tujuan utama maupun pembagian biaya yang menjadi tanggung jawab masing-masing. Pada akhirnya kami berhasil bertemu dan menonton film bersama.",
+    "crumbs": [
+      "Beranda",
+      "Action & Agreement Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-10.html#evidence-ai-dan-refleksi",
+    "href": "portfolio/week-10.html#evidence-ai-dan-refleksi",
+    "title": "Action & Agreement Challenge",
+    "section": "Evidence, AI, dan refleksi",
+    "text": "Evidence, AI, dan refleksi\n\nEvidence utama adalah pelaksanaan kegiatan menonton film bersama berdasarkan ingatan saya.\nDiskusi dilakukan melalui telepon dan tidak ada dokumentasi percakapan yang dilampirkan.\nAI digunakan untuk menyusun dan memparafrasekan cerita yang saya berikan.\nNext practice: membandingkan estimasi biaya transportasi sejak awal dan mempersiapkan alternatif jika terjadi kendala pemesanan.\n\nSaya belajar bahwa keinginan yang sama belum tentu menghasilkan tindakan apabila hambatan masing-masing belum dipertimbangkan. Kesepakatan yang feasible perlu memperhatikan kondisi kedua pihak dan tetap fleksibel saat muncul kendala baru.",
+    "crumbs": [
+      "Beranda",
+      "Action & Agreement Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-10.html#self-assessment-1",
+    "href": "portfolio/week-10.html#self-assessment-1",
+    "title": "Action & Agreement Challenge",
+    "section": "Self-assessment",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nEvidence singkat\n\n\n\n\nPerson & Character\n3\nMempertimbangkan kesibukan dan kondisi kedua pihak\n\n\nObjective & State\n3\nMengidentifikasi hambatan yang menghalangi rencana menonton\n\n\nRepertoire, Language & AI\n3\nMembahas beberapa alternatif beserta trade-off\n\n\nResponse & Adaptation\n4\nMengubah lokasi dan membantu mengatasi kendala transportasi\n\n\nAgreement, Action & Relationship\n3\nKesepakatan lokasi dan waktu berhasil dilaksanakan\n\n\n\nTotal: 16/20 — Kompeten.",
     "crumbs": [
       "Beranda",
       "Action & Agreement Challenge"
@@ -1543,6 +1730,61 @@
     "title": "Target–Attention Challenge",
     "section": "Self-assessment",
     "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "crumbs": [
+      "Beranda",
+      "Target–Attention Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-06.html#target-map",
+    "href": "portfolio/week-06.html#target-map",
+    "title": "Target–Attention Challenge",
+    "section": "Target map",
+    "text": "Target map\n\n\n\n\n\n\n\n\n\nPerson\nRelevance\nAuthority\nCurrent state\n\n\n\n\nSaya\nMelakukan pengujian dan perbaikan game\nDapat memperbaiki kode\nProblem aware\n\n\nAnggota kelompok yang mengerjakan bagian terkait\nBertanggung jawab atas bagian kode yang mengalami bug\nDapat memeriksa dan memperbaiki bagian terkait\nBelum terkonfirmasi\n\n\nAnggota kelompok lainnya\nTerdampak oleh kesiapan game menjelang deadline\nDapat membantu integrasi dan pengujian\nBelum diketahui\n\n\n\nDalam pengerjaan salah satu tugas besar mata kuliah, saya menemukan bahwa menu pause tidak muncul ketika game dijalankan dan fitur pause digunakan. Saya memilih anggota kelompok yang mengerjakan bagian terkait sebagai target utama karena ia mengetahui bagian kode tersebut dan dapat membantu mengonfirmasi masalah.",
+    "crumbs": [
+      "Beranda",
+      "Target–Attention Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-06.html#attention-pitch",
+    "href": "portfolio/week-06.html#attention-pitch",
+    "title": "Target–Attention Challenge",
+    "section": "Attention pitch",
+    "text": "Attention pitch\nSaya menyampaikan melalui chat bahwa menu pause tidak muncul sebagaimana mestinya. Saya menjelaskan masalah berdasarkan perilaku game saat diuji. Masalah tersebut relevan bagi anggota kelompok karena fitur pause merupakan bagian dari game yang perlu berfungsi sebelum pengumpulan tugas besar.",
+    "crumbs": [
+      "Beranda",
+      "Target–Attention Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-06.html#response-dan-state-assessment",
+    "href": "portfolio/week-06.html#response-dan-state-assessment",
+    "title": "Target–Attention Challenge",
+    "section": "Response dan state assessment",
+    "text": "Response dan state assessment\nAnggota kelompok tersebut menyetujui bahwa terdapat bug pada menu pause. Respons ini menunjukkan bahwa masalah telah mendapatkan perhatian dan diakui oleh target (state Attention).\nNamun, saat itu anggota tersebut sedang sibuk dengan demo tugas besar lain, sedangkan deadline tugas besar OOP sudah sangat dekat. Saya menyesuaikan tindakan dengan kondisi tersebut dan mengambil alih perbaikan bug agar pengerjaan game tidak terhambat. Setelah diperbaiki, menu pause berhasil muncul kembali.",
+    "crumbs": [
+      "Beranda",
+      "Target–Attention Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-06.html#evidence-dan-refleksi",
+    "href": "portfolio/week-06.html#evidence-dan-refleksi",
+    "title": "Target–Attention Challenge",
+    "section": "Evidence dan refleksi",
+    "text": "Evidence dan refleksi\n\nScreenshot chat mengenai penyampaian bug dan respons anggota kelompok tersedia.\nCommit GitHub terkait perbaikan bug tersedia sebagai bukti tindak lanjut. Kedua bukti tersebut belum dilampirkan pada halaman ini.\nPercakapan dirangkum berdasarkan ingatan, bukan ditulis sebagai transcript verbatim.\nAI digunakan untuk menyusun dan memparafrasekan cerita yang saya berikan.\nNext practice: menyampaikan bug beserta langkah reproduksi dan mendiskusikan pembagian tanggung jawab perbaikan sejak awal.",
+    "crumbs": [
+      "Beranda",
+      "Target–Attention Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-06.html#self-assessment-1",
+    "href": "portfolio/week-06.html#self-assessment-1",
+    "title": "Target–Attention Challenge",
+    "section": "Self-assessment",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nEvidence singkat\n\n\n\n\nPerson & Character\n3\nMemilih anggota kelompok yang bertanggung jawab atas bagian terkait\n\n\nObjective & State\n3\nTarget mengakui keberadaan bug\n\n\nRepertoire, Language & AI\n3\nMenyampaikan masalah melalui chat berdasarkan hasil pengujian\n\n\nResponse & Adaptation\n3\nMenyesuaikan tindakan dengan kesibukan anggota dan deadline\n\n\nAgreement, Action & Relationship\n3\nMasalah diakui dan perbaikan berhasil dilakukan\n\n\n\nTotal: 15/20 — Kompeten.",
     "crumbs": [
       "Beranda",
       "Target–Attention Challenge"
@@ -8184,6 +8426,61 @@
     ]
   },
   {
+    "objectID": "portfolio/week-07.html#attention-evidence-dan-solution-hypothesis",
+    "href": "portfolio/week-07.html#attention-evidence-dan-solution-hypothesis",
+    "title": "Problem–Solution Interest Pitch",
+    "section": "Attention evidence dan solution hypothesis",
+    "text": "Attention evidence dan solution hypothesis\nDalam pengerjaan salah satu tugas besar, terdapat banyak bagian game yang perlu dikerjakan oleh empat anggota kelompok. Beberapa package memiliki ketergantungan satu sama lain. Jika pembagian tugas dilakukan tanpa mempertimbangkan hubungan tersebut, anggota kelompok berpotensi harus menunggu bagian anggota lain selesai.\nSaya mengusulkan agar setiap anggota bertanggung jawab atas dua hingga tiga package yang saling berkaitan.\n\n\n\n\n\n\n\n\n\nProblem\nMechanism\nExpected benefit\nValue bagi target\n\n\n\n\nKetergantungan antar-package\nPackage yang saling berkaitan dikerjakan oleh satu anggota\nMengurangi kebutuhan menunggu pekerjaan anggota lain\nPengerjaan lebih mandiri\n\n\nBanyak bagian game yang perlu diselesaikan\nMembagi package menjadi empat kelompok pengerjaan\nPekerjaan dapat berjalan secara paralel\nWaktu pengerjaan lebih efisien",
+    "crumbs": [
+      "Beranda",
+      "Problem–Solution Interest Pitch"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-07.html#interest-pitch-dan-pembagian-tugas",
+    "href": "portfolio/week-07.html#interest-pitch-dan-pembagian-tugas",
+    "title": "Problem–Solution Interest Pitch",
+    "section": "Interest pitch dan pembagian tugas",
+    "text": "Interest pitch dan pembagian tugas\nSaya menjelaskan usulan tersebut kepada anggota kelompok melalui chat dengan alasan:\n\n“Biar ngga banyak bagian yang harus nunggu orang lain selesai.”\n\nUsulan tersebut diwujudkan menjadi empat bagian pengerjaan:\n\n\n\nBagian\nPackage\n\n\n\n\n1\ncore, utils, main\n\n\n2\nplayer, input, powerups\n\n\n3\nbomb, block, map\n\n\n4\nenemy, ui\n\n\n\nPembagian ini menjadi gambaran konkret mengenai cara solusi diterapkan dalam struktur proyek.",
+    "crumbs": [
+      "Beranda",
+      "Problem–Solution Interest Pitch"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-07.html#response-hidden-concern-dan-adaptation",
+    "href": "portfolio/week-07.html#response-hidden-concern-dan-adaptation",
+    "title": "Problem–Solution Interest Pitch",
+    "section": "Response, hidden concern, dan adaptation",
+    "text": "Response, hidden concern, dan adaptation\nAnggota kelompok menyetujui usulan tersebut. Respons ini menunjukkan bahwa mereka tidak hanya memahami masalah ketergantungan pekerjaan, tetapi juga menerima solusi yang ditawarkan (state Interest menuju Agreement).\nSelain pengelompokan package, terdapat pertimbangan mengenai keadilan dalam menentukan siapa yang memperoleh setiap bagian pengerjaan. Tidak ada keberatan spesifik yang saya ingat, tetapi kelompok akhirnya menggunakan spin wheel untuk menentukan pembagian tersebut secara acak agar adil.\nPembagian tugas yang telah disepakati kemudian benar-benar digunakan dalam pengerjaan game. Meskipun pengelompokan package bertujuan mengurangi ketergantungan, integrasi dan koordinasi antarbagian masih diperlukan.",
+    "crumbs": [
+      "Beranda",
+      "Problem–Solution Interest Pitch"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-07.html#evidence-ai-dan-refleksi",
+    "href": "portfolio/week-07.html#evidence-ai-dan-refleksi",
+    "title": "Problem–Solution Interest Pitch",
+    "section": "Evidence, AI, dan refleksi",
+    "text": "Evidence, AI, dan refleksi\n\nPercakapan mengenai usulan dan pembagian tugas dilakukan melalui chat. Bukti chat tersedia, tetapi belum dilampirkan.\nPembagian package diterapkan dalam pengerjaan tugas besar.\nAI digunakan untuk menyusun dan memparafrasekan cerita yang saya berikan.\nNext practice: selain mempertimbangkan hubungan antar-package, memperkirakan beban kerja setiap bagian dan menentukan interface antarbagian lebih awal.",
+    "crumbs": [
+      "Beranda",
+      "Problem–Solution Interest Pitch"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-07.html#self-assessment-1",
+    "href": "portfolio/week-07.html#self-assessment-1",
+    "title": "Problem–Solution Interest Pitch",
+    "section": "Self-assessment",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nEvidence singkat\n\n\n\n\nPerson & Character\n3\nMempertimbangkan kebutuhan anggota kelompok untuk bekerja secara mandiri\n\n\nObjective & State\n3\nMenghubungkan masalah ketergantungan dengan solusi yang diterima\n\n\nRepertoire, Language & AI\n3\nMenjelaskan manfaat secara sederhana dan memberikan pembagian konkret\n\n\nResponse & Adaptation\n3\nPembagian dilengkapi spin wheel untuk mempertimbangkan keadilan\n\n\nAgreement, Action & Relationship\n3\nSolusi disepakati dan diterapkan dalam pengerjaan\n\n\n\nTotal: 15/20 — Kompeten.",
+    "crumbs": [
+      "Beranda",
+      "Problem–Solution Interest Pitch"
+    ]
+  },
+  {
     "objectID": "portfolio/week-09.html",
     "href": "portfolio/week-09.html",
     "title": "Desire-State Communication",
@@ -8277,6 +8574,61 @@
     "title": "Desire-State Communication",
     "section": "Self-assessment",
     "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "crumbs": [
+      "Beranda",
+      "Desire-State Communication"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-09.html#current-dan-desired-state",
+    "href": "portfolio/week-09.html#current-dan-desired-state",
+    "title": "Desire-State Communication",
+    "section": "Current dan desired state",
+    "text": "Current dan desired state\nKetika SMP, saya pernah belajar bersama seorang teman untuk mempersiapkan kuis fisika mengenai listrik dinamis. Saat itu saya sudah memahami materi, sedangkan teman saya masih kesulitan memahaminya. Meskipun demikian, kami tetap belajar bersama.\n\n\n\n\n\n\n\nElemen\nKondisi target\n\n\n\n\nCurrent state\nTeman belum memahami materi listrik dinamis menjelang kuis\n\n\nDesired state\nMemahami konsep dan dapat mengerjakan latihan secara mandiri\n\n\nValue\nLebih siap menghadapi kuis dan tidak selalu bergantung pada bantuan orang lain\n\n\nRisk\nTeman mungkin hanya merasa paham saat mendengarkan penjelasan, tetapi belum dapat menerapkan konsep\n\n\nEvidence threshold\nTeman menyatakan sudah memahami materi dan dapat mengerjakan soal latihan sendiri\n\n\n\nDesired state dan value di atas merupakan interpretasi saya atas tujuan belajar bersama, bukan kutipan langsung dari teman.",
+    "crumbs": [
+      "Beranda",
+      "Desire-State Communication"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-09.html#featurebenefitvalueoutcome-chain",
+    "href": "portfolio/week-09.html#featurebenefitvalueoutcome-chain",
+    "title": "Desire-State Communication",
+    "section": "Feature–benefit–value–outcome chain",
+    "text": "Feature–benefit–value–outcome chain\nPenjelasan menggunakan analogi uang (pemasukan dan pengeluaran) → konsep arus listrik lebih mudah dibayangkan → teman memahami hubungan antara arus yang masuk dan keluar → mampu mengerjakan soal secara mandiri → lebih siap menghadapi kuis.\nSaya tidak dapat menyimpulkan bahwa metode ini pasti meningkatkan nilai kuis karena tidak memiliki data nilai sebagai pembanding.",
+    "crumbs": [
+      "Beranda",
+      "Desire-State Communication"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-09.html#percakapan-response-dan-adaptation",
+    "href": "portfolio/week-09.html#percakapan-response-dan-adaptation",
+    "title": "Desire-State Communication",
+    "section": "Percakapan, response, dan adaptation",
+    "text": "Percakapan, response, dan adaptation\nAwalnya saya menjelaskan materi secara langsung, tetapi teman saya masih belum memahami penjelasan tersebut. Saya kemudian mengubah cara menjelaskan dengan menggunakan analogi uang. Saya mengibaratkan arus yang masuk sebagai pemasukan uang (income) dan arus yang keluar sebagai pengeluaran uang. Dengan membayangkan jumlah uang yang masuk dan bagaimana uang tersebut dialokasikan, teman saya dapat lebih mudah memahami hubungan antara arus yang masuk dan keluar pada rangkaian listrik.\nSetelah mendapat penjelasan melalui analogi, teman saya memberikan respons:\n\n“Ohhhh!!! Paham!”\n\nRespons tersebut menunjukkan bahwa cara penjelasan yang disesuaikan membantunya mencapai pemahaman. Teman saya kemudian dapat mengerjakan soal latihan sendiri. Hal ini menjadi evidence bahwa pemahamannya tidak hanya berupa pengakuan secara lisan, tetapi juga terlihat dari kemampuannya menerapkan konsep.",
+    "crumbs": [
+      "Beranda",
+      "Desire-State Communication"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-09.html#risk-evidence-dan-refleksi",
+    "href": "portfolio/week-09.html#risk-evidence-dan-refleksi",
+    "title": "Desire-State Communication",
+    "section": "Risk, evidence, dan refleksi",
+    "text": "Risk, evidence, dan refleksi\n\nAnalogi dapat membantu menjelaskan konsep, tetapi tidak selalu menggambarkan seluruh sifat rangkaian listrik dengan tepat. Karena itu, pemahaman tetap perlu diuji melalui latihan soal.\nEvidence berupa respons teman dan kemampuannya mengerjakan soal secara mandiri berdasarkan ingatan saya.\nTidak ada dokumentasi yang dilampirkan karena kegiatan belajar dilakukan secara langsung saat SMP.\nAI digunakan untuk menyusun dan memparafrasekan cerita yang saya berikan, bukan membuat bukti atau nilai kuis.\nNext practice: menanyakan bagian yang belum dipahami secara spesifik dan meminta teman menjelaskan kembali konsep dengan bahasanya sendiri.",
+    "crumbs": [
+      "Beranda",
+      "Desire-State Communication"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-09.html#self-assessment-1",
+    "href": "portfolio/week-09.html#self-assessment-1",
+    "title": "Desire-State Communication",
+    "section": "Self-assessment",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nEvidence singkat\n\n\n\n\nPerson & Character\n3\nMempertimbangkan kesulitan dan kebutuhan belajar teman\n\n\nObjective & State\n3\nMengarahkan proses belajar menuju pemahaman dan kemandirian\n\n\nRepertoire, Language & AI\n3\nMenggunakan analogi agar konsep lebih mudah dipahami\n\n\nResponse & Adaptation\n3\nMengubah penjelasan setelah respons awal menunjukkan kebingungan\n\n\nAgreement, Action & Relationship\n3\nTeman melanjutkan latihan dan dapat mengerjakan soal sendiri\n\n\n\nTotal: 15/20 — Kompeten.",
     "crumbs": [
       "Beranda",
       "Desire-State Communication"
@@ -8382,6 +8734,61 @@
     ]
   },
   {
+    "objectID": "portfolio/week-11.html#stakeholder-dan-multi-state-map",
+    "href": "portfolio/week-11.html#stakeholder-dan-multi-state-map",
+    "title": "Multi-Person Negotiation Challenge",
+    "section": "Stakeholder dan multi-state map",
+    "text": "Stakeholder dan multi-state map\nDi kampus tempat saya berkuliah sebelumnya, saya pernah ikut berdiskusi dengan empat teman mengenai tempat makan siang. Saat itu saya baru saja mengajukan surat pengunduran diri dari kampus tersebut. Kami memiliki preferensi tempat makan yang berbeda.\n\n\n\n\n\n\n\n\n\n\nPerson\nPosition\nInterest/constraint\nAuthority\nState awal\n\n\n\n\nTeman 1\nKantin FISIP\nPilihan makanan lebih beragam\nMenentukan pilihan makan sendiri\nDesire terhadap FISIP\n\n\nTeman 2\nKantin FISIP\nPilihan makanan lebih beragam\nMenentukan pilihan makan sendiri\nDesire terhadap FISIP\n\n\nTeman 3\nMakan di kos\nPreferensi makan di kos; alasan spesifik tidak saya ingat\nMenentukan pilihan makan sendiri\nDesire terhadap kos\n\n\nTeman 4\nKantin fakultas kami\nLokasi lebih dekat\nMenentukan pilihan makan sendiri\nDesire terhadap kantin fakultas\n\n\nSaya\nKantin FISIP\nBelum pernah makan di kantin FISIP\nMenyampaikan preferensi dan ikut memutuskan\nDesire terhadap FISIP\n\n\n\nState awal merupakan interpretasi saya berdasarkan preferensi yang disampaikan. Tidak ada satu orang yang memiliki authority untuk memaksakan pilihan kepada seluruh kelompok.\nCommon ground: menentukan pilihan makan siang yang dapat diterima bersama, meskipun pertimbangan masing-masing orang berbeda.",
+    "crumbs": [
+      "Beranda",
+      "Multi-Person Negotiation Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-11.html#positioninterest-analysis-dan-negotiation-evidence",
+    "href": "portfolio/week-11.html#positioninterest-analysis-dan-negotiation-evidence",
+    "title": "Multi-Person Negotiation Challenge",
+    "section": "Position–interest analysis dan negotiation evidence",
+    "text": "Position–interest analysis dan negotiation evidence\nDua teman ingin makan di kantin FISIP karena pilihan makanannya lebih beragam, satu teman ingin makan di kos, sedangkan satu teman lainnya memilih kantin fakultas kami karena lebih dekat.\nSaya menyampaikan bahwa saya sama sekali belum pernah makan di kantin FISIP. Dalam konteks saya yang baru mengajukan surat pengunduran diri, hal itu memberikan pertimbangan tambahan untuk memilih kantin FISIP. Setelah saya menyampaikan hal tersebut, kami semua menyepakati pilihan kantin FISIP.",
+    "crumbs": [
+      "Beranda",
+      "Multi-Person Negotiation Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-11.html#options-trade-off-dan-agreement",
+    "href": "portfolio/week-11.html#options-trade-off-dan-agreement",
+    "title": "Multi-Person Negotiation Challenge",
+    "section": "Options, trade-off, dan agreement",
+    "text": "Options, trade-off, dan agreement\n\n\n\n\n\n\n\n\nOpsi\nBenefit\nTrade-off\n\n\n\n\nKantin FISIP\nPilihan makanan lebih beragam dan menjadi pengalaman baru bagi saya\nTidak memenuhi preferensi teman yang memilih lokasi lebih dekat atau ingin makan di kos\n\n\nKantin fakultas\nLebih dekat dan praktis\nTidak memberikan variasi atau pengalaman baru yang menjadi pertimbangan saya dan dua teman\n\n\nMakan di kos\nSesuai dengan preferensi salah satu teman\nTidak menjadi pilihan makan bersama yang disetujui kelompok\n\n\n\nKesepakatan akhir: kami makan siang bersama di kantin FISIP. Semua anggota menyetujui pilihan tersebut. Tidak ada specific disagreement yang saya ingat setelah keputusan dibuat.",
+    "crumbs": [
+      "Beranda",
+      "Multi-Person Negotiation Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-11.html#relationship-review-evidence-dan-ai",
+    "href": "portfolio/week-11.html#relationship-review-evidence-dan-ai",
+    "title": "Multi-Person Negotiation Challenge",
+    "section": "Relationship review, evidence, dan AI",
+    "text": "Relationship review, evidence, dan AI\n\nPercakapan tersebut dirangkum berdasarkan ingatan saya. Tidak ada dokumentasi percakapan yang dilampirkan.\nTindakan setelah kesepakatan adalah makan bersama di kantin FISIP.\nSaya melihat bahwa pertimbangan personal dapat membantu kelompok menemukan keputusan bersama, tetapi tetap penting untuk memastikan bahwa orang yang awalnya memiliki preferensi berbeda juga merasa nyaman dengan keputusan tersebut.\nAI digunakan untuk menyusun dan memparafrasekan cerita serta membantu mengorganisasi stakeholder map.\nNext practice: menanyakan lebih lanjut alasan setiap orang dan memastikan keputusan bersama tidak hanya mengikuti preferensi mayoritas.",
+    "crumbs": [
+      "Beranda",
+      "Multi-Person Negotiation Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-11.html#self-assessment-1",
+    "href": "portfolio/week-11.html#self-assessment-1",
+    "title": "Multi-Person Negotiation Challenge",
+    "section": "Self-assessment",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nEvidence singkat\n\n\n\n\nPerson & Character\n3\nMengidentifikasi preferensi dan pertimbangan beberapa teman\n\n\nObjective & State\n3\nMengenali perbedaan keinginan dan tujuan bersama\n\n\nRepertoire, Language & AI\n3\nMenyampaikan pertimbangan personal secara sederhana\n\n\nResponse & Adaptation\n3\nPertimbangan baru membantu mengarahkan keputusan kelompok\n\n\nAgreement, Action & Relationship\n3\nSeluruh anggota menyepakati lokasi dan makan bersama\n\n\n\nTotal: 15/20 — Kompeten.",
+    "crumbs": [
+      "Beranda",
+      "Multi-Person Negotiation Challenge"
+    ]
+  },
+  {
     "objectID": "portfolio/week-13.html",
     "href": "portfolio/week-13.html",
     "title": "Public Contribution Challenge",
@@ -8481,6 +8888,72 @@
     ]
   },
   {
+    "objectID": "portfolio/week-13.html#public-character-target-dan-objective",
+    "href": "portfolio/week-13.html#public-character-target-dan-objective",
+    "title": "Public Contribution Challenge",
+    "section": "Public character, target, dan objective",
+    "text": "Public character, target, dan objective\nPada semester sebelumnya, saya bersama kelompok melaksanakan kegiatan volunteer kepada masyarakat sebagai bagian dari tugas perkuliahan. Kami memilih untuk mengajar siswa SD kelas 3 dan 4 dengan tema Mari Menjadi Insinyur Cilik. Materi utama yang kami ajarkan adalah energi.\nSaya berperan sebagai mahasiswa volunteer yang ikut mengajar dan mendampingi praktik, bukan sebagai guru tetap atau ahli yang mewakili institusi. Tujuan kegiatan adalah mengenalkan prinsip sains secara sederhana dan memicu ketertarikan siswa terhadap sains dan belajar.\n\n\n\n\n\n\n\nState TAIDA\nPenerapan\n\n\n\n\nTarget\nSiswa SD kelas 3 dan 4\n\n\nAttention\nMengenalkan sains melalui mainan yang menarik bagi anak-anak\n\n\nInterest\nMengajak siswa memperhatikan demonstrasi dan penjelasan interaktif\n\n\nDesire\nMendorong keingintahuan untuk memahami cara kerja mainan\n\n\nAction\nSiswa mengikuti praktik dan menjawab pertanyaan saat kuis",
+    "crumbs": [
+      "Beranda",
+      "Public Contribution Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-13.html#public-artifact-dan-evidence",
+    "href": "portfolio/week-13.html#public-artifact-dan-evidence",
+    "title": "Public Contribution Challenge",
+    "section": "Public artifact dan evidence",
+    "text": "Public artifact dan evidence\nArtefak yang kami gunakan berupa materi edukasi interaktif serta kegiatan membuat mainan yang menerapkan prinsip energi.\n\n\n\n\n\n\n\nArtefak/praktik\nKonsep yang dapat dikenalkan\n\n\n\n\nMobil-mobilan dengan dinamo\nEnergi listrik dapat menghasilkan gerak\n\n\nKincir angin\nEnergi angin dapat menghasilkan gerakan\n\n\nPerahu\nEnergi dapat digunakan untuk menghasilkan gerakan\n\n\nJam yang bergerak dengan baterai\nEnergi dari baterai digunakan untuk mengoperasikan jam\n\n\n\nSebelum kegiatan, kelompok saya melakukan riset terhadap materi yang akan disampaikan dan menyiapkan analogi yang mudah dipahami anak-anak. Demonstrasi dan praktik membantu siswa melihat penerapan prinsip energi secara langsung. Saya turut menjelaskan materi dan mendampingi mereka ketika melakukan praktik.\nDokumentasi kegiatan tersedia, tetapi belum dilampirkan pada halaman ini. Referensi spesifik yang digunakan saat riset tidak dicantumkan dalam refleksi ini.",
+    "crumbs": [
+      "Beranda",
+      "Public Contribution Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-13.html#context-collapse-dan-reputation-check",
+    "href": "portfolio/week-13.html#context-collapse-dan-reputation-check",
+    "title": "Public Contribution Challenge",
+    "section": "Context-collapse dan reputation check",
+    "text": "Context-collapse dan reputation check\nDalam menyampaikan materi kepada siswa SD, kami perlu menyesuaikan bahasa dengan usia audiens tanpa mengubah prinsip sains yang mendasarinya. Analogi yang sederhana membantu siswa memahami materi, tetapi tetap perlu dibedakan dari penjelasan ilmiah yang lebih lengkap.\nKarena kegiatan melibatkan anak-anak, dokumentasi yang akan dibagikan secara lebih luas perlu mempertimbangkan privasi serta izin pihak yang berkepentingan. Kegiatan ini tidak dimaksudkan sebagai program resmi kurikulum sekolah, melainkan kontribusi edukasi mahasiswa.",
+    "crumbs": [
+      "Beranda",
+      "Public Contribution Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-13.html#response-dan-correction",
+    "href": "portfolio/week-13.html#response-dan-correction",
+    "title": "Public Contribution Challenge",
+    "section": "Response dan correction",
+    "text": "Response dan correction\nSiswa sangat antusias mengikuti materi dan praktik yang kami berikan. Mereka juga aktif menjawab pertanyaan pada sesi kuis. Respons tersebut menjadi indikator bahwa pendekatan interaktif berhasil menarik perhatian dan keterlibatan siswa.\nSaya tidak mengingat adanya materi yang perlu dikoreksi atau perubahan metode penjelasan selama kegiatan berlangsung. Antusiasme siswa merupakan evidence keterlibatan selama kegiatan, tetapi tidak cukup untuk menyimpulkan peningkatan pemahaman jangka panjang karena tidak ada data evaluasi lanjutan yang saya cantumkan.",
+    "crumbs": [
+      "Beranda",
+      "Public Contribution Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-13.html#refleksi-dan-ai",
+    "href": "portfolio/week-13.html#refleksi-dan-ai",
+    "title": "Public Contribution Challenge",
+    "section": "Refleksi dan AI",
+    "text": "Refleksi dan AI\n\nAI digunakan untuk menyusun dan memparafrasekan cerita yang saya berikan dalam portofolio.\nNext practice: menyiapkan pertanyaan pemahaman sebelum dan sesudah kegiatan untuk mengevaluasi perubahan pemahaman, selain mengamati antusiasme siswa.\nSaya belajar bahwa materi sains dapat dikomunikasikan dengan bahasa sederhana dan kegiatan praktis agar lebih mudah diterima oleh audiens anak-anak.",
+    "crumbs": [
+      "Beranda",
+      "Public Contribution Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-13.html#self-assessment-1",
+    "href": "portfolio/week-13.html#self-assessment-1",
+    "title": "Public Contribution Challenge",
+    "section": "Self-assessment",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nEvidence singkat\n\n\n\n\nPerson & Character\n3\nMenyesuaikan peran volunteer dan bahasa dengan usia siswa\n\n\nObjective & State\n3\nMendorong perhatian, ketertarikan, dan partisipasi terhadap sains\n\n\nRepertoire, Language & AI\n4\nMenggunakan riset, analogi, demonstrasi, praktik, dan kuis\n\n\nResponse & Adaptation\n2\nRespons siswa diamati, tetapi tidak ada perubahan metode yang tercatat\n\n\nAgreement, Action & Relationship\n3\nSiswa mengikuti praktik dan berpartisipasi dalam kuis\n\n\n\nTotal: 15/20 — Kompeten.",
+    "crumbs": [
+      "Beranda",
+      "Public Contribution Challenge"
+    ]
+  },
+  {
     "objectID": "portfolio/week-15.html",
     "href": "portfolio/week-15.html",
     "title": "Capstone Performance Portfolio",
@@ -8574,6 +9047,72 @@
     "title": "Capstone Performance Portfolio",
     "section": "Self-assessment",
     "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#person-character-dan-performance-plan",
+    "href": "portfolio/week-15.html#person-character-dan-performance-plan",
+    "title": "Capstone Performance Portfolio",
+    "section": "Person, character, dan performance plan",
+    "text": "Person, character, dan performance plan\nSaya menggunakan pengalaman pengerjaan salah satu tugas besar yang sudah disebutkan dalam file-file qmd sebelumnya sebagai refleksi akhir. Proyek ini dikerjakan oleh empat anggota kelompok dengan tanggung jawab yang berbeda. Dalam prosesnya, saya berkontribusi dalam mengusulkan pembagian package, mengerjakan bagian saya, serta membantu perbaikan masalah yang ditemukan saat pengujian.\n\n\n\n\n\n\n\n\n\nPerson\nCharacter/role\nObjective\nState awal\n\n\n\n\nSaya\nAnggota kelompok dan pengembang game\nMembantu kelompok menyelesaikan game dan mengurangi hambatan pengerjaan\nProblem aware\n\n\nAnggota kelompok yang mengerjakan package terkait\nPengembang bagian tertentu\nMenyelesaikan tanggung jawab sesuai pembagian tugas\nMemiliki keterbatasan waktu ketika mendekati deadline\n\n\nAnggota kelompok lainnya\nRekan pengembang\nMenyelesaikan dan mengintegrasikan game\nMemerlukan koordinasi dengan anggota lain\n\n\n\nState di atas merupakan pembacaan berdasarkan pengalaman, bukan hasil pengukuran terhadap masing-masing anggota.\nPerformance plan berikut merupakan rekonstruksi atas langkah yang dilakukan selama proyek, bukan rencana tertulis sebelum kegiatan:\n\nMengidentifikasi hubungan antar-package dan menyampaikan usulan pembagian pekerjaan.\nMendiskusikan usulan dengan anggota kelompok dan menentukan pembagian yang dapat diterima bersama.\nMenguji game dan menyampaikan masalah kepada anggota yang bertanggung jawab atas bagian terkait.\nMenyesuaikan tindakan berdasarkan respons, kesibukan anggota, dan deadline.\nMemastikan bahwa masalah yang diperbaiki berhasil teratasi.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#evidence-dan-decisive-adaptation",
+    "href": "portfolio/week-15.html#evidence-dan-decisive-adaptation",
+    "title": "Capstone Performance Portfolio",
+    "section": "Evidence dan decisive adaptation",
+    "text": "Evidence dan decisive adaptation\n\nPembagian pekerjaan\nPada awal pengerjaan proyek, saya mengusulkan agar setiap anggota mengerjakan dua hingga tiga package yang berkaitan. Alasan yang saya sampaikan adalah:\n\n“Biar ngga banyak bagian yang harus nunggu orang lain selesai.”\n\nAnggota kelompok menyetujui usulan tersebut. Package dikelompokkan menjadi empat bagian pengerjaan, kemudian anggota kelompok menentukan tanggung jawab masing-masing melalui spin wheel agar pembagiannya adil.\n\n\n\nBagian\nPackage\n\n\n\n\n1\ncore, utils, main\n\n\n2\nplayer, input, powerups\n\n\n3\nbomb, block, map\n\n\n4\nenemy, ui\n\n\n\n\n\nPenyampaian bug dan adaptasi\nMenjelang deadline, saya menemukan bug berupa menu pause yang tidak muncul. Saya menyampaikan masalah tersebut melalui chat kepada anggota kelompok yang mengerjakan bagian terkait. Anggota tersebut mengakui keberadaan bug, tetapi pada saat itu sedang sibuk dengan demo tugas besar lain.\nSaya menyesuaikan tindakan dengan kondisi tersebut. Alih-alih menunggu anggota tersebut menyelesaikan perbaikan, saya mengambil alih perbaikan bug karena deadline sudah sangat dekat. Setelah dilakukan perbaikan, menu pause berhasil muncul.\nIni merupakan decisive adaptation karena kondisi anggota kelompok memengaruhi tindakan yang saya ambil, bukan sekadar cara saya menyampaikan masalah.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#outcome-dan-relationship",
+    "href": "portfolio/week-15.html#outcome-dan-relationship",
+    "title": "Capstone Performance Portfolio",
+    "section": "Outcome dan relationship",
+    "text": "Outcome dan relationship\n\nAgreement: kelompok menyepakati pembagian package dan penggunaan spin wheel untuk menentukan tanggung jawab pengerjaan.\nAction: pembagian tugas tersebut digunakan dalam proses pengembangan game.\nAdaptation: saya membantu memperbaiki bug menu pause ketika anggota terkait memiliki kesibukan lain.\nOutcome: bug berhasil diperbaiki dan game dapat diselesaikan.\nRelationship: upaya penyelesaian masalah berfokus pada pekerjaan dan kondisi anggota, bukan pada menyalahkan pribadi. Saya tidak memiliki evaluasi khusus dari anggota lain mengenai kualitas hubungan setelah percakapan.\nTidak ada specific disagreement yang saya ingat terkait pembagian package maupun pengakuan bug.\n\nEvidence berupa chat pembagian tugas, chat mengenai bug, dan commit GitHub terkait perbaikan tersedia. Evidence tersebut belum dilampirkan pada halaman ini. Potongan percakapan ditulis berdasarkan ingatan, bukan transcript lengkap.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#observer-feedback-dan-replay",
+    "href": "portfolio/week-15.html#observer-feedback-dan-replay",
+    "title": "Capstone Performance Portfolio",
+    "section": "Observer feedback dan replay",
+    "text": "Observer feedback dan replay\nTidak ada observer feedback formal yang dicantumkan dalam refleksi ini. Oleh karena itu, evaluasi saya didasarkan pada respons anggota dan hasil tindakan yang dapat diceritakan.\nSebagai rencana perbaikan komunikasi, saya dapat menyampaikan bug dengan menyertakan langkah reproduksi dan kondisi yang diharapkan, lalu mengonfirmasi siapa yang dapat memperbaikinya sebelum mengambil keputusan. Ini merupakan usulan untuk komunikasi berikutnya, bukan percakapan yang telah terjadi.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#ai-critique-dan-reflection",
+    "href": "portfolio/week-15.html#ai-critique-dan-reflection",
+    "title": "Capstone Performance Portfolio",
+    "section": "AI critique dan reflection",
+    "text": "AI critique dan reflection\nAI membantu memparafrasekan pengalaman saya dan menghubungkannya dengan konsep KIPP. Saya tetap menentukan cerita berdasarkan pengalaman pribadi dan memeriksa apakah hasil AI sesuai dengan kejadian yang sebenarnya. AI tidak membuat bukti chat atau commit yang tidak tersedia.\nPembelajaran utama saya selama mengikuti KIPP adalah mengenali pola komunikasi yang lebih baik. Saya memahami bahwa komunikasi tidak hanya berkaitan dengan penyampaian pesan, tetapi juga pemahaman terhadap orang lain, respons, dan penyesuaian pendekatan agar tujuan bersama dapat dicapai.\nSaya belum dapat mengidentifikasi satu kelemahan komunikasi pribadi secara spesifik. Sebagai langkah pengembangan, saya ingin lebih terbiasa mengevaluasi cara saya berkomunikasi, memperjelas maksud dan tanggung jawab, serta memperhatikan respons orang lain sebelum menentukan tindakan. Saya berharap dapat berkomunikasi dengan lebih baik dalam kegiatan akademik maupun kehidupan sehari-hari.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#self-assessment-1",
+    "href": "portfolio/week-15.html#self-assessment-1",
+    "title": "Capstone Performance Portfolio",
+    "section": "Self-assessment",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nEvidence singkat\n\n\n\n\nPerson & Character\n3\nMempertimbangkan peran, tanggung jawab, dan kondisi anggota\n\n\nObjective & State\n3\nMengarahkan komunikasi pada penyelesaian proyek dan pengakuan masalah\n\n\nRepertoire, Language & AI\n3\nMenggunakan penjelasan sederhana, chat, dan AI dengan batas yang jelas\n\n\nResponse & Adaptation\n4\nMenyesuaikan tindakan ketika anggota tidak dapat menangani bug menjelang deadline\n\n\nAgreement, Action & Relationship\n3\nKesepakatan pembagian kerja diterapkan dan bug berhasil diperbaiki\n\n\n\nTotal: 16/20 — Kompeten.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
