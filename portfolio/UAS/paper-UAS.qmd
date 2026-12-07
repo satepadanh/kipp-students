@@ -1,0 +1,226 @@
+---
+title: "Fenomena Echo Chamber di Media Sosial dan Dampaknya Terhadap Kualitas Komunikasi Publik Generasi Z"
+subtitle: "Kajian Pustakan dalam Perspektif Komunikasi Interpersonal dan Publike (KIPP)"
+author: "Azka Fathiyya Haryadi — 18225041"
+lang: id
+status: "Siap dinilai"
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    number-sections: true
+---
+
+## Abstrak {.unnumbered}
+
+Media sosial memungkinkan masyarakat memperoleh informasi, menyampaikan pendapat, dan berpartisipasi dalam diskusi publik. Namun, personalisasi konten, kecenderungan individu memilih informasi yang sesuai dengan keyakinannya, serta interaksi dengan kelompok berpandangan serupa dapat membentuk *echo chamber*. Fenomena ini penting karena berpotensi membatasi keberagaman perspektif, memperkuat polarisasi, serta menghambat komunikasi yang terbuka. Kajian pustaka naratif digunakan terhadap empat artikel ilmiah yang membahas algoritma media sosial, pembentukan opini publik Generasi Z, dan polarisasi politik, dengan penekanan pada konteks Indonesia. Hasil sintesis menunjukkan bahwa *echo chamber* tidak semata-mata merupakan persoalan teknologi, tetapi juga terbentuk melalui perilaku individu dan dinamika kelompok. Permasalahan tersebut dianalisis menggunakan konsep Komunikasi Interpersonal dan Publik (KIPP), terutama PASK (*Perception, Attitude, Skill, Knowledge*), respons terhadap stimulus, komunikasi berpusat pada person, TAIDA, deliberasi komunitas, serta integrasi *Individual Intelligence*, *Collective Intelligence*, dan *Artificial Intelligence*. Strategi literasi digital, verifikasi informasi, dialog lintas perspektif, serta penggunaan AI yang bertanggung jawab bersifat konseptual dan belum diuji secara empiris. Komunikasi yang berkualitas tidak mengharuskan seluruh pihak memiliki pendapat yang sama, tetapi membutuhkan kesediaan mendengarkan, mengevaluasi bukti, dan menghargai perbedaan.
+
+**Kata kunci:** echo chamber, media sosial, generasi Z, polarisasi, literasi digital, KIPP
+
+## Pendahuluan
+
+### Latar Belakang
+
+Perkembangan media sosial telah mengubah cara masyarakat memperoleh informasi dan berkomunikasi. Pengguna tidak hanya menjadi penerima pesan, tetapi juga dapat memproduksi, menanggapi, dan menyebarkannya kepada audiens yang luas. Bagi Generasi Z, media sosial merupakan salah satu ruang untuk berinteraksi, membentuk identitas, dan memahami isu sosial maupun politik.
+
+Namun, banyaknya informasi yang tersedia tidak selalu berarti bahwa pengguna memperoleh perspektif yang beragam. Platform dapat mempersonalisasi konten berdasarkan aktivitas pengguna, sedangkan pengguna sendiri cenderung memilih informasi dan lingkungan sosial yang sesuai dengan minat serta pandangannya. Ketika kedua kecenderungan tersebut saling memperkuat, pengguna dapat berada dalam suatu ruang gema atau *echo chamber*.
+
+Kartika (2026) menunjukkan melalui tinjauan literaturnya bahwa pembentukan opini Generasi Z dipengaruhi oleh kecepatan distribusi informasi, bentuk konten platform, narasi aktor digital, dan predisposisi kognitif pengguna. Literasi digital, karakteristik platform, dan konteks isu turut memengaruhi hubungan tersebut. Artinya, persoalan tidak dapat dijelaskan hanya melalui pengaruh algoritma.
+
+Masalah ini penting dalam KIPP karena kualitas komunikasi bukan sekadar ditentukan oleh banyaknya informasi yang disampaikan. Komunikasi juga membutuhkan pemahaman terhadap person lain, kemampuan menilai stimulus, respons yang sesuai dengan konteks, dan kesempatan untuk melakukan klarifikasi. Ketika seseorang terus-menerus menerima pesan yang memperkuat pemikirannya, proses tersebut dapat terganggu: ia mungkin semakin yakin pada pandangannya tanpa memeriksa alternatif dan semakin sulit berkomunikasi dengan pihak yang berbeda.
+
+### Rumusan masalah
+
+1. Bagaimana *echo chamber* terbentuk dalam penggunaan media sosial?
+2. Bagaimana *echo chamber* memengaruhi pembentukan opini dan kualitas komunikasi interpersonal maupun publik Generasi Z?
+3. Bagaimana konsep KIPP dapat digunakan untuk memahami dan mengurangi dampak negatifnya?
+
+### Tujuan
+
+Makalah ini bertujuan menjelaskan mekanisme pembentukan *echo chamber*, menganalisis dampaknya terhadap komunikasi, dan merumuskan langkah yang dapat diterapkan oleh individu, komunitas, serta pengelola platform.
+
+## Metode dan Kedudukan Kerangka
+
+[isi]
+
+## Metode Kajian
+
+Makalah ini merupakan kajian pustaka naratif dan analisis konseptual. Empat artikel yang telah dipilih karena relevansinya terhadap topik dibaca dan dibandingkan berdasarkan mekanisme pembentukan *echo chamber*, dampak komunikasi, serta rekomendasi penanganan.
+
+| Sumber | Metode pada penelitian sumber | Fokus dan kontribusi |
+|---|---|---|
+| Kartika (2026) | Systematic literature review; 13 artikel dari 125 hasil identifikasi | Pembentukan opini Generasi Z, literasi digital, polarisasi dan disinformasi |
+| Soffi et al. (2025) | Netnografi komparatif dan analisis wacana kritis | Diskursus politik Generasi Z di Indonesia dan Thailand pada TikTok, Instagram, dan X |
+| Raza et al. (2025) | Studi kasus netnografi dan analisis tematik | Solidaritas internal dan polarisasi antarkelompok pada X dalam konteks Pemilu 2024 |
+| Amri dan Yandri (2025) | Kajian literatur dan analisis kebijakan | Algoritma media sosial dan implikasinya terhadap demokrasi digital Indonesia |
+
+Hasil penelitian sumber kemudian dihubungkan dengan kerangka KIPP berdasarkan materi dan kompetensi portofolio perkuliahan. Hubungan tersebut adalah interpretasi konseptual, bukan temuan empiris dari penelitian keempat artikel. Makalah ini tidak melakukan survei, wawancara, pengumpulan data media sosial, ataupun tinjauan sistematis baru.
+
+## Pembentukan echo chamber
+
+### Echo chamber, filter bubble, dan confirmation bias
+
+Istilah *echo chamber* dan *filter bubble* berkaitan, tetapi tidak sepenuhnya sama. Untuk kepentingan analisis, keduanya dibedakan melalui mekanisme dominannya.
+
+| Konsep | Pengertian operasional | Contoh ilustratif |
+|---|---|---|
+| Confirmation bias | Kecenderungan memberi perhatian atau bobot lebih besar pada informasi yang mendukung keyakinan awal | Menganggap berita yang menguntungkan posisi sendiri lebih meyakinkan tanpa memeriksa sumbernya |
+| Filter bubble | Penyempitan keragaman informasi akibat personalisasi dan penyaringan konten | Beranda lebih sering merekomendasikan satu sudut pandang setelah pengguna berinteraksi dengannya |
+| Echo chamber | Lingkungan komunikasi tempat pandangan serupa berulang kali diperkuat dan pandangan luar kurang dipertimbangkan atau kurang dipercaya | Komunitas daring membagikan narasi yang sama dan menolak kritik dari luar kelompok |
+
+Ketiganya dapat berinteraksi. Namun, mengikuti akun dengan minat yang sama tidak otomatis membuktikan adanya *echo chamber*. Yang menjadi perhatian adalah ketika keseragaman informasi disertai berkurangnya kesempatan atau kemauan untuk menguji keyakinan melalui bukti dan pandangan lain.
+
+### Mekanisme penguatan
+
+Soffi et al. (2025) menemukan bahwa bias kognitif, jaringan sosial yang homogen, dan personalisasi algoritmik berperan bersama dalam pembentukan ruang gema. Raza et al. (2025) juga menyoroti peran identitas kelompok dan penguatan narasi kolektif. Dengan demikian, pembentukan *echo chamber* dapat dipahami sebagai proses berulang:
+
+1. Pengguna memiliki minat, pengalaman, atau keyakinan awal.
+2. Pengguna memilih serta berinteraksi dengan konten dan akun tertentu.
+3. Sistem rekomendasi dapat memanfaatkan sinyal interaksi untuk memilih konten berikutnya.
+4. Paparan terhadap narasi serupa dan dukungan anggota kelompok dapat memperkuat keyakinan awal.
+5. Pengguna berpotensi semakin memilih informasi yang sejalan dan mengurangi keterbukaan terhadap sumber lain.
+
+> **Preferensi awal → interaksi selektif → personalisasi dan penguatan sosial → paparan berulang → preferensi semakin kuat.**
+
+Rangkaian tersebut merupakan sintesis konseptual, bukan klaim bahwa setiap platform selalu bekerja dengan mekanisme yang identik atau setiap pengguna akan mengalami polarisasi. Tanpa audit sistem rekomendasi atau eksperimen terkontrol, kontribusi kausal setiap faktor tidak dapat dipisahkan secara pasti.
+
+## Dampak terhadap kualitas komunikasi
+
+### Pembentukan opini dan penilaian informasi
+
+Pengulangan narasi yang serupa dapat membuat suatu pandangan tampak lebih umum atau lebih meyakinkan daripada yang sebenarnya. Pengguna juga dapat menganggap banyaknya dukungan sosial sebagai ukuran kebenaran, padahal popularitas bukan bukti bahwa suatu klaim akurat.
+
+Kartika (2026) menjelaskan bahwa ruang informasi yang homogen dapat memperbesar kerentanan terhadap disinformasi dan manipulasi opini. Literasi digital diperlukan bukan hanya untuk membedakan berita benar dan salah, melainkan juga untuk mengenali keterbatasan sumber informasi dan mempertanyakan asumsi sendiri.
+
+### Solidaritas internal dan polarisasi
+
+Echo chamber tidak selalu hanya menghasilkan dampak negatif. Kesamaan minat dan identitas dapat meningkatkan rasa memiliki serta solidaritas anggota komunitas. Akan tetapi, solidaritas tersebut menjadi problematis ketika perbedaan pandangan dianggap sebagai ancaman terhadap identitas kelompok.
+
+Raza et al. (2025), melalui kajian terhadap diskursus Pemilu 2024 di X, menggambarkan bagaimana narasi dan simbol politik dapat menjadi perekat kelompok, sekaligus memperkuat sentimen negatif terhadap kelompok lain. Respons yang berbeda terhadap isu politik yang sama memperlihatkan bahwa anggota komunitas dapat menafsirkan informasi dengan kerangka yang berbeda.
+
+Perbedaan pendapat merupakan bagian yang wajar dalam masyarakat. Masalah yang lebih serius muncul ketika ketidaksetujuan terhadap suatu gagasan berubah menjadi penolakan terhadap orang yang menyampaikan gagasan tersebut. Akibatnya, percakapan dapat bergeser dari pengujian argumen menjadi pembelaan identitas.
+
+### Kualitas ruang publik
+
+Media sosial dapat meningkatkan kesempatan berpartisipasi dalam diskusi publik. Namun, kesempatan untuk berbicara tidak selalu menghasilkan deliberasi yang berkualitas. Ketika diskusi terfragmentasi, masing-masing kelompok dapat menggunakan informasi dan interpretasi yang berbeda sehingga sulit menemukan dasar bersama.
+
+Kajian Amri dan Yandri (2025) menghubungkan personalisasi algoritmik dengan potensi penyempitan dialog dan penurunan kualitas demokrasi digital. Sementara itu, Soffi et al. (2025) menunjukkan pentingnya konteks sosial-politik dalam studi perbandingan Indonesia–Thailand. Temuan tersebut mengindikasikan bahwa perbaikan komunikasi publik memerlukan perubahan pada tingkat individu sekaligus struktur platform.
+
+## Analisis berdasarkan konsep KIPP
+
+### PASK dan respons terhadap stimulus
+
+Dalam KIPP, PASK dapat digunakan sebagai kerangka refleksi untuk memahami bagaimana individu menafsirkan stimulus dan menentukan responsnya. Sebuah unggahan media sosial dapat memicu respons yang berbeda berdasarkan persepsi, sikap, keterampilan, dan pengetahuan penerimanya.
+
+| Dimensi PASK | Tantangan dalam echo chamber | Pengembangan kompetensi |
+|---|---|---|
+| Perception (persepsi) | Menganggap pandangan dominan di beranda mewakili seluruh masyarakat | Menyadari bahwa informasi di beranda telah terseleksi dan memahami konteks pesan |
+| Attitude (sikap) | Menganggap pihak yang berbeda pasti salah atau berniat buruk | Bersikap terbuka, rendah hati, dan menghormati person lain |
+| Skill (keterampilan) | Langsung membalas atau membagikan konten tanpa klarifikasi | Berlatih verifikasi, menyusun pertanyaan terbuka, mendengarkan, dan merangkum pendapat |
+| Knowledge (pengetahuan) | Tidak memahami cara personalisasi bekerja atau batas suatu evidence | Memahami algoritma rekomendasi, bias kognitif, sumber informasi, serta perbedaan klaim dan bukti |
+
+Sebagai ilustrasi, seorang mahasiswa menemukan unggahan yang bertentangan dengan pandangannya. Respons refleks dapat berupa reaksi spontan, sedangkan respons reaktif dapat berupa balasan yang menyerang karena merasa pandangannya terancam. Respons yang lebih responsif mencakup memeriksa isi, konteks dan sumber unggahan. Pendekatan apresiatif dapat diwujudkan dengan mengakui kekhawatiran yang mendasari pendapat lawan bicara tanpa harus menyetujui klaim yang salah.
+
+PASK tidak digunakan untuk mendiagnosis kepribadian pengguna. Kerangka ini membantu mengidentifikasi kompetensi yang dapat dilatih sebelum seseorang memberikan respons.
+
+### Komunikasi interpersonal yang berpusat pada person
+
+KIPP menekankan pentingnya memahami person, character, objective, state, response, dan adaptation. Dalam ruang gema, seseorang dapat memperlakukan pihak lain sebagai representasi kelompok yang ditentangnya, bukan sebagai individu yang memiliki pengalaman, perhatian, dan kebutuhan berbeda.
+
+Contohnya, ketika seorang teman membagikan informasi yang belum terverifikasi, tujuan komunikasi tidak harus langsung mengalahkan argumennya. Pendekatan yang lebih konstruktif dapat dimulai dengan menanyakan sumber informasi, memahami alasan ia menganggapnya penting, dan menawarkan pemeriksaan bersama.
+
+| Elemen komunikasi | Penerapan |
+|---|---|
+| Person dan character | Menempatkan diri sebagai teman diskusi, bukan hakim atas identitas lawan bicara |
+| Objective | Memahami alasan suatu klaim dan memeriksa bukti bersama |
+| State | Membedakan apakah lawan bicara belum menyadari masalah, tertarik memeriksa, atau masih ragu |
+| Repertoire dan language | Menggunakan pertanyaan terbuka, klarifikasi, dan parafrase tanpa merendahkan |
+| Response dan adaptation | Menyesuaikan pendekatan ketika muncul keberatan atau informasi baru |
+| Agreement dan relationship | Menyepakati langkah verifikasi, menjaga hubungan, serta mencatat ketidaksetujuan yang masih ada |
+
+Tujuannya bukan mencegah perbedaan pendapat, tetapi menciptakan kondisi agar perbedaan dapat dibicarakan tanpa menghilangkan martabat masing-masing pihak.
+
+### TAIDA sebagai strategi komunikasi literasi digital
+
+TAIDA mencakup *Target, Attention, Interest, Desire,* dan *Action*. Kerangka ini dapat diterapkan dalam rancangan komunikasi untuk meningkatkan kesadaran mahasiswa mengenai ruang gema.
+
+| Tahap | Tujuan | Contoh pendekatan |
+|---|---|---|
+| Target | Mengenali kebutuhan audiens | Mahasiswa yang aktif memperoleh informasi melalui media sosial |
+| Attention | Membantu audiens menyadari persoalan | Menunjukkan bahwa dua orang dapat menerima rekomendasi informasi berbeda mengenai isu yang sama |
+| Interest | Menghubungkan persoalan dengan solusi | Mendemonstrasikan cara memeriksa sumber primer dan membandingkan konteks berita |
+| Desire | Menghubungkan solusi dengan manfaat bagi audiens | Membantu mahasiswa melihat manfaat memperoleh informasi yang lebih beragam dan membentuk opini secara mandiri |
+| Action | Menghasilkan tindakan yang dapat diperiksa | Menyepakati pemeriksaan klaim melalui sumber independen sebelum membagikannya |
+
+TAIDA bukan teknik memaksa seseorang menyetujui suatu pandangan. Penerapannya dalam konteks ini harus memberi ruang bagi audiens untuk bertanya, mengoreksi pesan, atau menolak usulan. Keberhasilan tidak cukup diukur dari jumlah likes atau persetujuan, tetapi dari tindakan dan kualitas penilaian informasi.
+
+### Komunikasi komunitas dan publik
+
+Dalam komunitas, KIPP membedakan fakta, cerita, nilai, dan posisi. Pemisahan tersebut penting ketika suatu isu memicu konflik. Seseorang dapat memiliki pengalaman yang nyata dan nilai yang dapat dipahami, meskipun klaim faktual atau solusi yang diajukan masih perlu diperiksa.
+
+Sebagai contoh ilustratif, organisasi mahasiswa mendiskusikan informasi kontroversial yang beredar dalam grup. Alih-alih langsung melakukan voting mengenai siapa yang benar, fasilitator dapat memberikan waktu yang setara untuk menyampaikan pendapat, meminta sumber yang dapat diperiksa, merangkum bagian yang disetujui, dan mencatat perbedaan yang belum terselesaikan. Kesepakatan yang cukup (*sufficient agreement*) dapat berupa komitmen untuk tidak menyebarkan klaim yang belum terverifikasi, tanpa mengharuskan semua anggota memiliki posisi politik yang sama.
+
+Dalam komunikasi publik, sebuah informasi juga dapat dibaca oleh audiens yang berbeda dari sasaran awal (*context collapse*). Oleh karena itu, unggahan perlu menyertakan konteks dan sumber yang memadai, membedakan fakta dari interpretasi, serta dikoreksi secara terbuka jika terdapat kesalahan. Perlindungan privasi dan penghindaran serangan pribadi membantu mempertahankan reputasi serta kualitas ruang diskusi.
+
+### Peran II, CI, dan AI
+
+| Komponen | Peran dalam mengurangi echo chamber | Risiko dan batasan |
+|---|---|---|
+| Individual Intelligence (II) | Memeriksa sumber, menyadari bias pribadi, dan membentuk penilaian mandiri | Individu dapat memiliki pengetahuan yang terbatas atau menolak informasi yang tidak sesuai keyakinannya |
+| Collective Intelligence (CI) | Membandingkan perspektif dan melakukan pemeriksaan bersama melalui diskusi atau peer review | Kelompok dapat memperkuat kesalahan jika anggotanya homogen dan kritik tidak diterima |
+| Artificial Intelligence (AI) | Membantu merangkum argumen, mengidentifikasi asumsi, atau merumuskan pertanyaan pembanding | AI dapat menghasilkan kesalahan, bias, atau mengulang framing yang terdapat dalam prompt |
+
+AI generatif dapat digunakan sebagai alat bantu memperluas ruang pertanyaan, misalnya dengan meminta daftar asumsi dan counterargument yang mungkin terlewat. Namun, jawaban AI tidak boleh menjadi pengganti sumber primer atau penilaian manusia. Selain itu, meminta AI hanya untuk mendukung posisi awal berisiko menciptakan pola penguatan keyakinan yang menyerupai ruang gema.
+
+II, CI, dan AI perlu saling melengkapi. Individu memiliki tanggung jawab untuk menilai hasil, komunitas menyediakan kesempatan koreksi dan perspektif berbeda, sedangkan AI membantu proses analisis dengan batas yang jelas.
+
+## Usulan solusi dan evaluasi
+
+Upaya mengurangi dampak echo chamber tidak dapat dibebankan sepenuhnya kepada pengguna. Literatur yang dibahas juga menekankan perlunya transparansi dan tata kelola platform. Berikut strategi yang diusulkan berdasarkan sintesis literatur dan konsep KIPP.
+
+| Tingkat | Tindakan yang diusulkan | Indikator evaluasi |
+|---|---|---|
+| Individu | Membandingkan sumber independen, memeriksa sumber primer, dan menunda penyebaran klaim yang belum terverifikasi | Mampu menjelaskan asal informasi, bukti, dan batas klaim |
+| Komunitas | Menyelenggarakan diskusi terarah lintas pandangan dengan aturan menghargai person dan mencatat dissent | Peserta dapat merangkum posisi berbeda secara akurat; koreksi dan kesepakatan dicatat |
+| Institusi pendidikan | Mengintegrasikan latihan literasi digital, PASK, TAIDA, dan evaluasi AI dalam pembelajaran | Perubahan kualitas penilaian melalui latihan kasus sebelum dan sesudah pembelajaran |
+| Platform dan pengelola kebijakan | Menyediakan kendali rekomendasi yang lebih transparan, akses koreksi, serta mempertimbangkan keragaman sumber | Pengguna memahami pilihan rekomendasi dan dapat mengakses perspektif yang relevan secara lebih beragam |
+
+Keragaman sumber tidak berarti semua klaim sama kredibelnya. Informasi yang tidak didukung bukti, pelecehan, dan manipulasi tidak perlu diberi bobot yang sama dengan sumber yang dapat diperiksa. Pengguna juga tidak wajib berinteraksi dengan konten yang membahayakan atau menyerang dirinya.
+
+Sebagai rancangan latihan KIPP yang dapat diuji dalam kelompok mahasiswa, fasilitator dapat memilih satu isu publik dan menyediakan dua sumber yang berbeda perspektif. Peserta diminta membedakan fakta, interpretasi, dan nilai; merangkum posisi yang berbeda secara adil; lalu menulis respons yang menyebut bukti dan keterbatasannya. Setelah peer review, peserta merevisi responsnya. Evaluasi dilakukan berdasarkan kualitas sumber, ketepatan parafrase, alasan perubahan, dan apakah peserta mampu mempertahankan hubungan tanpa mengabaikan ketidaksetujuan.
+
+Rancangan ini merupakan usulan, bukan kegiatan yang telah dilaksanakan. Efektivitasnya perlu dinilai melalui uji yang terdokumentasi, bukan diasumsikan berdasarkan partisipasi saja.
+
+## Diskusi dan keterbatasan
+
+Keempat sumber yang dikaji memberikan penjelasan yang saling melengkapi tentang pengaruh algoritma dan perilaku sosial terhadap ruang publik digital. Namun, metode dan ruang lingkupnya berbeda. Dua studi netnografi terutama membahas diskursus politik dalam konteks tertentu, sedangkan dua kajian literatur menyintesis penelitian yang telah ada. Karena itu, hasilnya tidak dapat digunakan untuk menyimpulkan bahwa semua pengguna Generasi Z mengalami echo chamber dengan intensitas yang sama. Tidak terdapat pengukuran khusus dalam makalah ini mengenai seberapa besar algoritma menyebabkan polarisasi dibandingkan faktor individu dan kelompok.
+
+Pemilihan empat artikel juga bukan hasil pencarian sistematis menyeluruh. Kerangka KIPP digunakan sebagai alat analisis dan rancangan pendidikan komunikasi, bukan intervensi yang telah terbukti menghilangkan echo chamber. Pengujian lanjutan dapat menggunakan observasi pola diskusi, pengukuran kemampuan mengevaluasi sumber, dan penilaian kualitas respons sebelum serta sesudah latihan.
+
+Solusi yang diusulkan tidak bertujuan meniadakan komunitas yang memiliki kesamaan minat atau pandangan. Komunitas dapat memberikan dukungan sosial yang bermanfaat. Fokusnya adalah mempertahankan kesempatan untuk menguji keyakinan, menerima koreksi, dan berkomunikasi secara terbuka dengan pihak lain.
+
+## Kesimpulan
+
+Echo chamber merupakan permasalahan penting karena membatasi peluang individu memperoleh perspektif yang beragam dan dapat memperkuat polarisasi dalam komunikasi publik. Fenomena tersebut terbentuk melalui interaksi antara bias kognitif, pilihan jaringan sosial, penguatan identitas kelompok, dan personalisasi media sosial. Pada konteks Generasi Z, kualitas pembentukan opini menjadi persoalan yang berkaitan dengan literasi digital dan kemampuan berkomunikasi, bukan hanya akses terhadap teknologi.
+
+Konsep KIPP menyediakan pendekatan untuk memahami serta merespons permasalahan tersebut. PASK membantu individu mengevaluasi cara menafsirkan informasi; komunikasi berpusat pada person membantu dialog lintas pandangan; TAIDA mendukung perubahan kesadaran menuju tindakan konkret; dan II, CI, serta AI dapat digunakan secara komplementer dengan pengawasan manusia. Pada tingkat masyarakat, literasi digital juga perlu didukung oleh pengelolaan platform yang bertanggung jawab.
+
+Pada akhirnya, keberhasilan komunikasi tidak terletak pada hilangnya seluruh perbedaan. Komunikasi yang sehat memungkinkan seseorang mempertahankan pendapat dengan alasan yang dapat diperiksa, mendengarkan perspektif lain, mengakui keterbatasan, dan mengubah pandangan apabila memperoleh bukti yang lebih kuat.
+
+## Deklarasi penggunaan AI {.unnumbered}
+
+ChatGPT digunakan untuk membantu menyusun struktur, menyintesis empat referensi yang dipilih, dan merumuskan hubungan konseptual dengan materi KIPP. Naskah ini merupakan draft kajian yang perlu ditinjau kembali oleh penulis terhadap referensi asli dan materi kelas sebelum diserahkan. Tidak ada data responden, hasil pengujian, atau kutipan wawancara yang dibuat untuk makalah ini.
+
+## Daftar pustaka {.unnumbered}
+
+Amri, Y., & Yandri, L. I. (2025). Algoritma media sosial dan polarisasi politik dalam demokrasi digital di Indonesia. *Jurnal Suara Politik, 4*(2), 78–84. https://doi.org/10.31869/jsp.v4i2.7608
+
+Kartika, N. D. (2026). Peran media sosial terhadap pembentukan opini publik Generasi Z: Systematic literature review tentang literasi digital, polarisasi, dan disinformasi. *Al-Zayn: Jurnal Ilmu Sosial & Hukum, 4*(3), 3492–3505. https://doi.org/10.61104/alz.v4i3.5891
+
+Raza, A. M., Aulia, N., & Sopian. (2025). The echo chamber effect: Analisis sosiologis peran algoritma media sosial dalam pembentukan solidaritas dan polarisasi kelompok di Indonesia. *Jurnal Bincang Komunikasi, 3*(1), 39–52. https://garuda.kemdiktisaintek.go.id/documents/detail/5330111
+
+Soffi, D. A., Widowati, & Chaubah, M. A. L. (2025). The echo chamber phenomenon in digital public space: Political discourse among Generation Z on social media (a comparative study of Indonesia-Thailand). *Jurnal Analisa Sosiologi, 14*(4), 781–800. https://doi.org/10.20961/jas.v14i4.117071
+
+**Materi perkuliahan:** Template dan contoh portofolio KIPP Minggu 6–7 dan 9–15 (TAIDA, negosiasi, komunikasi komunitas dan publik, serta AI-mediated communication); makalah pra-UTS mengenai PASK; dan kerangka II–CI–AI dari UAS KIPP Triune Academic Commons. Repository portofolio perkuliahan: https://github.com/satepadanh/kipp-students.
+
+*Catatan bibliografis:* Nomor terbitan Amri dan Yandri mengikuti metadata laman jurnal (4(2)); metadata Raza et al. mengikuti indeks GARUDA (3(1), 2025), karena header pada PDF yang tersedia tidak konsisten dengan metadata tersebut.

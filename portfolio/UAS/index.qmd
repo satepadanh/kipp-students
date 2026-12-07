@@ -13,6 +13,13 @@ Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di re
 - [Showcase dan Hasil](03-showcase.qmd)
 - [Refleksi Individual](04-refleksi-individual.qmd)
 
+## Tugas Individu Tambahan
+
+**Topik: Echo Chamber di Media Sosial**
+
+- [Makalah Individu](paper-UAS.qmd)
+- [Slide Presentasi](slide-UAS.qmd)
+
 ## Pemeriksaan submisi
 
 - [ ] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
