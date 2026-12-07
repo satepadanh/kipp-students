@@ -1,8 +1,8 @@
 ---
 title: "Desire-State Communication"
 week: 9
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "15/20"
 assessor_score: "—"
 description: "Current state, desired state, value, evidence, dan risk."
 categories: [TAIDA, Desire]
@@ -23,3 +23,53 @@ Membangun desired state bersama target dan menghubungkannya dengan solution seca
 :::
 
 {{< include ../includes/evidence-template.md >}}
+
+## Current dan desired state
+
+Ketika SMP, saya pernah belajar bersama seorang teman untuk mempersiapkan kuis fisika mengenai listrik dinamis. Saat itu saya sudah memahami materi, sedangkan teman saya masih kesulitan memahaminya. Meskipun demikian, kami tetap belajar bersama.
+
+| Elemen | Kondisi target |
+|---|---|
+| Current state | Teman belum memahami materi listrik dinamis menjelang kuis |
+| Desired state | Memahami konsep dan dapat mengerjakan latihan secara mandiri |
+| Value | Lebih siap menghadapi kuis dan tidak selalu bergantung pada bantuan orang lain |
+| Risk | Teman mungkin hanya merasa paham saat mendengarkan penjelasan, tetapi belum dapat menerapkan konsep |
+| Evidence threshold | Teman menyatakan sudah memahami materi dan dapat mengerjakan soal latihan sendiri |
+
+Desired state dan value di atas merupakan interpretasi saya atas tujuan belajar bersama, bukan kutipan langsung dari teman.
+
+## Feature–benefit–value–outcome chain
+
+Penjelasan menggunakan analogi uang (pemasukan dan pengeluaran) → konsep arus listrik lebih mudah dibayangkan → teman memahami hubungan antara arus yang masuk dan keluar → mampu mengerjakan soal secara mandiri → lebih siap menghadapi kuis.
+
+Saya tidak dapat menyimpulkan bahwa metode ini pasti meningkatkan nilai kuis karena tidak memiliki data nilai sebagai pembanding.
+
+## Percakapan, response, dan adaptation
+
+Awalnya saya menjelaskan materi secara langsung, tetapi teman saya masih belum memahami penjelasan tersebut. Saya kemudian mengubah cara menjelaskan dengan menggunakan analogi uang. Saya mengibaratkan arus yang masuk sebagai pemasukan uang (income) dan arus yang keluar sebagai pengeluaran uang. Dengan membayangkan jumlah uang yang masuk dan bagaimana uang tersebut dialokasikan, teman saya dapat lebih mudah memahami hubungan antara arus yang masuk dan keluar pada rangkaian listrik.
+
+Setelah mendapat penjelasan melalui analogi, teman saya memberikan respons:
+
+> “Ohhhh!!! Paham!”
+
+Respons tersebut menunjukkan bahwa cara penjelasan yang disesuaikan membantunya mencapai pemahaman. Teman saya kemudian dapat mengerjakan soal latihan sendiri. Hal ini menjadi evidence bahwa pemahamannya tidak hanya berupa pengakuan secara lisan, tetapi juga terlihat dari kemampuannya menerapkan konsep.
+
+## Risk, evidence, dan refleksi
+
+- Analogi dapat membantu menjelaskan konsep, tetapi tidak selalu menggambarkan seluruh sifat rangkaian listrik dengan tepat. Karena itu, pemahaman tetap perlu diuji melalui latihan soal.
+- Evidence berupa respons teman dan kemampuannya mengerjakan soal secara mandiri berdasarkan ingatan saya.
+- Tidak ada dokumentasi yang dilampirkan karena kegiatan belajar dilakukan secara langsung saat SMP.
+- AI digunakan untuk menyusun dan memparafrasekan cerita yang saya berikan, bukan membuat bukti atau nilai kuis.
+- Next practice: menanyakan bagian yang belum dipahami secara spesifik dan meminta teman menjelaskan kembali konsep dengan bahasanya sendiri.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Mempertimbangkan kesulitan dan kebutuhan belajar teman |
+| Objective & State | 3 | Mengarahkan proses belajar menuju pemahaman dan kemandirian |
+| Repertoire, Language & AI | 3 | Menggunakan analogi agar konsep lebih mudah dipahami |
+| Response & Adaptation | 3 | Mengubah penjelasan setelah respons awal menunjukkan kebingungan |
+| Agreement, Action & Relationship | 3 | Teman melanjutkan latihan dan dapat mengerjakan soal sendiri |
+
+**Total: 15/20 — Kompeten.**

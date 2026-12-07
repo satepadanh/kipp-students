@@ -1,8 +1,8 @@
 ---
 title: "Target–Attention Challenge"
 week: 6
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "15/20"
 assessor_score: "—"
 description: "Target map, attention pitch, response, dan state assessment."
 categories: [TAIDA, Attention]
@@ -23,3 +23,43 @@ Memilih target person yang tepat dan membuat issue diakui relevan melalui eviden
 :::
 
 {{< include ../includes/evidence-template.md >}}
+
+## Target map
+
+| Person | Relevance | Authority | Current state |
+|---|---|---|---|
+| Saya | Melakukan pengujian dan perbaikan game | Dapat memperbaiki kode | Problem aware |
+| Anggota kelompok yang mengerjakan bagian terkait | Bertanggung jawab atas bagian kode yang mengalami bug | Dapat memeriksa dan memperbaiki bagian terkait | Belum terkonfirmasi |
+| Anggota kelompok lainnya | Terdampak oleh kesiapan game menjelang deadline | Dapat membantu integrasi dan pengujian | Belum diketahui |
+
+Dalam pengerjaan salah satu tugas besar mata kuliah, saya menemukan bahwa menu pause tidak muncul ketika game dijalankan dan fitur pause digunakan. Saya memilih anggota kelompok yang mengerjakan bagian terkait sebagai target utama karena ia mengetahui bagian kode tersebut dan dapat membantu mengonfirmasi masalah.
+
+## Attention pitch
+
+Saya menyampaikan melalui chat bahwa menu pause tidak muncul sebagaimana mestinya. Saya menjelaskan masalah berdasarkan perilaku game saat diuji. Masalah tersebut relevan bagi anggota kelompok karena fitur pause merupakan bagian dari game yang perlu berfungsi sebelum pengumpulan tugas besar.
+
+## Response dan state assessment
+
+Anggota kelompok tersebut menyetujui bahwa terdapat bug pada menu pause. Respons ini menunjukkan bahwa masalah telah mendapatkan perhatian dan diakui oleh target (state Attention).
+
+Namun, saat itu anggota tersebut sedang sibuk dengan demo tugas besar lain, sedangkan deadline tugas besar OOP sudah sangat dekat. Saya menyesuaikan tindakan dengan kondisi tersebut dan mengambil alih perbaikan bug agar pengerjaan game tidak terhambat. Setelah diperbaiki, menu pause berhasil muncul kembali.
+
+## Evidence dan refleksi
+
+- Screenshot chat mengenai penyampaian bug dan respons anggota kelompok tersedia.
+- Commit GitHub terkait perbaikan bug tersedia sebagai bukti tindak lanjut. Kedua bukti tersebut belum dilampirkan pada halaman ini.
+- Percakapan dirangkum berdasarkan ingatan, bukan ditulis sebagai transcript verbatim.
+- AI digunakan untuk menyusun dan memparafrasekan cerita yang saya berikan.
+- Next practice: menyampaikan bug beserta langkah reproduksi dan mendiskusikan pembagian tanggung jawab perbaikan sejak awal.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Memilih anggota kelompok yang bertanggung jawab atas bagian terkait |
+| Objective & State | 3 | Target mengakui keberadaan bug |
+| Repertoire, Language & AI | 3 | Menyampaikan masalah melalui chat berdasarkan hasil pengujian |
+| Response & Adaptation | 3 | Menyesuaikan tindakan dengan kesibukan anggota dan deadline |
+| Agreement, Action & Relationship | 3 | Masalah diakui dan perbaikan berhasil dilakukan |
+
+**Total: 15/20 — Kompeten.**

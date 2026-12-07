@@ -1,8 +1,8 @@
 ---
 title: "Problem–Solution Interest Pitch"
 week: 7
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "15/20"
 assessor_score: "—"
 description: "Problem–solution fit dan signal Interest."
 categories: [TAIDA, Interest]
@@ -23,3 +23,58 @@ Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan
 :::
 
 {{< include ../includes/evidence-template.md >}}
+
+## Attention evidence dan solution hypothesis
+
+Dalam pengerjaan salah satu tugas besar, terdapat banyak bagian game yang perlu dikerjakan oleh empat anggota kelompok. Beberapa package memiliki ketergantungan satu sama lain. Jika pembagian tugas dilakukan tanpa mempertimbangkan hubungan tersebut, anggota kelompok berpotensi harus menunggu bagian anggota lain selesai.
+
+Saya mengusulkan agar setiap anggota bertanggung jawab atas dua hingga tiga package yang saling berkaitan.
+
+| Problem | Mechanism | Expected benefit | Value bagi target |
+|---|---|---|---|
+| Ketergantungan antar-package | Package yang saling berkaitan dikerjakan oleh satu anggota | Mengurangi kebutuhan menunggu pekerjaan anggota lain | Pengerjaan lebih mandiri |
+| Banyak bagian game yang perlu diselesaikan | Membagi package menjadi empat kelompok pengerjaan | Pekerjaan dapat berjalan secara paralel | Waktu pengerjaan lebih efisien |
+
+## Interest pitch dan pembagian tugas
+
+Saya menjelaskan usulan tersebut kepada anggota kelompok melalui chat dengan alasan:
+
+> “Biar ngga banyak bagian yang harus nunggu orang lain selesai.”
+
+Usulan tersebut diwujudkan menjadi empat bagian pengerjaan:
+
+| Bagian | Package |
+|---|---|
+| 1 | core, utils, main |
+| 2 | player, input, powerups |
+| 3 | bomb, block, map |
+| 4 | enemy, ui |
+
+Pembagian ini menjadi gambaran konkret mengenai cara solusi diterapkan dalam struktur proyek.
+
+## Response, hidden concern, dan adaptation
+
+Anggota kelompok menyetujui usulan tersebut. Respons ini menunjukkan bahwa mereka tidak hanya memahami masalah ketergantungan pekerjaan, tetapi juga menerima solusi yang ditawarkan (state Interest menuju Agreement).
+
+Selain pengelompokan package, terdapat pertimbangan mengenai keadilan dalam menentukan siapa yang memperoleh setiap bagian pengerjaan. Tidak ada keberatan spesifik yang saya ingat, tetapi kelompok akhirnya menggunakan spin wheel untuk menentukan pembagian tersebut secara acak agar adil.
+
+Pembagian tugas yang telah disepakati kemudian benar-benar digunakan dalam pengerjaan game. Meskipun pengelompokan package bertujuan mengurangi ketergantungan, integrasi dan koordinasi antarbagian masih diperlukan.
+
+## Evidence, AI, dan refleksi
+
+- Percakapan mengenai usulan dan pembagian tugas dilakukan melalui chat. Bukti chat tersedia, tetapi belum dilampirkan.
+- Pembagian package diterapkan dalam pengerjaan tugas besar.
+- AI digunakan untuk menyusun dan memparafrasekan cerita yang saya berikan.
+- Next practice: selain mempertimbangkan hubungan antar-package, memperkirakan beban kerja setiap bagian dan menentukan interface antarbagian lebih awal.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Mempertimbangkan kebutuhan anggota kelompok untuk bekerja secara mandiri |
+| Objective & State | 3 | Menghubungkan masalah ketergantungan dengan solusi yang diterima |
+| Repertoire, Language & AI | 3 | Menjelaskan manfaat secara sederhana dan memberikan pembagian konkret |
+| Response & Adaptation | 3 | Pembagian dilengkapi spin wheel untuk mempertimbangkan keadilan |
+| Agreement, Action & Relationship | 3 | Solusi disepakati dan diterapkan dalam pengerjaan |
+
+**Total: 15/20 — Kompeten.**

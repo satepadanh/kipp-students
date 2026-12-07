@@ -1,8 +1,8 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "15/20"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
@@ -23,3 +23,62 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 :::
 
 {{< include ../includes/evidence-template.md >}}
+
+## Public character, target, dan objective
+
+Pada semester sebelumnya, saya bersama kelompok melaksanakan kegiatan volunteer kepada masyarakat sebagai bagian dari tugas perkuliahan. Kami memilih untuk mengajar siswa SD kelas 3 dan 4 dengan tema **Mari Menjadi Insinyur Cilik**. Materi utama yang kami ajarkan adalah energi.
+
+Saya berperan sebagai mahasiswa volunteer yang ikut mengajar dan mendampingi praktik, bukan sebagai guru tetap atau ahli yang mewakili institusi. Tujuan kegiatan adalah mengenalkan prinsip sains secara sederhana dan memicu ketertarikan siswa terhadap sains dan belajar.
+
+| State TAIDA | Penerapan |
+|---|---|
+| Target | Siswa SD kelas 3 dan 4 |
+| Attention | Mengenalkan sains melalui mainan yang menarik bagi anak-anak |
+| Interest | Mengajak siswa memperhatikan demonstrasi dan penjelasan interaktif |
+| Desire | Mendorong keingintahuan untuk memahami cara kerja mainan |
+| Action | Siswa mengikuti praktik dan menjawab pertanyaan saat kuis |
+
+## Public artifact dan evidence
+
+Artefak yang kami gunakan berupa materi edukasi interaktif serta kegiatan membuat mainan yang menerapkan prinsip energi.
+
+| Artefak/praktik | Konsep yang dapat dikenalkan |
+|---|---|
+| Mobil-mobilan dengan dinamo | Energi listrik dapat menghasilkan gerak |
+| Kincir angin | Energi angin dapat menghasilkan gerakan |
+| Perahu | Energi dapat digunakan untuk menghasilkan gerakan |
+| Jam yang bergerak dengan baterai | Energi dari baterai digunakan untuk mengoperasikan jam |
+
+Sebelum kegiatan, kelompok saya melakukan riset terhadap materi yang akan disampaikan dan menyiapkan analogi yang mudah dipahami anak-anak. Demonstrasi dan praktik membantu siswa melihat penerapan prinsip energi secara langsung. Saya turut menjelaskan materi dan mendampingi mereka ketika melakukan praktik.
+
+Dokumentasi kegiatan tersedia, tetapi belum dilampirkan pada halaman ini. Referensi spesifik yang digunakan saat riset tidak dicantumkan dalam refleksi ini.
+
+## Context-collapse dan reputation check
+
+Dalam menyampaikan materi kepada siswa SD, kami perlu menyesuaikan bahasa dengan usia audiens tanpa mengubah prinsip sains yang mendasarinya. Analogi yang sederhana membantu siswa memahami materi, tetapi tetap perlu dibedakan dari penjelasan ilmiah yang lebih lengkap.
+
+Karena kegiatan melibatkan anak-anak, dokumentasi yang akan dibagikan secara lebih luas perlu mempertimbangkan privasi serta izin pihak yang berkepentingan. Kegiatan ini tidak dimaksudkan sebagai program resmi kurikulum sekolah, melainkan kontribusi edukasi mahasiswa.
+
+## Response dan correction
+
+Siswa sangat antusias mengikuti materi dan praktik yang kami berikan. Mereka juga aktif menjawab pertanyaan pada sesi kuis. Respons tersebut menjadi indikator bahwa pendekatan interaktif berhasil menarik perhatian dan keterlibatan siswa.
+
+Saya tidak mengingat adanya materi yang perlu dikoreksi atau perubahan metode penjelasan selama kegiatan berlangsung. Antusiasme siswa merupakan evidence keterlibatan selama kegiatan, tetapi tidak cukup untuk menyimpulkan peningkatan pemahaman jangka panjang karena tidak ada data evaluasi lanjutan yang saya cantumkan.
+
+## Refleksi dan AI
+
+- AI digunakan untuk menyusun dan memparafrasekan cerita yang saya berikan dalam portofolio.
+- Next practice: menyiapkan pertanyaan pemahaman sebelum dan sesudah kegiatan untuk mengevaluasi perubahan pemahaman, selain mengamati antusiasme siswa.
+- Saya belajar bahwa materi sains dapat dikomunikasikan dengan bahasa sederhana dan kegiatan praktis agar lebih mudah diterima oleh audiens anak-anak.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Menyesuaikan peran volunteer dan bahasa dengan usia siswa |
+| Objective & State | 3 | Mendorong perhatian, ketertarikan, dan partisipasi terhadap sains |
+| Repertoire, Language & AI | 4 | Menggunakan riset, analogi, demonstrasi, praktik, dan kuis |
+| Response & Adaptation | 2 | Respons siswa diamati, tetapi tidak ada perubahan metode yang tercatat |
+| Agreement, Action & Relationship | 3 | Siswa mengikuti praktik dan berpartisipasi dalam kuis |
+
+**Total: 15/20 — Kompeten.**

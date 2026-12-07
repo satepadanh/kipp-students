@@ -1,8 +1,8 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "16/20"
 assessor_score: "—"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
 categories: [AI, Ethics]
@@ -23,3 +23,63 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 :::
 
 {{< include ../includes/evidence-template.md >}}
+
+## Communication design
+
+Dalam pengerjaan portofolio KIPP, saya menggunakan AI untuk membantu memparafrasekan pengalaman pribadi agar dapat disampaikan secara terstruktur dan sesuai dengan kompetensi yang dinilai pada setiap minggu.
+
+| Person | Character/role | Objective dan state |
+|---|---|---|
+| Saya | Mahasiswa dan pemilik pengalaman pribadi | Memahami pengalaman sendiri dan menyampaikan refleksi dengan jelas; sedang menyusun portofolio |
+| Dosen/penilai KIPP | Pembaca dan penilai portofolio | Memahami evidence dan analisis kompetensi mahasiswa; respons penilai belum diketahui |
+| AI | Language dan structuring assistant | Membantu parafrase dan pengorganisasian cerita, tanpa mengambil alih authority mahasiswa atau penilai |
+
+| Tugas | AI role | Human responsibility |
+|---|---|---|
+| Menggali pengalaman | Mengajukan pertanyaan pemantik dan membantu mengidentifikasi relevansi cerita | Mengingat dan menyampaikan pengalaman yang benar-benar terjadi |
+| Menata cerita | Memparafrasekan dan menyusun draft sesuai format QMD | Memeriksa apakah isi dan konteks tetap akurat |
+| Analisis kompetensi | Membantu menghubungkan pengalaman dengan konsep yang dipelajari | Memahami, mengevaluasi, dan bertanggung jawab atas analisis akhir |
+| Self-assessment | Memberikan usulan skor berdasarkan evidence | Meninjau kesesuaian skor dan evidence |
+| Penilaian resmi | Tidak digunakan | Authority tetap pada dosen/penilai KIPP |
+
+## Prompt dan output
+
+Instruksi inti yang saya berikan kepada AI adalah:
+
+> “Berdasarkan cerita pribadi yang kuberikan, buat paragraf yang cocok.”
+
+AI menghasilkan draft yang berisi cerita, tabel analisis, evidence, refleksi, dan usulan self-assessment. Saya membaca kembali hasilnya, menambahkan detail yang kurang, memberikan instruksi, serta mengoreksi atau menulis ulang bagian yang tidak sesuai.
+
+## Human revision
+
+| Output atau tindakan AI | Input/revisi saya | Alasan |
+|---|---|---|
+| AI mengusulkan pengisian ulang dan analisis Week 08 | Saya menjelaskan bahwa Week 08 sudah selesai dan dikumpulkan sehingga tidak perlu dikerjakan ulang | Menjaga scope tugas berdasarkan kondisi aktual |
+| Draft Week 09 menjelaskan penggunaan analogi secara umum | Saya mengingat dan menambahkan bahwa analogi yang digunakan adalah uang, seperti income yang masuk dan keluar | Meningkatkan kekonkretan dan akurasi cerita |
+| AI mengusulkan beberapa pengalaman yang mungkin relevan | Saya memilih pengalaman yang benar-benar saya alami dan menolak atau mengganti usulan yang tidak sesuai | Mencegah cerita fiktif menjadi evidence pribadi |
+| AI menghasilkan draft analisis dan parafrase | Saya mengoreksi atau menulis ulang bagian yang dirasa kurang sesuai | Mempertahankan pemahaman dan ownership terhadap tugas |
+
+## Privacy, authority, risk, dan alasan membatasi AI
+
+- Cerita pribadi diberikan sebatas informasi yang relevan dengan tugas. Identitas teman dan penghuni kos tidak diperlukan untuk analisis dan dapat disampaikan secara anonim.
+- Jika screenshot percakapan atau dokumentasi dilampirkan, informasi pribadi yang tidak relevan perlu disamarkan.
+- AI dapat melakukan kesalahan dalam mengenali konteks, membuat asumsi, maupun menafsirkan pengalaman. Oleh karena itu, draft perlu diperiksa dan disesuaikan dengan kejadian sebenarnya.
+- AI tidak memiliki authority untuk menentukan kebenaran pengalaman pribadi atau memberikan nilai resmi atas tugas.
+- Saya tidak menyerahkan seluruh tugas kepada AI karena portofolio membutuhkan pengalaman dan pemahaman pribadi. Input dan analisis saya tetap diperlukan agar saya dapat memahami materi serta mengevaluasi diri melalui pengalaman tersebut.
+- Evidence penggunaan AI berupa percakapan selama penyusunan portofolio, termasuk koreksi dan penambahan informasi pada draft.
+
+## Refleksi
+
+Penggunaan AI membantu saya menyampaikan pengalaman secara lebih terstruktur. Namun, manfaat tersebut tidak menghilangkan kebutuhan untuk melakukan refleksi sendiri. Saya tetap bertanggung jawab atas cerita, penulisan dan pemahaman analisis, serta keputusan akhir mengenai isi portofolio.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Peran mahasiswa, AI, dan penilai dibedakan |
+| Objective & State | 3 | Tujuan AI dibatasi pada penyusunan dan dukungan analisis |
+| Repertoire, Language & AI | 4 | Prompt, draft, revisi, dan batasan penggunaan AI dijelaskan |
+| Response & Adaptation | 3 | Mengoreksi scope dan menambahkan detail pengalaman |
+| Agreement, Action & Relationship | 3 | Ownership dan tanggung jawab atas hasil tetap pada mahasiswa |
+
+**Total: 16/20 — Kompeten.**

@@ -1,8 +1,8 @@
 ---
 title: "Community Communication Challenge"
 week: 12
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "16/20"
 assessor_score: "—"
 description: "Framing, deliberation, sufficient agreement, dan collective action."
 categories: [Community, Deliberation]
@@ -23,3 +23,76 @@ Memfasilitasi community communication melintasi perbedaan dan power menuju actio
 :::
 
 {{< include ../includes/evidence-template.md >}}
+
+## Community map
+
+Di kos saya sebelumnya, terdapat masalah terkait penggunaan fasilitas bersama. Salah satu penghuni sering meninggalkan bekas memasak di dapur, membawa tamu hingga larut malam, dan mengajak penghuni lain patungan membeli gas meskipun ia merupakan satu-satunya penghuni yang menggunakan kompor.
+
+Saya dan dua penghuni lain yang tinggal di lantai satu paling merasakan gangguan suara dari tamu. Kami pernah membicarakan masalah tersebut dan menyampaikan keluhan kepada pemilik kos serta penghuni yang bersangkutan.
+
+| Person | Fact/observasi | Story/value | Position |
+|---|---|---|---|
+| Saya dan dua penghuni lantai satu | Mengalami gangguan suara ketika tamu datang hingga larut malam | Kenyamanan dan waktu istirahat | Menginginkan gangguan berkurang |
+| Penghuni lain | Tidak menggunakan kompor secara rutin, tetapi diminta patungan gas | Keadilan pembagian biaya | Keberatan terhadap patungan |
+| Penghuni yang bersangkutan | Menggunakan dapur dan membawa tamu | Kebutuhan memasak dan bersosialisasi (interpretasi saya) | Mengusulkan patungan gas |
+| Pemilik kos | Menerima keluhan penghuni | Pengelolaan fasilitas bersama | Memiliki authority atas aturan kos dan pengadaan fasilitas |
+| Staf kebersihan | Bertugas membersihkan area bersama | Batas tanggung jawab pekerjaan | Tidak bertanggung jawab mencuci alat masak atau bekas makan pribadi |
+
+Staf kebersihan bertugas menyapu dan mengepel lantai area bersama, mengelap kaca dan meja, serta memindahkan sampah dari tong sampah dalam ke luar. Membersihkan peralatan dan bekas makan penghuni bukan bagian dari tugasnya.
+
+## Tiga frames dan lima options
+
+| Frame | Fokus |
+|---|---|
+| Kebersihan dan tanggung jawab | Pengguna dapur bertanggung jawab atas bekas pemakaiannya sendiri |
+| Kenyamanan bersama | Kebebasan menerima tamu perlu mempertimbangkan waktu istirahat penghuni lain |
+| Keadilan biaya | Pembagian biaya fasilitas perlu mempertimbangkan penggunaan dan tanggung jawab pengelola kos |
+
+Lima opsi berikut terdiri atas tindakan yang benar-benar terjadi dan alternatif hasil refleksi. Saya tidak menyatakan bahwa seluruh opsi pernah dibahas oleh penghuni kos.
+
+| Opsi | Trade-off | Status |
+|---|---|---|
+| Mempertahankan jam malam dan mengurangi kunjungan larut malam | Tidak perlu perubahan aturan, tetapi membutuhkan kesadaran penghuni | Terjadi |
+| Bertemu dengan tamu di luar kos | Mengurangi gangguan di kos, tetapi membutuhkan tempat lain untuk bertemu | Terjadi |
+| Pengguna membersihkan alat masak dan sampahnya sendiri | Area bersama lebih bersih tanpa menambah tugas staf | Perilaku membaik |
+| Pemilik kos menyediakan isi ulang gas | Penghuni tidak perlu patungan langsung, tetapi membutuhkan biaya pengelola | Terjadi |
+| Menetapkan tanggung jawab pengguna dapur dan mekanisme pengingat secara eksplisit | Aturan lebih jelas, tetapi perlu komunikasi dan pemantauan | Alternatif refleksi |
+
+## Deliberation dan safeguard
+
+Saya dan penghuni lain membicarakan ketidaknyamanan yang kami alami. Beberapa penghuni merasa keberatan terhadap permintaan patungan gas, seperti yang disampaikan dalam percakapan:
+
+> “Yang pake gas dia doang. Kok nyuruh-nyuruh patungan.”
+
+Kami menyampaikan keluhan kepada pemilik kos serta penghuni yang bersangkutan. Fokusnya adalah masalah penggunaan fasilitas bersama dan dampaknya terhadap penghuni lain.
+
+Tidak ada perubahan pada jam malam kos. Namun, durasi kunjungan tamu menjadi lebih singkat atau penghuni tersebut memilih bertemu dengan teman-temannya di luar kos. Pemilik kos juga mengisi ulang gas, sehingga penghuni tidak perlu patungan melalui permintaan tersebut.
+
+Tidak terdapat catatan voting atau agreement formal. Perubahan perilaku menunjukkan adanya perbaikan yang cukup untuk mengurangi gangguan, tetapi bukan berarti semua masalah telah hilang.
+
+Safeguard yang saya usulkan sebagai refleksi adalah menyampaikan keluhan berdasarkan perilaku dan dampaknya, bukan menyerang pribadi penghuni, serta tidak membebankan kegiatan mencuci alat pribadi kepada staf kebersihan.
+
+## Collective action, evidence, dan review plan
+
+- Penghuni menyampaikan keluhan kepada pemilik kos dan penghuni yang bersangkutan.
+- Pemilik kos mengisi ulang gas.
+- Penghuni yang bersangkutan mulai mengurangi kunjungan tamu hingga larut malam atau bertemu di luar kos.
+- Kebersihan dapur membaik. Meskipun terkadang masih ada panci yang belum dicuci atau sampah yang belum dibuang, frekuensinya jauh berkurang dibandingkan sebelumnya.
+
+Evidence merupakan observasi dan ingatan pribadi. Tidak ada data frekuensi atau dokumentasi percakapan yang dilampirkan, sehingga saya tidak dapat mengukur perubahan secara kuantitatif.
+
+Review plan (usulan refleksi): memperhatikan apakah gangguan suara dan bekas memasak yang ditinggalkan tetap berkurang; jika kembali mengganggu, menyampaikan keluhan yang spesifik kepada penghuni terkait atau pemilik kos.
+
+AI digunakan untuk menyusun cerita dan mengidentifikasi frames, opsi alternatif, serta safeguard. AI tidak digunakan untuk membuat catatan kejadian yang tidak terjadi.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Mengenali penghuni terdampak, penghuni terkait, pemilik, dan staf |
+| Objective & State | 3 | Membedakan observasi, kepentingan, dan posisi |
+| Repertoire, Language & AI | 3 | Mengidentifikasi tiga frames dan lima opsi, termasuk alternatif refleksi |
+| Response & Adaptation | 4 | Keluhan diikuti perubahan perilaku dan penyelesaian masalah gas |
+| Agreement, Action & Relationship | 3 | Tindakan nyata terjadi, meski tidak ada agreement formal dan masalah belum sepenuhnya selesai |
+
+**Total: 16/20 — Kompeten.**

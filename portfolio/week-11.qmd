@@ -1,8 +1,8 @@
 ---
 title: "Multi-Person Negotiation Challenge"
 week: 11
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "15/20"
 assessor_score: "—"
 description: "Stakeholder map, interests, options, trade-offs, dan agreement."
 categories: [Negotiation, Stakeholder]
@@ -23,3 +23,55 @@ Memfasilitasi beberapa person dengan objective, constraint, authority, dan state
 :::
 
 {{< include ../includes/evidence-template.md >}}
+
+## Stakeholder dan multi-state map
+
+Di kampus tempat saya berkuliah sebelumnya, saya pernah ikut berdiskusi dengan empat teman mengenai tempat makan siang. Saat itu saya baru saja mengajukan surat pengunduran diri dari kampus tersebut. Kami memiliki preferensi tempat makan yang berbeda.
+
+| Person | Position | Interest/constraint | Authority | State awal |
+|---|---|---|---|---|
+| Teman 1 | Kantin FISIP | Pilihan makanan lebih beragam | Menentukan pilihan makan sendiri | Desire terhadap FISIP |
+| Teman 2 | Kantin FISIP | Pilihan makanan lebih beragam | Menentukan pilihan makan sendiri | Desire terhadap FISIP |
+| Teman 3 | Makan di kos | Preferensi makan di kos; alasan spesifik tidak saya ingat | Menentukan pilihan makan sendiri | Desire terhadap kos |
+| Teman 4 | Kantin fakultas kami | Lokasi lebih dekat | Menentukan pilihan makan sendiri | Desire terhadap kantin fakultas |
+| Saya | Kantin FISIP | Belum pernah makan di kantin FISIP | Menyampaikan preferensi dan ikut memutuskan | Desire terhadap FISIP |
+
+State awal merupakan interpretasi saya berdasarkan preferensi yang disampaikan. Tidak ada satu orang yang memiliki authority untuk memaksakan pilihan kepada seluruh kelompok.
+
+**Common ground:** menentukan pilihan makan siang yang dapat diterima bersama, meskipun pertimbangan masing-masing orang berbeda.
+
+## Position–interest analysis dan negotiation evidence
+
+Dua teman ingin makan di kantin FISIP karena pilihan makanannya lebih beragam, satu teman ingin makan di kos, sedangkan satu teman lainnya memilih kantin fakultas kami karena lebih dekat.
+
+Saya menyampaikan bahwa saya sama sekali belum pernah makan di kantin FISIP. Dalam konteks saya yang baru mengajukan surat pengunduran diri, hal itu memberikan pertimbangan tambahan untuk memilih kantin FISIP. Setelah saya menyampaikan hal tersebut, kami semua menyepakati pilihan kantin FISIP.
+
+## Options, trade-off, dan agreement
+
+| Opsi | Benefit | Trade-off |
+|---|---|---|
+| Kantin FISIP | Pilihan makanan lebih beragam dan menjadi pengalaman baru bagi saya | Tidak memenuhi preferensi teman yang memilih lokasi lebih dekat atau ingin makan di kos |
+| Kantin fakultas | Lebih dekat dan praktis | Tidak memberikan variasi atau pengalaman baru yang menjadi pertimbangan saya dan dua teman |
+| Makan di kos | Sesuai dengan preferensi salah satu teman | Tidak menjadi pilihan makan bersama yang disetujui kelompok |
+
+Kesepakatan akhir: kami makan siang bersama di kantin FISIP. Semua anggota menyetujui pilihan tersebut. Tidak ada specific disagreement yang saya ingat setelah keputusan dibuat.
+
+## Relationship review, evidence, dan AI
+
+- Percakapan tersebut dirangkum berdasarkan ingatan saya. Tidak ada dokumentasi percakapan yang dilampirkan.
+- Tindakan setelah kesepakatan adalah makan bersama di kantin FISIP.
+- Saya melihat bahwa pertimbangan personal dapat membantu kelompok menemukan keputusan bersama, tetapi tetap penting untuk memastikan bahwa orang yang awalnya memiliki preferensi berbeda juga merasa nyaman dengan keputusan tersebut.
+- AI digunakan untuk menyusun dan memparafrasekan cerita serta membantu mengorganisasi stakeholder map.
+- Next practice: menanyakan lebih lanjut alasan setiap orang dan memastikan keputusan bersama tidak hanya mengikuti preferensi mayoritas.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Mengidentifikasi preferensi dan pertimbangan beberapa teman |
+| Objective & State | 3 | Mengenali perbedaan keinginan dan tujuan bersama |
+| Repertoire, Language & AI | 3 | Menyampaikan pertimbangan personal secara sederhana |
+| Response & Adaptation | 3 | Pertimbangan baru membantu mengarahkan keputusan kelompok |
+| Agreement, Action & Relationship | 3 | Seluruh anggota menyepakati lokasi dan makan bersama |
+
+**Total: 15/20 — Kompeten.**

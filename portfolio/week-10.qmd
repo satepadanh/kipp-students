@@ -1,8 +1,8 @@
 ---
 title: "Action & Agreement Challenge"
 week: 10
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "16/20"
 assessor_score: "—"
 description: "Barrier, authority, negotiation, agreement, dan action evidence."
 categories: [TAIDA, Action]
@@ -23,3 +23,63 @@ Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eks
 :::
 
 {{< include ../includes/evidence-template.md >}}
+
+## Desire–action gap
+
+Saya dan seorang teman berencana menonton film bersama. Kami berkuliah di kampus yang berbeda dan jarak antara kos kami cukup jauh. Meskipun sama-sama ingin bertemu, rencana tersebut belum dapat langsung dilaksanakan karena adanya kendala waktu, jarak, dan biaya transportasi.
+
+| Barrier | Person dengan authority | Respons |
+|---|---|---|
+| Kesibukan dan keterbatasan waktu saya | Saya | Tidak dapat menginap di kos teman |
+| Kesibukan dan keterbatasan waktu teman | Teman | Tidak dapat menginap di kos saya |
+| Biaya transportasi menuju mal di tengah kota | Saya | Mempertimbangkan kembali lokasi pertemuan |
+| Penentuan lokasi dan waktu menonton | Saya dan teman | Memerlukan kesepakatan bersama |
+
+## Options dan trade-off
+
+Diskusi dilakukan melalui telepon. Terdapat beberapa alternatif yang kami pertimbangkan sebelum mengambil keputusan.
+
+| Alternatif | Benefit | Trade-off |
+|---|---|---|
+| Saya menginap di kos teman dan menonton di bioskop dekat kosnya | Dapat menghabiskan waktu bersama di sekitar kos teman | Saya memiliki kesibukan lain sehingga tidak dapat menginap |
+| Teman menginap di kos saya dan menonton di bioskop dekat kos saya | Lokasi lebih mudah dijangkau oleh saya | Teman juga memiliki kesibukan lain sehingga tidak dapat menginap |
+| Bertemu di mal di tengah kota | Tidak perlu menginap dan relatif lebih dekat dari kos teman | Setelah dihitung, biaya transportasi terlalu tinggi bagi saya |
+| Bertemu di mal yang berada kurang lebih di tengah antara kedua kos | Jarak lebih seimbang dan tidak perlu menginap | Keduanya tetap perlu mengatur transportasi dan waktu luang |
+
+Saya mengusulkan alternatif terakhir setelah mempertimbangkan biaya perjalanan. Teman saya menyetujuinya.
+
+## Agreement eksplisit
+
+- Scope: menonton film bersama di mal yang berada kurang lebih di tengah antara kedua kos.
+- Owner: masing-masing bertanggung jawab atas perjalanan dari kosnya.
+- Waktu: hari dan jam menonton ditentukan berdasarkan waktu luang kami berdua.
+- Evidence keberhasilan: kami bertemu di lokasi yang disepakati dan menonton film bersama.
+
+Tanggal dan jam spesifik tidak dicantumkan dalam refleksi ini.
+
+## Action evidence dan adaptation
+
+Ketika menjalankan rencana, teman saya mengalami kendala dalam memesan transportasi. Saya kemudian membantu memesankan transportasi untuknya, dan teman saya membayar ongkos transportasi tersebut kepada saya.
+
+Adaptasi ini tidak mengubah tujuan utama maupun pembagian biaya yang menjadi tanggung jawab masing-masing. Pada akhirnya kami berhasil bertemu dan menonton film bersama.
+
+## Evidence, AI, dan refleksi
+
+- Evidence utama adalah pelaksanaan kegiatan menonton film bersama berdasarkan ingatan saya.
+- Diskusi dilakukan melalui telepon dan tidak ada dokumentasi percakapan yang dilampirkan.
+- AI digunakan untuk menyusun dan memparafrasekan cerita yang saya berikan.
+- Next practice: membandingkan estimasi biaya transportasi sejak awal dan mempersiapkan alternatif jika terjadi kendala pemesanan.
+
+Saya belajar bahwa keinginan yang sama belum tentu menghasilkan tindakan apabila hambatan masing-masing belum dipertimbangkan. Kesepakatan yang feasible perlu memperhatikan kondisi kedua pihak dan tetap fleksibel saat muncul kendala baru.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Mempertimbangkan kesibukan dan kondisi kedua pihak |
+| Objective & State | 3 | Mengidentifikasi hambatan yang menghalangi rencana menonton |
+| Repertoire, Language & AI | 3 | Membahas beberapa alternatif beserta trade-off |
+| Response & Adaptation | 4 | Mengubah lokasi dan membantu mengatasi kendala transportasi |
+| Agreement, Action & Relationship | 3 | Kesepakatan lokasi dan waktu berhasil dilaksanakan |
+
+**Total: 16/20 — Kompeten.**

@@ -1,8 +1,8 @@
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "16/20"
 assessor_score: "—"
 description: "Integrated person-centered communication performance."
 categories: [Assessment, Capstone]
@@ -25,3 +25,85 @@ Halaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay.
 :::
 
 {{< include ../includes/evidence-template.md >}}
+
+## Person, character, dan performance plan
+
+Saya menggunakan pengalaman pengerjaan salah satu tugas besar yang sudah disebutkan dalam file-file qmd sebelumnya sebagai refleksi akhir. Proyek ini dikerjakan oleh empat anggota kelompok dengan tanggung jawab yang berbeda. Dalam prosesnya, saya berkontribusi dalam mengusulkan pembagian package, mengerjakan bagian saya, serta membantu perbaikan masalah yang ditemukan saat pengujian.
+
+| Person | Character/role | Objective | State awal |
+|---|---|---|---|
+| Saya | Anggota kelompok dan pengembang game | Membantu kelompok menyelesaikan game dan mengurangi hambatan pengerjaan | Problem aware |
+| Anggota kelompok yang mengerjakan package terkait | Pengembang bagian tertentu | Menyelesaikan tanggung jawab sesuai pembagian tugas | Memiliki keterbatasan waktu ketika mendekati deadline |
+| Anggota kelompok lainnya | Rekan pengembang | Menyelesaikan dan mengintegrasikan game | Memerlukan koordinasi dengan anggota lain |
+
+State di atas merupakan pembacaan berdasarkan pengalaman, bukan hasil pengukuran terhadap masing-masing anggota.
+
+Performance plan berikut merupakan rekonstruksi atas langkah yang dilakukan selama proyek, bukan rencana tertulis sebelum kegiatan:
+
+1. Mengidentifikasi hubungan antar-package dan menyampaikan usulan pembagian pekerjaan.
+2. Mendiskusikan usulan dengan anggota kelompok dan menentukan pembagian yang dapat diterima bersama.
+3. Menguji game dan menyampaikan masalah kepada anggota yang bertanggung jawab atas bagian terkait.
+4. Menyesuaikan tindakan berdasarkan respons, kesibukan anggota, dan deadline.
+5. Memastikan bahwa masalah yang diperbaiki berhasil teratasi.
+
+## Evidence dan decisive adaptation
+
+### Pembagian pekerjaan
+
+Pada awal pengerjaan proyek, saya mengusulkan agar setiap anggota mengerjakan dua hingga tiga package yang berkaitan. Alasan yang saya sampaikan adalah:
+
+> “Biar ngga banyak bagian yang harus nunggu orang lain selesai.”
+
+Anggota kelompok menyetujui usulan tersebut. Package dikelompokkan menjadi empat bagian pengerjaan, kemudian anggota kelompok menentukan tanggung jawab masing-masing melalui spin wheel agar pembagiannya adil.
+
+| Bagian | Package |
+|---|---|
+| 1 | core, utils, main |
+| 2 | player, input, powerups |
+| 3 | bomb, block, map |
+| 4 | enemy, ui |
+
+### Penyampaian bug dan adaptasi
+
+Menjelang deadline, saya menemukan bug berupa menu pause yang tidak muncul. Saya menyampaikan masalah tersebut melalui chat kepada anggota kelompok yang mengerjakan bagian terkait. Anggota tersebut mengakui keberadaan bug, tetapi pada saat itu sedang sibuk dengan demo tugas besar lain.
+
+Saya menyesuaikan tindakan dengan kondisi tersebut. Alih-alih menunggu anggota tersebut menyelesaikan perbaikan, saya mengambil alih perbaikan bug karena deadline sudah sangat dekat. Setelah dilakukan perbaikan, menu pause berhasil muncul.
+
+Ini merupakan decisive adaptation karena kondisi anggota kelompok memengaruhi tindakan yang saya ambil, bukan sekadar cara saya menyampaikan masalah.
+
+## Outcome dan relationship
+
+- Agreement: kelompok menyepakati pembagian package dan penggunaan spin wheel untuk menentukan tanggung jawab pengerjaan.
+- Action: pembagian tugas tersebut digunakan dalam proses pengembangan game.
+- Adaptation: saya membantu memperbaiki bug menu pause ketika anggota terkait memiliki kesibukan lain.
+- Outcome: bug berhasil diperbaiki dan game dapat diselesaikan.
+- Relationship: upaya penyelesaian masalah berfokus pada pekerjaan dan kondisi anggota, bukan pada menyalahkan pribadi. Saya tidak memiliki evaluasi khusus dari anggota lain mengenai kualitas hubungan setelah percakapan.
+- Tidak ada specific disagreement yang saya ingat terkait pembagian package maupun pengakuan bug.
+
+Evidence berupa chat pembagian tugas, chat mengenai bug, dan commit GitHub terkait perbaikan tersedia. Evidence tersebut belum dilampirkan pada halaman ini. Potongan percakapan ditulis berdasarkan ingatan, bukan transcript lengkap.
+
+## Observer feedback dan replay
+
+Tidak ada observer feedback formal yang dicantumkan dalam refleksi ini. Oleh karena itu, evaluasi saya didasarkan pada respons anggota dan hasil tindakan yang dapat diceritakan.
+
+Sebagai rencana perbaikan komunikasi, saya dapat menyampaikan bug dengan menyertakan langkah reproduksi dan kondisi yang diharapkan, lalu mengonfirmasi siapa yang dapat memperbaikinya sebelum mengambil keputusan. Ini merupakan usulan untuk komunikasi berikutnya, bukan percakapan yang telah terjadi.
+
+## AI critique dan reflection
+
+AI membantu memparafrasekan pengalaman saya dan menghubungkannya dengan konsep KIPP. Saya tetap menentukan cerita berdasarkan pengalaman pribadi dan memeriksa apakah hasil AI sesuai dengan kejadian yang sebenarnya. AI tidak membuat bukti chat atau commit yang tidak tersedia.
+
+Pembelajaran utama saya selama mengikuti KIPP adalah mengenali pola komunikasi yang lebih baik. Saya memahami bahwa komunikasi tidak hanya berkaitan dengan penyampaian pesan, tetapi juga pemahaman terhadap orang lain, respons, dan penyesuaian pendekatan agar tujuan bersama dapat dicapai.
+
+Saya belum dapat mengidentifikasi satu kelemahan komunikasi pribadi secara spesifik. Sebagai langkah pengembangan, saya ingin lebih terbiasa mengevaluasi cara saya berkomunikasi, memperjelas maksud dan tanggung jawab, serta memperhatikan respons orang lain sebelum menentukan tindakan. Saya berharap dapat berkomunikasi dengan lebih baik dalam kegiatan akademik maupun kehidupan sehari-hari.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Mempertimbangkan peran, tanggung jawab, dan kondisi anggota |
+| Objective & State | 3 | Mengarahkan komunikasi pada penyelesaian proyek dan pengakuan masalah |
+| Repertoire, Language & AI | 3 | Menggunakan penjelasan sederhana, chat, dan AI dengan batas yang jelas |
+| Response & Adaptation | 4 | Menyesuaikan tindakan ketika anggota tidak dapat menangani bug menjelang deadline |
+| Agreement, Action & Relationship | 3 | Kesepakatan pembagian kerja diterapkan dan bug berhasil diperbaiki |
+
+**Total: 16/20 — Kompeten.**
