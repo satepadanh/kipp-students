@@ -1,6 +1,6 @@
 ---
 title: "Fenomena Echo Chamber di Media Sosial dan Dampaknya Terhadap Kualitas Komunikasi Publik Generasi Z"
-subtitle: "Kajian Pustakan dalam Perspektif Komunikasi Interpersonal dan Publike (KIPP)"
+subtitle: "Kajian Pustakan dan ajakan varifikasi informasi dalam Perspektif Komunikasi Interpersonal dan Publik (KIPP)"
 author: "Azka Fathiyya Haryadi — 18225041"
 lang: id
 status: "Siap dinilai"
@@ -13,13 +13,21 @@ format:
 
 ## Abstrak {.unnumbered}
 
-Media sosial memungkinkan masyarakat memperoleh informasi, menyampaikan pendapat, dan berpartisipasi dalam diskusi publik. Namun, personalisasi konten, kecenderungan individu memilih informasi yang sesuai dengan keyakinannya, serta interaksi dengan kelompok berpandangan serupa dapat membentuk *echo chamber*. Fenomena ini penting karena berpotensi membatasi keberagaman perspektif, memperkuat polarisasi, serta menghambat komunikasi yang terbuka. Kajian pustaka naratif digunakan terhadap empat artikel ilmiah yang membahas algoritma media sosial, pembentukan opini publik Generasi Z, dan polarisasi politik, dengan penekanan pada konteks Indonesia. Hasil sintesis menunjukkan bahwa *echo chamber* tidak semata-mata merupakan persoalan teknologi, tetapi juga terbentuk melalui perilaku individu dan dinamika kelompok. Permasalahan tersebut dianalisis menggunakan konsep Komunikasi Interpersonal dan Publik (KIPP), terutama PASK (*Perception, Attitude, Skill, Knowledge*), respons terhadap stimulus, komunikasi berpusat pada person, TAIDA, deliberasi komunitas, serta integrasi *Individual Intelligence*, *Collective Intelligence*, dan *Artificial Intelligence*. Strategi literasi digital, verifikasi informasi, dialog lintas perspektif, serta penggunaan AI yang bertanggung jawab bersifat konseptual dan belum diuji secara empiris. Komunikasi yang berkualitas tidak mengharuskan seluruh pihak memiliki pendapat yang sama, tetapi membutuhkan kesediaan mendengarkan, mengevaluasi bukti, dan menghargai perbedaan.
+Media sosial memungkinkan masyarakat memperoleh informasi, menyampaikan pendapat, dan berpartisipasi dalam diskusi publik. Namun, personalisasi konten, kecenderungan individu memilih informasi yang sesuai dengan keyakinannya, serta interaksi dengan kelompok berpandangan serupa dapat membentuk *echo chamber*. Fenomena ini penting karena berpotensi membatasi keberagaman perspektif, memperkuat polarisasi, dan menghambat komunikasi yang terbuka. Makalah ini menggunakan kajian pustaka naratif terhadap empat artikel ilmiah yang membahas algoritma media sosial, pembentukan opini publik Generasi Z, dan polarisasi politik, dengan penekanan pada konteks Indonesia. Hasil sintesis menunjukkan bahwa *echo chamber* tidak semata-mata merupakan persoalan teknologi, tetapi juga terbentuk melalui perilaku individu dan dinamika kelompok. Permasalahan tersebut dianalisis menggunakan konsep Komunikasi Interpersonal dan Publik (KIPP), terutama PASK (*Perception, Attitude, Skill, Knowledge*), respons terhadap stimulus, komunikasi berpusat pada person, TAIDA, deliberasi komunitas, serta integrasi *Individual Intelligence*, *Collective Intelligence*, dan *Artificial Intelligence*. Makalah ini mengusulkan strategi literasi digital, verifikasi informasi, dialog lintas perspektif, dan penggunaan AI yang bertanggung jawab. Strategi yang diusulkan bersifat konseptual dan belum diuji secara empiris. Komunikasi yang berkualitas tidak mengharuskan seluruh pihak memiliki pendapat yang sama, tetapi membutuhkan kesediaan mendengarkan, mengevaluasi bukti, dan menghargai perbedaan.
 
-**Kata kunci:** echo chamber, media sosial, generasi Z, polarisasi, literasi digital, KIPP
+**Kata kunci:** echo chamber, media sosial, Generasi Z, polarisasi, literasi digital, KIPP.
 
 ## Pendahuluan
 
-### Latar Belakang
+### Mengapa beranda kita belum tentu mencerminkan kenyataan?
+
+Bayangkan Anda menerima unggahan tentang isu publik di grup kelas. Banyak teman menyetujuinya, dan beranda Anda menampilkan narasi serupa. Apakah banyaknya dukungan membuktikan klaim tersebut benar? Belum tentu. Sebelum meneruskannya, dapatkah Anda menemukan sumber asal, membedakan fakta dari opini, dan menjelaskan keberatan yang masuk akal terhadap klaim itu?
+
+Pertanyaan tersebut bukan sekadar ilustrasi tanpa konteks. Soffi, Widowati, dan Chaubah (2025, hlm. 781–800, DOI: 10.20961/jas.v14i4.117071) mengamati interaksi politik di TikTok, Instagram, dan X dalam konteks Indonesia dan Thailand. Mereka menemukan bahwa bias kognitif, jaringan sosial homogen, dan personalisasi algoritmik berinteraksi dalam pembentukan echo chamber. Kartika (2026, hlm. 3492–3505, DOI: 10.61104/alz.v4i3.5891) menyintesis 13 artikel dari 125 hasil identifikasi dan menyoroti risiko polarisasi serta disinformasi dalam pembentukan opini Generasi Z. Kedua sumber dapat diperiksa langsung melalui DOI yang tercantum dalam daftar pustaka. Angka 13 merupakan jumlah artikel yang dikaji, bukan persentase pengguna yang mengalami echo chamber.
+
+Makalah ini mengajak Anda mencoba satu kebiasaan sederhana: **periksa satu klaim sebelum membagikannya, lalu pertimbangkan satu perspektif lain yang kredibel.**
+
+### Latar belakang
 
 Perkembangan media sosial telah mengubah cara masyarakat memperoleh informasi dan berkomunikasi. Pengguna tidak hanya menjadi penerima pesan, tetapi juga dapat memproduksi, menanggapi, dan menyebarkannya kepada audiens yang luas. Bagi Generasi Z, media sosial merupakan salah satu ruang untuk berinteraksi, membentuk identitas, dan memahami isu sosial maupun politik.
 
@@ -37,13 +45,15 @@ Masalah ini penting dalam KIPP karena kualitas komunikasi bukan sekadar ditentuk
 
 ### Tujuan
 
-Makalah ini bertujuan menjelaskan mekanisme pembentukan *echo chamber*, menganalisis dampaknya terhadap komunikasi, dan merumuskan langkah yang dapat diterapkan oleh individu, komunitas, serta pengelola platform.
+Makalah ini bertujuan menjelaskan mekanisme pembentukan *echo chamber*, menganalisis dampaknya terhadap komunikasi, dan mengajak mahasiswa menerapkan kebiasaan verifikasi sebelum menyebarkan informasi.
 
-## Metode dan Kedudukan Kerangka
+### Sasaran pesan dan indikator perubahan
 
-[isi]
+Audiens utama adalah mahasiswa Generasi Z yang memperoleh informasi isu publik melalui media sosial dan berpotensi meneruskannya ke grup pertemanan atau kelas. Pesan ditujukan terutama kepada pembaca yang memiliki akses internet dan sekitar 10–15 menit untuk memeriksa sebuah klaim. Kebiasaan awal mereka tidak diasumsikan telah diukur.
 
-## Metode Kajian
+Perubahan yang diharapkan adalah dari membagikan informasi berdasarkan kesan awal atau dukungan sosial menjadi mengambil keputusan berdasarkan sumber, konteks, dan alasan yang dapat diperiksa. Dalam tujuh hari setelah membaca makalah, pembaca diajak membuat minimal tiga catatan pemeriksaan klaim dan meminta seorang teman meninjau satu catatan. Indikatornya bukan perubahan pilihan politik, melainkan kemampuan menelusuri sumber, membedakan fakta dan interpretasi, mempertimbangkan keberatan, serta menjelaskan keputusan membagikan, menunda, atau mengoreksi informasi.
+
+## Metode kajian
 
 Makalah ini merupakan kajian pustaka naratif dan analisis konseptual. Empat artikel yang telah dipilih karena relevansinya terhadap topik dibaca dan dibandingkan berdasarkan mekanisme pembentukan *echo chamber*, dampak komunikasi, serta rekomendasi penanganan.
 
@@ -140,19 +150,31 @@ Contohnya, ketika seorang teman membagikan informasi yang belum terverifikasi, t
 
 Tujuannya bukan mencegah perbedaan pendapat, tetapi menciptakan kondisi agar perbedaan dapat dibicarakan tanpa menghilangkan martabat masing-masing pihak.
 
-### TAIDA sebagai strategi komunikasi literasi digital
+### TAIDA sebagai rancangan pesan persuasif
 
-TAIDA mencakup *Target, Attention, Interest, Desire,* dan *Action*. Kerangka ini dapat diterapkan dalam rancangan komunikasi untuk meningkatkan kesadaran mahasiswa mengenai ruang gema.
+TAIDA (*Target, Attention, Interest, Desire, Action*) digunakan untuk merancang pesan dalam makalah ini, bukan hanya sebagai teori yang dijelaskan kepada pembaca. Sasaran perubahan adalah kebiasaan verifikasi dan dialog, bukan keseragaman pandangan.
 
-| Tahap | Tujuan | Contoh pendekatan |
+| Tahap | Fungsi pesan dalam makalah | Keluaran yang diharapkan |
 |---|---|---|
-| Target | Mengenali kebutuhan audiens | Mahasiswa yang aktif memperoleh informasi melalui media sosial |
-| Attention | Membantu audiens menyadari persoalan | Menunjukkan bahwa dua orang dapat menerima rekomendasi informasi berbeda mengenai isu yang sama |
-| Interest | Menghubungkan persoalan dengan solusi | Mendemonstrasikan cara memeriksa sumber primer dan membandingkan konteks berita |
-| Desire | Menghubungkan solusi dengan manfaat bagi audiens | Membantu mahasiswa melihat manfaat memperoleh informasi yang lebih beragam dan membentuk opini secara mandiri |
-| Action | Menghasilkan tindakan yang dapat diperiksa | Menyepakati pemeriksaan klaim melalui sumber independen sebelum membagikannya |
+| Target | Menyasar mahasiswa yang membaca dan membagikan informasi isu publik | Tiga catatan pemeriksaan dalam tujuh hari dan satu tinjauan teman |
+| Attention | Mengontraskan banyaknya dukungan di beranda dengan mutu bukti; menggunakan temuan Soffi et al. dan Kartika | Pembaca mampu menjelaskan mengapa popularitas bukan ukuran kebenaran |
+| Interest | Menunjukkan cara menelusuri sumber, membandingkan perspektif kredibel, dan memilih alternatif tindakan | Pembaca dapat menjelaskan proses pemeriksaan satu klaim |
+| Desire | Menghubungkan verifikasi dengan kredibilitas pribadi dan kualitas dialog, dengan mempertimbangkan biaya waktu dan batas bukti | Pembaca memahami manfaat dan keterbatasan kebiasaan tersebut |
+| Action | Menawarkan latihan tujuh hari dengan pemicu, keluaran, pemeriksaan teman dan jalur koreksi | Catatan keputusan serta revisi yang dapat diperiksa |
 
-TAIDA bukan teknik memaksa seseorang menyetujui suatu pandangan. Penerapannya dalam konteks ini harus memberi ruang bagi audiens untuk bertanya, mengoreksi pesan, atau menolak usulan. Keberhasilan tidak cukup diukur dari jumlah likes atau persetujuan, tetapi dari tindakan dan kualitas penilaian informasi.
+#### Interest: bagaimana cara pemeriksaan membantu?
+
+Contoh hipotetis: sebuah unggahan menyebut bahwa kebijakan kampus baru berlaku bagi semua mahasiswa. Sebelum meneruskan, buka pengumuman resmi untuk memeriksa tanggal, lingkup dan pengecualian; bandingkan dengan penjelasan independen yang relevan. Jika pengumuman hanya berlaku pada kelompok tertentu, tulis ulang pesan sesuai lingkupnya. Jika sumber belum tersedia, tandai klaim sebagai belum terverifikasi. Ini adalah ilustrasi, bukan kejadian kampus yang dilaporkan.
+
+Alternatif langsung meneruskan unggahan lebih cepat tetapi berisiko menghilangkan konteks. Mengikuti akun dengan pandangan beragam dapat memperluas paparan, tetapi tidak otomatis meningkatkan mutu bukti. Verifikasi klaim dan dialog terarah memerlukan waktu lebih banyak, namun menghasilkan alasan keputusan yang dapat diperiksa. AI boleh membantu merumuskan pertanyaan pembanding, tetapi tidak menggantikan pembacaan sumber asli.
+
+#### Desire: manfaat yang layak diperjuangkan
+
+Sebagai mahasiswa, Anda tidak perlu mengganti keyakinan agar menjadi komunikator yang lebih baik. Anda dapat mempertahankan pendapat sembari menghindari penyebaran klaim yang belum jelas. Manfaat langsung yang diharapkan adalah dapat menjelaskan dasar pendapat ketika ditanya teman dan memiliki cara mengoreksi informasi tanpa menyerang orang yang menyampaikannya.
+
+Dasar manfaat tersebut berasal dari temuan Kartika (2026) mengenai pentingnya literasi digital dalam pembentukan opini dan Soffi et al. (2025) mengenai keterkaitan homogenitas informasi dengan keterbatasan dialog. Raza et al. (2025) menggambarkan solidaritas internal sekaligus polarisasi antarkelompok; Amri dan Yandri (2025) menekankan perlunya tata kelola platform selain literasi individu. Temuan ini memberi alasan untuk mencoba pemeriksaan informasi, tetapi tidak membuktikan bahwa latihan tujuh hari dalam makalah ini menurunkan polarisasi.
+
+Ada trade-off: pemeriksaan menghabiskan waktu, sumber independen dapat sulit ditemukan, dan diskusi lintas pandangan dapat menimbulkan ketegangan. Karena itu, prioritaskan klaim yang penting atau hendak dibagikan; tidak perlu memeriksa setiap unggahan. Jika sumber tidak memadai, menunda penyebaran adalah hasil yang sah. Jangan memaksakan dialog dengan akun yang melakukan pelecehan, dan jangan menyamakan klaim tanpa bukti dengan sumber yang dapat diperiksa hanya demi keberagaman. Nilai latihan terletak pada mutu alasan dan keterbukaan terhadap koreksi, bukan banyaknya informasi atau perubahan sikap politik.
 
 ### Komunikasi komunitas dan publik
 
@@ -191,6 +213,38 @@ Sebagai rancangan latihan KIPP yang dapat diuji dalam kelompok mahasiswa, fasili
 
 Rancangan ini merupakan usulan, bukan kegiatan yang telah dilaksanakan. Efektivitasnya perlu dinilai melalui uji yang terdokumentasi, bukan diasumsikan berdasarkan partisipasi saja.
 
+## Ajakan tindakan: uji kebiasaan verifikasi selama tujuh hari
+
+Mulailah pada unggahan isu publik berikutnya yang ingin Anda teruskan, paling lambat 24 jam setelah membaca makalah ini. Siapkan catatan pribadi di aplikasi catatan atau kertas. Luangkan sekitar 10–15 menit untuk satu klaim; jika waktu atau sumber tidak cukup, tunda penyebaran dan catat alasannya.
+
+| Waktu/pemicu | Tindakan | Keluaran dan pemeriksaan |
+|---|---|---|
+| Hari 1, sebelum meneruskan unggahan pertama | Tuliskan klaim persis, dugaan awal, dan alasan ingin membagikannya; telusuri sumber primer jika tersedia | Catatan pertama: klaim, tautan, tanggal, status bukti, keputusan |
+| Hari 2–6, saat menemukan klaim berikutnya | Ulangi minimal dua kali; bandingkan dengan sumber independen yang kredibel dan rangkum satu keberatan yang relevan | Minimal tiga catatan total; pisahkan fakta, interpretasi dan ketidakpastian |
+| Hari 6 atau 7 | Dengan persetujuan teman, minta ia memeriksa satu catatan dan menilai apakah rangkuman perspektif lain akurat | Satu komentar tinjauan dan respons atau revisi yang tercatat |
+| Hari 7 | Tinjau catatan menggunakan kriteria di bawah dan tentukan satu kebiasaan yang akan dilanjutkan | Ringkasan singkat tentang perubahan alasan, hambatan, dan tindak lanjut |
+
+Jika tidak ada klaim yang ingin dibagikan, pilih klaim publik yang benar-benar dijumpai untuk latihan tanpa harus menyebarkannya. Jika teman tidak bersedia, lakukan pemeriksaan mandiri dan tandai tinjauan teman belum tersedia; jangan mengarang feedback.
+
+### Format catatan pemeriksaan
+
+| Elemen | Yang perlu dicatat |
+|---|---|
+| Klaim | Pernyataan spesifik, konteks dan tanggal |
+| Sumber | Tautan sumber awal, sumber primer jika tersedia, dan sumber pembanding independen |
+| PASK | Dugaan awal, sikap terhadap perbedaan, keterampilan pemeriksaan dan pengetahuan yang masih kurang |
+| Perspektif lain | Rangkuman keberatan yang kredibel tanpa serangan pribadi |
+| Keputusan | Bagikan dengan konteks, tunda, tidak bagikan, atau koreksi; sertakan alasan |
+| Respons dan adaptasi | Masukan teman apabila ada, koreksi, serta alasan perubahan atau keputusan mempertahankan penilaian |
+
+### Pemeriksaan hasil dan jalur koreksi
+
+Target awal adalah tiga catatan dan satu tinjauan teman. Untuk setiap catatan, periksa empat indikator: (1) klaim dan konteks jelas; (2) sumber dapat ditelusuri atau ketidaktersediaannya dinyatakan; (3) perspektif lain dirangkum secara adil; (4) keputusan sesuai kekuatan bukti. Beri tanda ya atau belum pada setiap indikator. Jika ada indikator belum terpenuhi, revisi catatan atau pertahankan keputusan menunda. Bandingkan catatan pertama dengan terakhir untuk refleksi, bukan sebagai pengukuran kausal efektivitas latihan.
+
+Jika informasi yang sudah terlanjur dibagikan ternyata keliru, kirim koreksi pada kanal yang sama sejauh layak, sertakan sumber, dan jelaskan bagian yang berubah. Jangan mengunggah percakapan pribadi tanpa izin. Jika AI dipakai, catat perannya dan periksa keluarannya terhadap sumber. Latihan ini adalah rancangan tindakan yang belum dilaksanakan atau diuji oleh penulis; tidak ada hasil peserta yang diklaim.
+
+**Ajakan awal:** pada unggahan berikutnya, jangan langsung menekan tombol bagikan. Luangkan waktu untuk memeriksa klaim dan buat catatan pertama dalam 24 jam.
+
 ## Diskusi dan keterbatasan
 
 Keempat sumber yang dikaji memberikan penjelasan yang saling melengkapi tentang pengaruh algoritma dan perilaku sosial terhadap ruang publik digital. Namun, metode dan ruang lingkupnya berbeda. Dua studi netnografi terutama membahas diskursus politik dalam konteks tertentu, sedangkan dua kajian literatur menyintesis penelitian yang telah ada. Karena itu, hasilnya tidak dapat digunakan untuk menyimpulkan bahwa semua pengguna Generasi Z mengalami echo chamber dengan intensitas yang sama. Tidak terdapat pengukuran khusus dalam makalah ini mengenai seberapa besar algoritma menyebabkan polarisasi dibandingkan faktor individu dan kelompok.
@@ -205,11 +259,13 @@ Echo chamber merupakan permasalahan penting karena membatasi peluang individu me
 
 Konsep KIPP menyediakan pendekatan untuk memahami serta merespons permasalahan tersebut. PASK membantu individu mengevaluasi cara menafsirkan informasi; komunikasi berpusat pada person membantu dialog lintas pandangan; TAIDA mendukung perubahan kesadaran menuju tindakan konkret; dan II, CI, serta AI dapat digunakan secara komplementer dengan pengawasan manusia. Pada tingkat masyarakat, literasi digital juga perlu didukung oleh pengelolaan platform yang bertanggung jawab.
 
+Untuk memulai, pembaca diajak membuat catatan pertama dalam 24 jam, melengkapi minimal tiga pemeriksaan selama tujuh hari, serta meminta tinjauan teman apabila ia bersedia.
+
 Pada akhirnya, keberhasilan komunikasi tidak terletak pada hilangnya seluruh perbedaan. Komunikasi yang sehat memungkinkan seseorang mempertahankan pendapat dengan alasan yang dapat diperiksa, mendengarkan perspektif lain, mengakui keterbatasan, dan mengubah pandangan apabila memperoleh bukti yang lebih kuat.
 
 ## Deklarasi penggunaan AI {.unnumbered}
 
-ChatGPT digunakan untuk membantu menyusun struktur, menyintesis empat referensi yang dipilih, dan merumuskan hubungan konseptual dengan materi KIPP. Naskah ini merupakan draft kajian yang perlu ditinjau kembali oleh penulis terhadap referensi asli dan materi kelas sebelum diserahkan. Tidak ada data responden, hasil pengujian, atau kutipan wawancara yang dibuat untuk makalah ini.
+AI digunakan untuk membantu menyusun struktur, menyintesis empat referensi yang dipilih, dan merumuskan hubungan konseptual dengan materi KIPP. AI juga digunakan untuk membantu merevisi pesan persuasif berdasarkan rubrik TAIDA.
 
 ## Daftar pustaka {.unnumbered}
 

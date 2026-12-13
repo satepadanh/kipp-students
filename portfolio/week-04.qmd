@@ -38,6 +38,15 @@ Saya membahas mengenai dampak perkembangan Artificial Intelligence dalam kehidup
 | Technical peer | “AI dapat meningkatkan productivity melalui automation dan decision support, tetapi ada trade-off seperti hallucination, bias dari training data, privacy risk, dan potensi overreliance. Karena itu output tetap perlu validation dan human oversight.” | Menggunakan jargon karena audiens memiliki pemahaman teknis |
 | Public | “AI dapat memberi manfaat besar dalam pendidikan, pekerjaan, layanan publik, dan kehidupan sehari-hari. Namun, pengguna tetap perlu menyadari bahwa AI dapat menghasilkan informasi yang salah atau bias dan dapat memengaruhi privasi serta dunia kerja. Karena itu, penggunaan AI perlu disertai literasi dan pengawasan manusia.” | Bahasa lebih netral, inklusif, dan membahas dampak yang relevan bagi masyarakat luas |
 
+## Rancangan tambahan sesuai karakter sasaran
+
+Dua versi berikut disusun pada tahap revisi untuk melengkapi karakter manager dan customer yang diminta dalam tugas. Keduanya merupakan rancangan pesan, bukan bukti percakapan yang telah dilakukan.
+
+| Target/character | Versi language | Alasan adaptasi |
+|---|---|---|
+| Manager | “AI dapat membantu tim mempercepat pekerjaan rutin, tetapi hasilnya tetap perlu diperiksa karena ada risiko kesalahan, kebocoran data, ketergantungan, dan perubahan kebutuhan keterampilan. Saya mengusulkan uji terbatas pada satu pekerjaan berisiko rendah, dengan penanggung jawab pemeriksaan hasil sebelum penggunaan diperluas.” | Decision brief: menonjolkan dampak organisasi, risiko, alternatif dan keputusan yang diperlukan. |
+| Customer | “AI dapat membantu kami memberikan layanan dengan lebih cepat. Namun, jawabannya bisa keliru dan informasi pribadi perlu dilindungi. Periksa kembali informasi penting, jangan memasukkan data sensitif, dan mintalah bantuan petugas manusia apabila jawaban AI belum memadai.” | Service instruction: menjelaskan manfaat yang langsung dirasakan, langkah aman dan jalur bantuan. |
+
 ## Evidence understanding
 
 Perbedaan respons terlihat dari jenis penjelasan yang dibutuhkan oleh masing-masing audiens. Pada teman sebaya, contoh penggunaan sehari-hari lebih mudah dipahami dibandingkan penjelasan teknis. Untuk orang yang lebih tua dan anak-anak, saya perlu mengurangi istilah asing dan menggunakan contoh yang lebih konkret.
@@ -46,11 +55,45 @@ Sementara itu, kepada technical peer saya dapat menggunakan istilah seperti hall
 
 ## Analisis dan batas
 
-Meaning utama tidak berubah: AI dapat memberikan manfaat, tetapi juga memiliki risiko sehingga penggunaannya tetap membutuhkan pertimbangan manusia.
+### Ketepatan konsep: meaning, language, dan repertoire
 
-Yang berubah adalah aspek yang saya tonjolkan. Kepada anak-anak dan orang yang lebih tua, saya lebih menekankan keamanan dan pemeriksaan ulang. Kepada teman, saya menggunakan contoh yang dekat dengan kehidupan sehari-hari. Kepada technical peer, penjelasan menjadi lebih spesifik mengenai risiko teknis. Untuk publik, saya membahas dampaknya secara lebih luas terhadap kehidupan masyarakat.
+Meaning adalah inti pengertian yang hendak diterima target, sedangkan language merupakan cara mengodekan pengertian tersebut melalui pilihan kata, istilah, contoh, dan tingkat detail. Repertoire adalah pilihan bentuk atau strategi komunikasi, misalnya percakapan personal, analogi, penjelasan teknis, usulan keputusan, petunjuk layanan, dan pengumuman publik. Mengganti kata saja belum tentu cukup apabila kebutuhan tindakan target juga berbeda.
 
-AI digunakan untuk memilik kata-kata yang tepat dalam pengerjaan portofolio
+Dalam kasus ini, core meaning terdiri atas tiga unsur: AI dapat membantu pekerjaan; AI memiliki risiko dan keterbatasan; serta manusia tetap perlu menilai hasil dan menjaga keamanan penggunaan. Ketiga unsur tersebut harus dipertahankan. Risiko perubahan jenis pekerjaan tidak dijelaskan secara eksplisit dalam setiap pesan awal. Karena itu, versi singkat tersebut mempertahankan inti pesan, tetapi tidak semuanya memuat seluruh rincian fakta. Jika pesan digunakan sebagai penjelasan lengkap, rincian yang relevan perlu ditambahkan tanpa mengubah inti atau menjanjikan manfaat yang belum terbukti.
+
+### Cara kerja prinsip: dari kebutuhan person menuju pemahaman
+
+Adaptasi dimulai dengan memperkirakan tujuan, pengetahuan awal, dan kebutuhan target. Perkiraan ini menentukan istilah serta bentuk pesan yang dipilih. Pesan kemudian perlu diperiksa melalui respons target. Bila target belum memahami makna atau tindakan yang diperlukan, penjelasan disesuaikan dan pemahaman diperiksa kembali. Dengan demikian, alurnya adalah person dan character → objective dan state → repertoire dan language → response → adaptation.
+
+PASK membantu menjelaskan mekanisme tersebut. Perception berkaitan dengan bagaimana target menafsirkan istilah AI; Attitude berkaitan dengan keterbukaan terhadap manfaat dan risikonya; Skill berkaitan dengan kemampuan memeriksa informasi dan menggunakan AI secara aman; Knowledge berkaitan dengan pengetahuan awal target tentang cara kerja dan batas AI. Sebagai contoh, istilah hallucination dapat efisien untuk technical peer yang telah memahaminya, tetapi bagi pengguna awam istilah “jawaban yang terdengar meyakinkan tetapi keliru” lebih langsung menunjukkan alasan untuk melakukan verifikasi.
+
+Adaptasi tidak berarti mengasumsikan semua orang dengan usia atau peran sama memiliki pengetahuan yang sama. Usia dan peran hanya petunjuk awal. Jika seorang target ternyata memiliki pengetahuan teknis yang tinggi, penggunaan analogi sederhana dapat diganti dengan uraian yang lebih rinci.
+
+### Analisis konteks dan pilihan komunikasi
+
+| Karakter | Kebutuhan yang diperkirakan | Repertoire dan mekanisme | Risiko dan alternatif |
+|---|---|---|---|
+| Friend | Relevansi dalam kegiatan sehari-hari | Percakapan informal dan contoh tugas menghubungkan konsep dengan pengalaman | Bahasa terlalu santai dapat mengaburkan risiko; tambahkan contoh konkret jika diperlukan. |
+| Technical peer | Ketepatan mekanisme dan batas sistem | Istilah teknis merangkum konsep yang telah dikenal | Jargon tidak menjamin pemahaman bersama; definisikan istilah bila target menafsirkannya berbeda. |
+| Manager (rancangan) | Dasar pengambilan keputusan | Decision brief menghubungkan efisiensi, risiko, dan uji terbatas | Manfaat belum terukur; jangan menjanjikan penghematan tertentu tanpa data. |
+| Customer (rancangan) | Langkah aman dan bantuan yang tersedia | Petunjuk layanan mengubah peringatan umum menjadi tindakan yang dapat dilakukan | Jalur petugas manusia harus benar-benar tersedia sebelum ditawarkan dalam layanan nyata. |
+| Public | Konteks yang cukup bagi audiens heterogen | Penjelasan netral dengan manfaat, risiko dan tanggung jawab | Pesan umum belum menjawab kebutuhan tiap pengguna; sediakan penjelasan lanjutan jika diperlukan. |
+| Orang dengan usia tua | Penjelasan yang mudah diikuti bila belum terbiasa dengan AI | Contoh pekerjaan dan bahasa tanpa jargon | Tidak semua orang lanjut usia awam teknologi; konfirmasi pengetahuan awal. |
+| Anak kecil | Contoh konkret dan aturan penggunaan aman | Analogi pembantu pintar dan arahan meminta bantuan orang dewasa | Analogi dapat menimbulkan kesan AI selalu memahami pertanyaan; tekankan bahwa hasilnya bisa keliru. |
+
+Dalam konteks ini, penggunaan satu pesan teknis untuk seluruh audiens memang lebih hemat waktu, tetapi menambah beban pemahaman pengguna awam. Sebaliknya, penyederhanaan seluruh pesan dapat menghilangkan rincian yang diperlukan technical peer atau manager. Pilihan yang lebih sesuai adalah mempertahankan core meaning, kemudian menyesuaikan kedalaman penjelasan dan action berdasarkan kebutuhan yang diperiksa.
+
+### Dasar bukti, evaluasi, dan batas klaim
+
+Bukti yang tersedia dalam portofolio ini adalah lima versi pesan awal beserta alasan adaptasinya. Catatan awal menunjukkan bahwa contoh sehari-hari dinilai lebih mudah dipahami oleh teman sebaya dan istilah teknis dipilih untuk technical peer. Namun, tidak tersedia transkrip, kutipan respons target, atau hasil uji pemahaman yang dapat diperiksa. Oleh sebab itu, penilaian tentang kemudahan memahami pesan masih merupakan refleksi, bukan bukti terverifikasi bahwa target memahami seluruh core meaning.
+
+Untuk menguji pemahaman, saya dapat meminta satu target menjelaskan kembali manfaat AI, satu risikonya, dan tindakan yang perlu dilakukan sebelum mempercayai hasil AI. Apabila target hanya mengingat manfaat tetapi tidak memahami risiko, saya perlu memperjelas contoh kesalahan AI dan meminta target mengulangi kembali tindakan yang dipahami. Indikator keberhasilan adalah target mampu menyampaikan ketiga unsur tersebut dengan kata-katanya sendiri, bukan sekadar mengatakan bahwa ia mengerti. Rancangan uji ini belum dilaksanakan atau didokumentasikan dalam portofolio ini.
+
+Kesimpulan saya adalah bahwa keberhasilan adaptasi language tidak dapat dinilai hanya dari variasi gaya bahasa. Pesan harus menjaga ketepatan meaning, memenuhi kebutuhan target, dan menghasilkan pemahaman yang dapat diperiksa melalui respons aktual. Perbedaan repertoire merupakan sarana untuk mencapai tujuan tersebut, bukan tujuan akhir.
+
+### Penggunaan AI
+
+AI digunakan untuk membantu memilih kata-kata yang sesuai dalam pengerjaan portofolio. Pada tahap revisi, ChatGPT membantu memperjelas analisis konsep serta menyusun rancangan tambahan untuk manager dan customer. Rancangan tersebut bukan transkrip interaksi aktual. Penulis perlu memeriksa kesesuaiannya dengan materi KIPP, pengalaman pribadi, dan batas bukti yang tersedia sebelum menyampaikan karya sebagai penilaian diri.
 
 ## Self-assessment
 

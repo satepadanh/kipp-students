@@ -46,6 +46,26 @@ Dua teman ingin makan di kantin FISIP karena pilihan makanannya lebih beragam, s
 
 Saya menyampaikan bahwa saya sama sekali belum pernah makan di kantin FISIP. Dalam konteks saya yang baru mengajukan surat pengunduran diri, hal itu memberikan pertimbangan tambahan untuk memilih kantin FISIP. Setelah saya menyampaikan hal tersebut, kami semua menyepakati pilihan kantin FISIP.
 
+### Analisis prinsip dan mekanisme negosiasi
+
+Position adalah pilihan yang dinyatakan, sedangkan interest adalah alasan atau kebutuhan yang mendasarinya. Constraint membatasi pilihan yang layak, sementara authority menentukan siapa yang berhak menyetujui atau menolak pilihan tersebut. Dalam kasus ini, posisi teman keempat adalah kantin fakultas dan kepentingannya adalah kemudahan akses. Sebaliknya, alasan teman ketiga memilih kos belum diketahui; saya tidak dapat menyimpulkan bahwa ia ingin berhemat atau sedang lelah tanpa bertanya. Membedakan posisi dari kepentingan mencegah saya menawarkan solusi berdasarkan dugaan yang belum diperiksa.
+
+Common ground bukan berarti seluruh peserta memiliki preferensi yang sama. Tujuan bersama untuk menentukan makan siang memberi dasar untuk membandingkan pilihan, sedangkan masing-masing peserta tetap berhak memilih apakah akan ikut. Saya bertindak sebagai peserta negosiasi, bukan pemimpin yang memiliki kewenangan akhir. Informasi bahwa saya belum pernah makan di kantin FISIP menambahkan nilai pengalaman baru pada opsi yang sebelumnya terutama dipertimbangkan karena variasi makanan. Konteks pengunduran diri membuat pertimbangan tersebut relevan bagi saya, tetapi tidak otomatis menjadi kewajiban bagi teman lain untuk mengalah.
+
+Dalam kerangka PASK, perception membantu membedakan pilihan yang teramati dari dugaan tentang motivasi; attitude membantu menghargai preferensi yang berbeda; skill diperlukan untuk mendengarkan, merangkum, dan menyampaikan pertimbangan tanpa memaksa; knowledge mengenai pilihan lokasi dan kebutuhan peserta membantu menilai opsi. Keterampilan discovery masih dapat ditingkatkan karena alasan teman yang ingin makan di kos belum teridentifikasi secara jelas.
+
+### Multi-state TAIDA dan validasi respons
+
+| Tahap | Penerapan pada kasus | Batas interpretasi |
+|---|---|---|
+| Target | Empat teman yang ikut menentukan tempat makan | Kebutuhan setiap teman tidak seluruhnya diketahui |
+| Attention | Saya menyampaikan bahwa saya belum pernah makan di kantin FISIP | Tidak ada catatan respons masing-masing teman terhadap informasi tersebut |
+| Interest | Variasi makanan dan kesempatan mencoba tempat baru menjadi alasan yang relevan | Dua teman sudah menginginkan FISIP sejak awal; perubahan minat teman lainnya tidak tercatat |
+| Desire | Peserta memiliki preferensi tempat makan yang berbeda | Persetujuan akhir tidak membuktikan bahwa semua orang sama-sama menginginkan FISIP |
+| Action | Kelompok menyepakati FISIP dan makan bersama | Tidak ada pengukuran kepuasan masing-masing peserta |
+
+State tidak harus berubah secara seragam pada semua person. Dua teman sudah menunjukkan preferensi terhadap FISIP, sedangkan dua teman lain memiliki pilihan berbeda. Informasi baru dapat memengaruhi penilaian terhadap alternatif, tetapi saya tidak dapat memastikan proses perubahan state setiap teman hanya dari kesepakatan akhir. Dalam kasus ini, tindakan makan bersama merupakan bukti bahwa keputusan dilaksanakan, bukan bukti bahwa seluruh preferensi pribadi berubah.
+
 ## Options, trade-off, dan agreement
 
 | Opsi | Benefit | Trade-off |
@@ -56,6 +76,12 @@ Saya menyampaikan bahwa saya sama sekali belum pernah makan di kantin FISIP. Dal
 
 Kesepakatan akhir: kami makan siang bersama di kantin FISIP. Semua anggota menyetujui pilihan tersebut. Tidak ada specific disagreement yang saya ingat setelah keputusan dibuat.
 
+### Evaluasi alternatif dan trade-off
+
+Tiga opsi pada tabel di atas merupakan pilihan yang diingat dari diskusi. Untuk latihan berikutnya, ada alternatif tambahan yang dapat dipertimbangkan: memberikan kesempatan kepada teman yang ingin makan di kos untuk tidak ikut, atau memilih FISIP kali ini dan menawarkan lokasi lain pada pertemuan berikutnya apabila masih memungkinkan. Opsi pertama mempertahankan kebebasan memilih, tetapi mengurangi kesempatan makan bersama; opsi kedua mengakomodasi preferensi secara bergiliran, tetapi membutuhkan kesempatan bertemu kembali yang belum tentu tersedia setelah pengunduran diri saya. Alternatif tersebut merupakan refleksi setelah kejadian, bukan usulan yang saya ingat telah disampaikan.
+
+Keputusan berdasarkan pertimbangan pengalaman baru berbeda dari voting mayoritas. Voting dapat mempercepat keputusan, tetapi tidak menjelaskan apakah kebutuhan minoritas telah diperhatikan. Dalam kasus ini, persetujuan semua anggota memungkinkan sufficient agreement untuk makan siang bersama, tanpa mensyaratkan kesamaan preferensi awal. Saya tidak mengingat adanya dissent setelah keputusan dibuat, tetapi ketiadaan dissent yang tercatat bukan bukti bahwa setiap orang bebas dari keberatan atau sepenuhnya puas.
+
 ## Relationship review, evidence, dan AI
 
 - Percakapan tersebut dirangkum berdasarkan ingatan saya. Tidak ada dokumentasi percakapan yang dilampirkan.
@@ -63,6 +89,23 @@ Kesepakatan akhir: kami makan siang bersama di kantin FISIP. Semua anggota menye
 - Saya melihat bahwa pertimbangan personal dapat membantu kelompok menemukan keputusan bersama, tetapi tetap penting untuk memastikan bahwa orang yang awalnya memiliki preferensi berbeda juga merasa nyaman dengan keputusan tersebut.
 - AI digunakan untuk menyusun dan memparafrasekan cerita serta membantu mengorganisasi stakeholder map.
 - Next practice: menanyakan lebih lanjut alasan setiap orang dan memastikan keputusan bersama tidak hanya mengikuti preferensi mayoritas.
+
+### Jejak bukti dan batas penalaran
+
+| Pengamatan berdasarkan ingatan | Interpretasi | Batas bukti |
+|---|---|---|
+| Dua teman memilih FISIP karena variasi makanan | Position memiliki interest yang dinyatakan | Tidak ada rincian pilihan makanan |
+| Satu teman memilih kos, satu memilih kantin fakultas karena dekat | Preferensi dan constraint berbeda | Alasan memilih kos tidak diketahui |
+| Saya menyampaikan belum pernah makan di FISIP | Penambahan informasi relevan yang dapat mengubah penilaian alternatif | Tidak ada transkrip atau tanggapan individual |
+| Semua menyepakati FISIP dan makan bersama | Agreement diikuti action menurut ingatan saya | Tidak ada dokumentasi independen atau evaluasi kepuasan |
+
+Urutan kejadian mendukung interpretasi bahwa pertimbangan saya membantu proses negosiasi, tetapi tidak cukup untuk membuktikan bahwa pernyataan saya adalah satu-satunya penyebab keputusan. Saya juga tidak dapat menyimpulkan kualitas hubungan jangka panjang hanya dari keberhasilan makan bersama.
+
+### Next practice dan evaluasi hubungan
+
+Pada negosiasi berikutnya, saya akan menanyakan alasan setiap pilihan, merangkum kepentingan yang telah dikonfirmasi, dan menawarkan opsi yang mempertimbangkan batas masing-masing peserta. Contoh pertanyaan yang dapat digunakan adalah “Apa pertimbangan utama kalian memilih tempat itu?” dan “Apakah ada yang keberatan jika kita memilih tempat ini?” Pertanyaan ini merupakan rancangan latihan, bukan kutipan percakapan masa lalu.
+
+Sebelum melaksanakan keputusan, saya akan memastikan siapa yang bersedia ikut dan memberi kesempatan untuk menolak tanpa tekanan. Bila ada keberatan mengenai jarak atau waktu, saya akan meninjau ulang pilihan atau menyepakati cara partisipasi yang berbeda. Setelah kegiatan, saya dapat menanyakan apakah pilihan tersebut cukup nyaman bagi peserta dan mencatat masukan untuk keputusan berikutnya. Indikator evaluasinya adalah alasan tiap peserta dapat dirangkum dengan tepat, keberatan tidak diabaikan, pilihan dapat dijalankan, dan hubungan tetap dihargai. Belum ada hasil evaluasi tambahan tersebut pada kasus ini.
 
 ## Self-assessment
 

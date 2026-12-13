@@ -31,7 +31,7 @@ Memisahkan event, fact, story, emotion, internal character, choice, dan action.
 | Lapisan | Catatan Diri |
 |---|---|
 | Fact | Saya ditunjuk oleh OSIS; naskah pidato dinilai kurang |
-| Initial story | "Kalau naskah dan penampilan saya dianggap kurang, berarti memang sebenarnya saya tidak pentas ditunjuk sebagai perwakilan sekolah" |
+| Initial story | "Kalau naskah dan penampilan saya dianggap kurang, berarti memang sebenarnya saya tidak pantas ditunjuk sebagai perwakilan sekolah" |
 | Emotion/body signal | Tidak semangat, tidak percaya diri, kecewa dengan diri sendiri |
 | Reactive character | “Defender” yang ingin menjelaskan bahwa waktu untuk membuat naskah dan latihan terlalu sedikit dan "Critic" yang terus mencari-cari kesalahan dan kekurangan diri |
 | Desired character | "Learner" yang tidak menyangkal kritik yang dapat meningkatkan hasil dan memakai kritik tersebut untuk memperbaiki performa |
@@ -49,6 +49,16 @@ Initial story melampaui fakta: Fakta yang saya miliki hanya menunjukkan bahwa na
 Alternative pertama paling berguna karena paling sesuai dengan fakta dan membantu saya melihat kritik sebagai sesuatu yang masih bisa diperbaiki, bukan sebagai bukti bahwa saya tidak mampu mewakili sekolah.
 
 
+## Analisis prinsip komunikasi intra-self
+
+Komunikasi intra-self adalah proses menafsirkan pengalaman, berdialog dengan diri sendiri, dan memilih respons sebelum bertindak. Dalam episode ini, kritik teman merupakan stimulus; penilaian bahwa saya tidak pantas mewakili sekolah merupakan interpretasi atau *story*, bukan fakta yang langsung mengikuti stimulus tersebut. Emosi kecewa dan kehilangan kepercayaan diri adalah respons terhadap interpretasi itu, bukan bukti bahwa interpretasinya benar.
+
+Dilihat dari PASK, perubahan terutama terjadi pada *perception* (membedakan kualitas latihan saat itu dari kemampuan diri secara keseluruhan) dan *attitude* (menerima kritik sebagai kesempatan belajar). *Skill* diperlukan untuk mengolah masukan menjadi revisi naskah dan latihan, sedangkan *knowledge* berkaitan dengan pemahaman atas isi pidato dan aspek performa yang perlu diperbaiki. Keempatnya saling mendukung, tetapi tidak identik: mengetahui kekurangan belum tentu membuat saya bersedia menerima kritik atau mampu memperbaikinya.
+
+Peran Defender sebenarnya memiliki fungsi yang berguna, yaitu mengenali keterbatasan waktu persiapan. Namun, jika digunakan hanya untuk membenarkan kekurangan, peran tersebut dapat menghambat perbaikan. Critic membantu mengenali kemungkinan kesalahan, tetapi menjadi tidak produktif ketika penilaian terhadap hasil kerja digeneralisasi menjadi penilaian terhadap harga diri. Learner mempertahankan informasi yang berguna dari keduanya tanpa menerima kesimpulan yang tidak didukung fakta.
+
+Dalam konteks lomba dengan waktu terbatas, menyangkal kritik dapat menghemat waktu diskusi tetapi berisiko mempertahankan kekurangan. Terus mempertanyakan kelayakan diri juga menghabiskan perhatian tanpa menghasilkan perbaikan. Memilih narasi bahwa kritik menggambarkan kondisi latihan saat ini lebih relevan karena mengarahkan perhatian pada tindakan yang masih berada dalam kendali saya. Narasi tentang potensi yang dilihat OSIS dapat membantu motivasi, tetapi alasan pemilihan saya oleh OSIS tidak diketahui secara pasti. Karena itu, narasi tersebut tidak saya perlakukan sebagai fakta.
+
 ## Internal conversation dan agreement
 
 > **Defender:** "Waktu persiapan memang sedikit. Wajar aja kalo naskah dan performaku ngga sebagus itu.”  
@@ -57,13 +67,15 @@ Alternative pertama paling berguna karena paling sesuai dengan fakta dan membant
 
 **Internal agreement:** sebelum perlombaan, saya akan memperbaiki naskah, menutup kekurangan, dan semakin berlatih agar pidato yang akan saya sampaikan saat lomba menjadi lebih baik.
 
+Peralihan dari reaksi menuju respons terjadi ketika saya tidak lagi menjadikan rasa kecewa sebagai satu-satunya dasar keputusan. Saya memilih menerima informasi yang berguna dari kritik, memperbaiki naskah, dan melanjutkan latihan. Respons apresiatif dalam konteks ini berarti menghargai manfaat masukan tanpa menganggap setiap kritik pasti benar. Percakapan internal di atas merupakan rekonstruksi berdasarkan ingatan, bukan transkrip yang direkam saat kejadian.
+
 ## Evidence tindakan
 
 - Sertifikat juara 3 lomba Pidato Bahasa Inggris yang dilaksanakan di sekolah Future Gate pada tahun 2017 (Sertifikat disimpan oleh ayah di rumah di Jakarta dan masih belum ditemukan)
 - Naskah pidato dengan banyak coretan yang ditulis diatas kertas binder berwarna (Kertas disimpan di rumah di Jakarta; keberadaan naskah saat ini belum dapat dipastikan)
 - Saya ditunjuk oleh OSIS secara verbal, sehingga tidak ada bukti yang dapat mendukung proses ditunjuknya saya untuk lomba.
 
-Meskipun bukti fisik belum dapat ditampilkan, hasil lomba berupa perolehan juara 3 tetap menjadi hasil akhir utama dari proses persiapan dan perbaikan yang saya lakukan.
+Berdasarkan ingatan saya, tindakan yang dilakukan setelah internal agreement adalah memperbaiki naskah dan melanjutkan latihan, kemudian mengikuti perlombaan dan memperoleh juara 3. Hasil tersebut konsisten dengan narasi bahwa kekurangan saat latihan tidak menentukan kemampuan akhir secara mutlak. Namun, peringkat lomba saja tidak membuktikan bahwa perubahan komunikasi intra-self merupakan satu-satunya penyebab keberhasilan; faktor lain seperti kemampuan awal dan kualitas persiapan juga mungkin berperan. Sertifikat dan naskah belum dapat ditampilkan, sehingga episode ini merupakan laporan retrospektif pribadi dengan keterbatasan verifikasi independen.
 
 ## Feedback, AI, dan refleksi
 
@@ -71,7 +83,7 @@ Feedback dari teman-teman soal naskah dan performa pidato saya membantu saya men
 
 AI digunakan untuk menyusun kata-kata yang tepat untuk dimasukkan ke portofolio berdasarkan pengalaman pribadi saya.
 
-Next practice: ketika menerima kritik terhadap hasil kerja atau performa saya, saya akan menggunakan kritik tersebut sebagai sarana perkembangan diri agar kedepannya saya dapat membawakan hasil yang lebih baik.
+Next practice: pada kesempatan berikutnya ketika menerima kritik terhadap tugas atau performa, saya akan mencatat satu fakta yang dapat diperiksa, interpretasi awal saya, dan sedikitnya dua interpretasi alternatif. Sebelum melakukan revisi, saya akan menentukan satu perubahan konkret yang relevan dengan masukan. Setelah revisi, saya akan membandingkan hasil sebelum dan sesudah atau meminta feedback kembali apabila memungkinkan. Indikator keberhasilannya bukan hilangnya seluruh emosi negatif, melainkan kemampuan memilih tindakan berdasarkan fakta dan mengevaluasi hasilnya. Langkah ini merupakan rencana latihan berikutnya, bukan kegiatan yang sudah dilakukan.
 
 ## Self-assessment
 
@@ -84,4 +96,3 @@ Next practice: ketika menerima kritik terhadap hasil kerja atau performa saya, s
 | Agreement, Action & Relationship | 2 | Internal agreement menghasilkan tindakan revisi naskah dan latihan yang lebih intensif, tetapi sebagian besar evidence fisik dari proses tersebut saat ini belum dapat ditemukan. |
 
 **Total: 15/20 — Kompeten.**
-

@@ -38,6 +38,22 @@ Saya berperan sebagai mahasiswa volunteer yang ikut mengajar dan mendampingi pra
 | Desire | Mendorong keingintahuan untuk memahami cara kerja mainan |
 | Action | Siswa mengikuti praktik dan menjawab pertanyaan saat kuis |
 
+### Analisis target, core meaning, dan mekanisme TAIDA
+
+Core meaning kegiatan ini adalah bahwa energi dapat berpindah dan berubah bentuk sehingga menghasilkan efek yang dapat diamati dalam kehidupan sehari-hari. Pesan tersebut perlu dipertahankan ketika bahasa ilmiah diterjemahkan ke dalam bahasa anak-anak. Tujuan saya bukan sekadar membuat kegiatan menyenangkan, melainkan membantu siswa menghubungkan pengalaman bermain dengan konsep energi.
+
+Pemilihan siswa kelas 3 dan 4 sebagai target membuat demonstrasi konkret relevan karena penjelasan abstrak saja dapat menambah beban pemahaman. Namun, usia tidak otomatis menentukan pengetahuan setiap siswa. PASK membantu menjelaskan kebutuhan komunikasi: perception berkaitan dengan cara siswa menafsirkan demonstrasi; attitude dengan keterbukaan terhadap belajar sains; skill dengan kemampuan mencoba dan menjelaskan; knowledge dengan pemahaman konsep energi. Pemetaan ini merupakan analisis reflektif, bukan hasil pengukuran PASK tiap siswa.
+
+| Tahap | Mekanisme komunikasi | Indikator dan batas bukti |
+|---|---|---|
+| Target | Menyesuaikan bahasa dan kegiatan dengan kebutuhan siswa SD | Kelas sasaran diketahui, tetapi kemampuan awal individual tidak diukur |
+| Attention | Mainan menghadirkan stimulus yang dapat diamati secara langsung | Antusiasme menunjukkan perhatian, bukan penguasaan materi |
+| Interest | Menghubungkan gerak mainan dengan penjelasan sumber dan perubahan energi | Keterlibatan selama praktik memberi indikasi ketertarikan |
+| Desire | Memperlihatkan manfaat memahami sains melalui kesempatan mencoba sendiri | Keingintahuan merupakan tujuan yang diharapkan; motivasi individual tidak diukur |
+| Action | Memberikan kesempatan praktik dan menjawab kuis | Partisipasi diamati; ketepatan jawaban dan transfer belajar tidak terdokumentasi secara rinci |
+
+TAIDA membantu merancang perpindahan dari perhatian menuju tindakan, tetapi tahap-tahap tersebut tidak harus dialami semua siswa secara seragam. Siswa yang aktif menjawab kuis belum tentu memiliki minat jangka panjang terhadap sains, dan siswa yang diam belum tentu tidak memahami materi.
+
 ## Public artifact dan evidence
 
 Artefak yang kami gunakan berupa materi edukasi interaktif serta kegiatan membuat mainan yang menerapkan prinsip energi.
@@ -53,11 +69,42 @@ Sebelum kegiatan, kelompok saya melakukan riset terhadap materi yang akan disamp
 
 Dokumentasi kegiatan tersedia, tetapi belum dilampirkan pada halaman ini. Referensi spesifik yang digunakan saat riset tidak dicantumkan dalam refleksi ini.
 
+### Ketepatan makna dan pilihan repertoire
+
+| Praktik | Core meaning yang dipertahankan | Batas penyederhanaan |
+|---|---|---|
+| Mobil dengan dinamo | Energi listrik diubah menjadi energi mekanik oleh motor sehingga mobil dapat bergerak | Energi tidak diciptakan oleh dinamo; sebagian energi juga dapat berubah menjadi panas dan bunyi |
+| Kincir angin | Angin yang bergerak dapat menyebabkan kincir berputar | Putaran kincir tidak dengan sendirinya membuktikan pembangkitan listrik |
+| Perahu | Gerak memerlukan transfer energi dan gaya | Mekanisme penggeraknya tidak saya ingat secara rinci, sehingga sumber energi spesifik tidak saya klaim |
+| Jam berbaterai | Energi kimia dalam baterai menyediakan energi listrik untuk mengoperasikan mekanisme jam | Baterai tidak menghasilkan energi dari ketiadaan |
+
+Tabel tersebut merupakan penguatan konsep setelah kegiatan, bukan transkrip materi yang disampaikan saat itu. Dalam komunikasi publik, kesederhanaan bahasa harus menjaga kebenaran core meaning. Menyebut energi sebagai sesuatu yang muncul begitu saja, misalnya, dapat membentuk miskonsepsi meskipun penjelasan terasa menarik.
+
+| Alternatif repertoire | Manfaat | Keterbatasan dan konteks |
+|---|---|---|
+| Ceramah singkat | Efisien untuk memperkenalkan istilah dan instruksi | Siswa mungkin sulit menghubungkan konsep abstrak dengan pengalaman |
+| Analogi | Menghubungkan konsep baru dengan pengetahuan sehari-hari | Kemiripan tidak sempurna dan perlu dijelaskan batasnya |
+| Demonstrasi | Memperlihatkan hubungan antara tindakan dan hasil | Siswa dapat sekadar menonton tanpa memahami penyebab |
+| Praktik dengan pendampingan | Memberi kesempatan mencoba, bertanya, dan mengamati | Memerlukan alat, waktu, pengawasan, dan pembagian kesempatan yang adil |
+| Kuis | Memberikan kesempatan memeriksa pemahaman awal | Jawaban kelompok atau hafalan tidak menjamin penguasaan individual |
+
+Alternatif tersebut dianalisis secara retrospektif. Kombinasi penjelasan, analogi, demonstrasi, praktik, dan kuis yang kami gunakan sesuai dengan tujuan kegiatan karena menghubungkan informasi dengan tindakan. Akan tetapi, metode interaktif tidak selalu lebih efektif dalam setiap konteks; keterbatasan alat, waktu, keselamatan, dan kemampuan awal siswa juga harus diperhatikan.
+
 ## Context-collapse dan reputation check
 
 Dalam menyampaikan materi kepada siswa SD, kami perlu menyesuaikan bahasa dengan usia audiens tanpa mengubah prinsip sains yang mendasarinya. Analogi yang sederhana membantu siswa memahami materi, tetapi tetap perlu dibedakan dari penjelasan ilmiah yang lebih lengkap.
 
 Karena kegiatan melibatkan anak-anak, dokumentasi yang akan dibagikan secara lebih luas perlu mempertimbangkan privasi serta izin pihak yang berkepentingan. Kegiatan ini tidak dimaksudkan sebagai program resmi kurikulum sekolah, melainkan kontribusi edukasi mahasiswa.
+
+### Pemeriksaan klaim dan tanggung jawab publik
+
+Context collapse terjadi ketika pesan yang dirancang untuk satu audiens diterima oleh audiens lain dengan konteks berbeda. Dokumentasi kegiatan yang awalnya ditujukan untuk laporan tugas, misalnya, dapat dibaca orang tua, guru, atau masyarakat apabila dipublikasikan. Mereka mungkin menganggap materi tersebut sebagai program resmi sekolah atau menganggap antusiasme siswa sebagai bukti peningkatan prestasi akademik. Oleh karena itu, caption publik perlu menjelaskan peran mahasiswa, konteks kegiatan, dan batas hasil yang diamati.
+
+Sebagai rancangan caption untuk dokumentasi yang telah mendapat izin, saya dapat menggunakan kalimat berikut:
+
+> Mari Menjadi Insinyur Cilik merupakan kegiatan volunteer mahasiswa yang mengenalkan konsep energi kepada siswa kelas 3 dan 4 SD melalui demonstrasi, praktik mainan, dan kuis. Siswa berpartisipasi aktif selama kegiatan. Pengamatan tersebut belum merupakan pengukuran peningkatan hasil belajar jangka panjang.
+
+Caption ini merupakan rancangan refleksi, bukan unggahan yang diklaim pernah dipublikasikan. Sebelum publikasi, saya akan memeriksa kebenaran konsep, atribusi sumber materi, izin penggunaan dokumentasi, dan apakah wajah atau identitas anak perlu disamarkan. Jika terdapat kesalahan konsep, koreksi perlu disampaikan kepada audiens yang menerima pesan awal, bukan hanya mengubah arsip tanpa penjelasan. Tidak ada koreksi aktual yang saya ingat dari kegiatan tersebut.
 
 ## Response dan correction
 
@@ -65,11 +112,29 @@ Siswa sangat antusias mengikuti materi dan praktik yang kami berikan. Mereka jug
 
 Saya tidak mengingat adanya materi yang perlu dikoreksi atau perubahan metode penjelasan selama kegiatan berlangsung. Antusiasme siswa merupakan evidence keterlibatan selama kegiatan, tetapi tidak cukup untuk menyimpulkan peningkatan pemahaman jangka panjang karena tidak ada data evaluasi lanjutan yang saya cantumkan.
 
+### Jejak evidence dan batas penalaran
+
+| Evidence berdasarkan pengalaman | Prinsip yang ditunjukkan | Batas klaim |
+|---|---|---|
+| Kelompok melakukan riset dan menyiapkan analogi | Persiapan pesan dan tanggung jawab terhadap ketepatan makna | Daftar sumber riset belum dicantumkan |
+| Saya ikut mengajar dan mendampingi praktik | Pelaksanaan repertoire sesuai peran volunteer | Tidak ada transkrip pengajaran yang dilampirkan |
+| Siswa antusias mengikuti materi dan praktik | Attention dan indikasi Interest | Tidak membuktikan motivasi atau pemahaman setiap siswa |
+| Siswa aktif menjawab pertanyaan kuis | Action dan kesempatan evaluasi pemahaman | Jumlah jawaban benar dan skor individual tidak tersedia |
+| Dokumentasi kegiatan tersedia | Potensi bukti pendukung aktivitas | Belum dilampirkan dan belum diperiksa dalam portofolio ini |
+
+### Rancangan evaluasi dan jalur koreksi
+
+Pada kesempatan berikutnya, saya akan menyiapkan dua atau tiga pertanyaan konsep sebelum praktik dan pertanyaan setara setelah praktik. Sebagai contoh, siswa dapat diminta menjelaskan dari mana energi untuk menggerakkan mobil berasal dan apa yang berubah ketika motor bekerja. Saya juga akan meminta siswa menjelaskan dengan bahasanya sendiri, bukan hanya mengulang jawaban pengajar. Jika terdapat miskonsepsi, saya akan menggunakan demonstrasi atau analogi alternatif, kemudian memeriksa kembali pemahaman dengan pertanyaan baru.
+
+Hasil evaluasi dapat dicatat secara agregat tanpa identitas anak. Jika dokumentasi dipublikasikan, materi perlu menyediakan jalur koreksi melalui penanggung jawab kegiatan. Rancangan ini belum dilaksanakan pada kegiatan sebelumnya; tujuannya adalah memperbaiki keterukuran evidence pada kegiatan serupa di masa depan.
+
 ## Refleksi dan AI
 
 - AI digunakan untuk menyusun dan memparafrasekan cerita yang saya berikan dalam portofolio.
 - Next practice: menyiapkan pertanyaan pemahaman sebelum dan sesudah kegiatan untuk mengevaluasi perubahan pemahaman, selain mengamati antusiasme siswa.
 - Saya belajar bahwa materi sains dapat dikomunikasikan dengan bahasa sederhana dan kegiatan praktis agar lebih mudah diterima oleh audiens anak-anak.
+
+Lesson learned: komunikasi publik yang bertanggung jawab tidak cukup dinilai dari daya tarik pesan. Saya perlu menjaga ketepatan makna ketika menyederhanakan bahasa, memilih repertoire sesuai kebutuhan target, memeriksa respons, dan membatasi klaim berdasarkan bukti. Kegiatan ini menunjukkan partisipasi siswa menurut pengamatan saya, tetapi belum menunjukkan peningkatan pemahaman yang terukur. AI membantu pengembangan analisis dan rancangan evaluasi pada revisi portofolio ini; AI tidak digunakan untuk mengarang hasil kuis, sumber riset, atau dokumentasi kegiatan.
 
 ## Self-assessment
 

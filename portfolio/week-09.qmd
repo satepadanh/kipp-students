@@ -62,6 +62,54 @@ Respons tersebut menunjukkan bahwa cara penjelasan yang disesuaikan membantunya 
 - AI digunakan untuk menyusun dan memparafrasekan cerita yang saya berikan, bukan membuat bukti atau nilai kuis.
 - Next practice: menanyakan bagian yang belum dipahami secara spesifik dan meminta teman menjelaskan kembali konsep dengan bahasanya sendiri.
 
+## Analisis prinsip komunikasi Desire
+
+Dalam TAIDA, Desire bukan sekadar ketertarikan terhadap suatu metode (Interest), melainkan keadaan ketika manfaat solusi mempunyai nilai bagi target dan target menginginkan kondisi yang dapat dicapai melalui solusi tersebut. Pada kasus ini, analogi uang bukan desired state; analogi merupakan fitur dari metode penjelasan. Desired state adalah pemahaman listrik dinamis dan kemampuan menyelesaikan latihan secara mandiri. Kesiapan menghadapi kuis merupakan nilai yang diharapkan dari keadaan tersebut.
+
+Saya tidak menanyakan secara eksplisit kepada teman mengenai desired state atau manfaat yang paling ia prioritaskan. Karena itu, rumusan tersebut merupakan inferensi dari konteks belajar bersama menjelang kuis, bukan hasil discovery yang lengkap. Kesediaannya mengikuti penjelasan dan mengerjakan latihan merupakan bukti perilaku yang konsisten dengan tujuan tersebut, tetapi tidak cukup untuk memastikan motivasi internalnya. Pada latihan berikutnya, saya perlu mengonfirmasi tujuan dengan pertanyaan seperti “Bagian mana yang ingin kamu kuasai sebelum kuis?” Pertanyaan ini adalah rancangan untuk praktik berikutnya, bukan kutipan percakapan asli.
+
+### Mekanisme feature–benefit–value–outcome
+
+| Komponen | Penerapan pada kasus | Dasar dan batas penalaran |
+|---|---|---|
+| Feature | Penjelasan menggunakan analogi pemasukan dan pengeluaran uang | Metode yang benar-benar saya gunakan berdasarkan ingatan |
+| Mechanism | Menghubungkan konsep arus yang belum dipahami dengan pola alokasi yang lebih familier | Penjelasan konseptual atas cara kerja analogi; tingkat familiaritas tidak diukur secara langsung |
+| Benefit | Hubungan arus masuk dan keluar lebih mudah dibayangkan | Didukung oleh perubahan respons teman setelah penjelasan |
+| Value | Kemandirian belajar dan kesiapan menghadapi kuis | Nilai yang saya inferensikan dari konteks, belum dikonfirmasi langsung |
+| Outcome | Teman menyatakan paham dan mengerjakan latihan sendiri | Hasil yang saya ingat; tidak ada catatan jumlah soal, tingkat kesulitan, atau nilai kuis |
+
+Setiap hubungan dalam rantai tersebut merupakan hipotesis yang dapat diperiksa, bukan jaminan. Sebagai contoh, analogi dapat membantu seseorang memahami konservasi arus pada titik percabangan dalam rangkaian keadaan tunak: total arus masuk sama dengan total arus keluar. Namun, analogi uang tidak berarti arus listrik dikonsumsi seperti uang yang dibelanjakan. Analogi juga tidak dengan sendirinya menjelaskan tegangan, hambatan, atau seluruh sifat rangkaian. Batas ini penting agar penjelasan sederhana tidak menghasilkan miskonsepsi baru.
+
+### PASK dan mekanisme adaptasi
+
+| Dimensi | Cara kerja dalam konteks kasus |
+|---|---|
+| Perception | Respons kebingungan menjadi petunjuk bahwa penjelasan awal belum sesuai dengan kebutuhan teman; saya tidak menganggap pemahaman saya otomatis dimiliki olehnya. |
+| Attitude | Kesediaan untuk tetap belajar bersama dan mengubah pendekatan membantu menjaga hubungan tanpa menyalahkan teman atas kesulitannya. |
+| Skill | Mengubah bahasa abstrak menjadi analogi merupakan adaptasi repertoire penjelasan. Latihan mandiri berfungsi sebagai pemeriksaan penerapan, bukan sekadar meminta persetujuan. |
+| Knowledge | Pemahaman konsep fisika diperlukan untuk memilih analogi yang relevan dan mengetahui batas kesetaraannya. |
+
+Adaptasi yang dilakukan terutama berada pada metode dan bahasa penyampaian, bukan perubahan tujuan belajar. Respons awal menjadi umpan balik; perubahan metode merupakan tindakan responsif; respons berikutnya dan latihan mandiri memberikan indikasi bahwa adaptasi tersebut berguna. Urutan ini lebih informatif daripada hanya menyatakan bahwa analogi adalah cara mengajar yang baik. Meskipun demikian, satu pengalaman tidak membuktikan bahwa analogi uang selalu lebih efektif daripada metode lain.
+
+### Alternatif dan trade-off
+
+Alternatif berikut merupakan analisis retrospektif, bukan metode yang semuanya dicoba saat kejadian.
+
+| Alternatif | Manfaat | Risiko atau batas | Kesesuaian |
+|---|---|---|---|
+| Mengulangi penjelasan formal | Menjaga ketepatan istilah fisika | Dapat mengulang hambatan yang sama | Sesuai bila masalahnya hanya bagian penjelasan yang terlewat |
+| Menggunakan analogi uang | Menghubungkan konsep abstrak dengan contoh sehari-hari | Dapat disalahartikan sebagai kesetaraan penuh | Sesuai untuk memberi gambaran awal; perlu kembali ke konsep formal |
+| Menggambar percabangan dan memberi angka arus | Membuat hubungan antarbesaran lebih konkret | Memerlukan pemahaman simbol dan diagram | Alternatif bila analogi verbal belum cukup |
+| Menggunakan pertanyaan bertahap dan meminta penjelasan balik | Mengidentifikasi bagian yang belum dipahami | Memerlukan waktu dan partisipasi aktif | Berguna untuk validasi pemahaman sebelum kuis |
+
+Dalam situasi belajar menjelang kuis, analogi memiliki biaya percobaan yang rendah dan mudah diganti apabila tidak membantu. Akan tetapi, memilih metode semata-mata karena cepat dapat mengorbankan ketepatan konsep. Oleh karena itu, kombinasi analogi, kembali ke representasi fisika, dan latihan mandiri merupakan strategi yang layak dipertimbangkan pada kesempatan berikutnya.
+
+### Evidence threshold dan pemeriksaan hasil
+
+Ucapan “Ohhhh!!! Paham!” merupakan respons verbal yang saya ingat, bukan transkrip dari rekaman. Kemampuan mengerjakan latihan sendiri merupakan bukti perilaku tambahan yang lebih dekat dengan desired state. Kedua indikator tersebut mendukung pemahaman awal, tetapi tidak membuktikan penguasaan seluruh materi, retensi jangka panjang, atau peningkatan nilai kuis. Saya juga tidak memiliki data yang memungkinkan pemisahan pengaruh analogi dari penjelasan sebelumnya atau usaha teman sendiri.
+
+Untuk praktik berikutnya, saya akan mengonfirmasi tujuan belajar terlebih dahulu, kemudian meminta teman menjelaskan konsep dengan bahasanya sendiri dan mengerjakan satu soal baru tanpa bantuan. Jika penjelasan atau jawaban masih keliru, saya akan menanyakan letak kesulitannya dan mencoba representasi lain. Jika berhasil, saya akan menyepakati apakah latihan tambahan diperlukan. Indikator tersebut adalah usulan evaluasi, bukan hasil uji yang sudah terjadi. Pendekatan ini menjaga agar Desire tidak dipaksakan dan Action tidak disamakan dengan pemahaman hanya karena target menyatakan setuju.
+
 ## Self-assessment
 
 | Dimensi | Skor | Evidence singkat |

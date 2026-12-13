@@ -33,12 +33,20 @@ Saya dan dua penghuni lain yang tinggal di lantai satu paling merasakan gangguan
 | Person | Fact/observasi | Story/value | Position |
 |---|---|---|---|
 | Saya dan dua penghuni lantai satu | Mengalami gangguan suara ketika tamu datang hingga larut malam | Kenyamanan dan waktu istirahat | Menginginkan gangguan berkurang |
-| Penghuni lain | Tidak menggunakan kompor secara rutin, tetapi diminta patungan gas | Keadilan pembagian biaya | Keberatan terhadap patungan |
+| Penghuni lain | Tidak menggunakan kompor, tetapi diminta patungan gas | Keadilan pembagian biaya | Keberatan terhadap patungan |
 | Penghuni yang bersangkutan | Menggunakan dapur dan membawa tamu | Kebutuhan memasak dan bersosialisasi (interpretasi saya) | Mengusulkan patungan gas |
 | Pemilik kos | Menerima keluhan penghuni | Pengelolaan fasilitas bersama | Memiliki authority atas aturan kos dan pengadaan fasilitas |
 | Staf kebersihan | Bertugas membersihkan area bersama | Batas tanggung jawab pekerjaan | Tidak bertanggung jawab mencuci alat masak atau bekas makan pribadi |
 
 Staf kebersihan bertugas menyapu dan mengepel lantai area bersama, mengelap kaca dan meja, serta memindahkan sampah dari tong sampah dalam ke luar. Membersihkan peralatan dan bekas makan penghuni bukan bagian dari tugasnya.
+
+### Analisis fact, story, value, position, dan power
+
+Fact merujuk pada kejadian yang dapat diamati; story merupakan penafsiran atas kejadian tersebut; value adalah hal yang dianggap penting; sedangkan position merupakan pilihan atau tuntutan yang dinyatakan. Dalam kasus ini, keberadaan bekas masak di dapur, gangguan suara, dan permintaan patungan gas merupakan pengamatan berdasarkan pengalaman saya. Anggapan bahwa penghuni tersebut tidak peduli terhadap penghuni lain merupakan interpretasi yang tidak dapat langsung dipastikan. Saya juga tidak mengetahui alasan pribadinya mengusulkan patungan. Dengan membedakan keempat unsur tersebut, keluhan dapat diarahkan kepada perilaku yang perlu diperbaiki tanpa menyimpulkan karakter seseorang.
+
+Power dan authority tidak tersebar secara merata. Penghuni lantai satu lebih terdampak oleh suara dari ruang tamu, tetapi tidak memiliki kewenangan sepihak untuk menetapkan aturan kos. Pemilik kos memiliki authority untuk mengelola fasilitas dan menentukan aturan; setiap penghuni tetap bertanggung jawab atas perilakunya sendiri. Staf kebersihan memiliki tanggung jawab tertentu, bukan kewenangan untuk menyelesaikan konflik antarpenghuni. Menyampaikan keluhan kepada pemilik sekaligus penghuni terkait memungkinkan masalah ditangani pada dua tingkat: perubahan perilaku dan pengelolaan fasilitas. Namun, melibatkan pemilik juga dapat menimbulkan tekanan terhadap penghuni yang dikeluhkan, sehingga alasan keluhan perlu disampaikan secara proporsional dan kesempatan menjelaskan perlu diberikan.
+
+Dalam PASK, perception membantu memisahkan kejadian dari asumsi tentang niat; attitude membantu menjaga sikap menghargai penghuni meskipun tidak menyetujui perilakunya; skill diperlukan untuk menyampaikan keluhan spesifik, mendengarkan, dan mencari alternatif; knowledge mengenai jam malam dan batas tugas staf membantu menentukan solusi yang layak. PASK digunakan untuk mengevaluasi kesiapan komunikasi saya, bukan untuk mendiagnosis penghuni lain.
 
 ## Tiga frames dan lima options
 
@@ -58,6 +66,12 @@ Lima opsi berikut terdiri atas tindakan yang benar-benar terjadi dan alternatif 
 | Pemilik kos menyediakan isi ulang gas | Penghuni tidak perlu patungan langsung, tetapi membutuhkan biaya pengelola | Terjadi |
 | Menetapkan tanggung jawab pengguna dapur dan mekanisme pengingat secara eksplisit | Aturan lebih jelas, tetapi perlu komunikasi dan pemantauan | Alternatif refleksi |
 
+### Mekanisme framing dan evaluasi alternatif
+
+Frame menentukan aspek masalah yang menjadi pusat perhatian. Frame kebersihan mengarahkan diskusi pada tanggung jawab setelah menggunakan dapur, frame kenyamanan mengarahkan diskusi pada waktu dan lokasi kunjungan, sedangkan frame keadilan biaya mengarahkan diskusi pada pihak yang menggunakan atau mengelola fasilitas. Jika hanya memakai frame ketertiban, solusi dapat terlalu berfokus pada pembatasan; jika hanya memakai frame kebebasan penghuni, dampak terhadap orang lain dapat terabaikan. Ketiga frame dapat digabungkan melalui prinsip shared care: fasilitas tetap dapat digunakan dengan memperhatikan konsekuensi bagi penghuni lain.
+
+Mempertahankan jam malam sambil mengurangi gangguan merupakan pilihan yang relatif ringan karena tidak mengharuskan perubahan aturan bagi seluruh penghuni. Bertemu di luar kos menawarkan fleksibilitas, tetapi belum tentu selalu praktis. Membersihkan bekas masak sendiri sesuai dengan batas tugas staf kebersihan. Untuk gas, pengisian oleh pemilik menyelesaikan permintaan patungan pada kejadian tersebut, tetapi tidak membuktikan adanya kebijakan permanen mengenai siapa yang membayar pengisian berikutnya. Alternatif pembebanan biaya kepada pengguna saja juga dapat dipertimbangkan apabila pemilik tidak menyediakan gas; pilihan ini membutuhkan kejelasan aturan fasilitas dan kesepakatan yang tidak saya ketahui pada saat itu. Alternatif ini adalah analisis setelah kejadian, bukan keputusan yang telah diambil.
+
 ## Deliberation dan safeguard
 
 Saya dan penghuni lain membicarakan ketidaknyamanan yang kami alami. Beberapa penghuni merasa keberatan terhadap permintaan patungan gas, seperti yang disampaikan dalam percakapan:
@@ -72,6 +86,14 @@ Tidak terdapat catatan voting atau agreement formal. Perubahan perilaku menunjuk
 
 Safeguard yang saya usulkan sebagai refleksi adalah menyampaikan keluhan berdasarkan perilaku dan dampaknya, bukan menyerang pribadi penghuni, serta tidak membebankan kegiatan mencuci alat pribadi kepada staf kebersihan.
 
+### Deliberation, sufficient agreement, dan batas kesepakatan
+
+Deliberation berbeda dari sekadar menyampaikan keluhan atau memenangkan suara mayoritas. Prosesnya memerlukan pertimbangan alasan, pilihan dan konsekuensi dari pihak yang terdampak. Percakapan antar penghuni membantu mengidentifikasi masalah bersama; penyampaian keluhan kepada pihak terkait membuka kesempatan untuk perubahan. Akan tetapi, saya tidak memiliki transkrip yang menunjukkan bahwa semua pihak mendapat kesempatan bicara yang setara atau bahwa kelima opsi benar-benar dibahas. Karena itu, saya tidak mengklaim telah memfasilitasi deliberation formal secara lengkap.
+
+Sufficient agreement berarti terdapat kesepahaman yang cukup untuk melaksanakan tindakan bersama meskipun perbedaan belum sepenuhnya hilang. Perubahan perilaku dan pengisian gas menunjukkan adanya penyelesaian praktis pada beberapa aspek, tetapi tidak membuktikan adanya persetujuan eksplisit seluruh penghuni mengenai aturan dapur, jam malam, atau biaya gas. Tidak adanya dissent yang tercatat juga tidak membuktikan bahwa semua pihak puas. Keluhan mengenai panci dan sampah yang sesekali masih muncul merupakan batas hasil yang perlu diakui.
+
+Sebagai rancangan safeguard untuk situasi serupa, saya akan menyampaikan contoh kejadian dan dampak secara personal, memberi kesempatan penghuni terkait menjelaskan kebutuhannya, tidak menyebarkan identitas atau foto yang mempermalukan, serta menghindari pemberian tugas tambahan kepada staf tanpa persetujuan pengelola. Jika masalah berulang setelah pengingat, pemilik dapat diminta memediasi. Langkah ini merupakan usulan refleksi, bukan prosedur yang saya klaim telah dilaksanakan.
+
 ## Collective action, evidence, dan review plan
 
 - Penghuni menyampaikan keluhan kepada pemilik kos dan penghuni yang bersangkutan.
@@ -84,6 +106,22 @@ Evidence merupakan observasi dan ingatan pribadi. Tidak ada data frekuensi atau 
 Review plan (usulan refleksi): memperhatikan apakah gangguan suara dan bekas memasak yang ditinggalkan tetap berkurang; jika kembali mengganggu, menyampaikan keluhan yang spesifik kepada penghuni terkait atau pemilik kos.
 
 AI digunakan untuk menyusun cerita dan mengidentifikasi frames, opsi alternatif, serta safeguard. AI tidak digunakan untuk membuat catatan kejadian yang tidak terjadi.
+
+### Jejak bukti dan batas penalaran
+
+| Evidence berdasarkan ingatan | Prinsip yang ditunjukkan | Batas klaim |
+|---|---|---|
+| Saya dan dua penghuni lantai satu membicarakan gangguan suara | Identifikasi pihak terdampak dan kepentingan bersama | Tidak ada catatan frekuensi atau transkrip |
+| Penghuni lain keberatan terhadap patungan gas | Perbedaan posisi dan value mengenai keadilan biaya | Kutipan berdasarkan ingatan, bukan rekaman verbatim yang dapat diperiksa |
+| Keluhan disampaikan kepada pemilik dan penghuni terkait | Pemilihan target berdasarkan relevansi dan authority | Respons setiap pihak tidak terdokumentasi secara lengkap |
+| Pemilik mengisi ulang gas dan kunjungan larut malam berkurang | Tindakan nyata dan perubahan perilaku setelah komunikasi | Tidak membuktikan kebijakan permanen atau hubungan sebab-akibat secara pasti |
+| Bekas masak dan sampah masih sesekali ditinggalkan | Hasil parsial dan kebutuhan review | Tidak ada data kuantitatif untuk mengukur penurunan |
+
+### Rancangan review yang operasional
+
+Apabila menghadapi situasi serupa, saya akan mengusulkan masa evaluasi dua minggu dengan pemilik dan penghuni terkait. Penghuni dapat mencatat kejadian secara ringkas tanpa memotret atau menyebarkan identitas pribadi. Indikatornya adalah jumlah gangguan suara setelah jam malam, kejadian alat masak atau sampah yang ditinggalkan, serta kejelasan pihak yang bertanggung jawab atas pengisian gas. Pada akhir masa evaluasi, catatan digunakan untuk membahas apakah masalah berkurang, apakah solusi menimbulkan beban baru, dan apakah ada keberatan yang belum ditangani. Jika gangguan berulang, langkah berikutnya adalah klarifikasi dan mediasi dengan pemilik, bukan langsung menyimpulkan bahwa penghuni sengaja melanggar aturan. Rencana tersebut merupakan latihan komunikasi untuk masa depan, bukan evaluasi yang telah dilakukan di kos sebelumnya.
+
+Lesson learned: komunikasi komunitas tidak cukup hanya menyatukan suara orang yang merasa dirugikan. Saya perlu mempertimbangkan pihak yang memiliki authority, pihak yang menjalankan pekerjaan, kebutuhan pengguna fasilitas, dan kesempatan pihak terkait untuk menanggapi keluhan. Solusi yang baik mengurangi dampak masalah tanpa memindahkan beban secara tidak adil atau mengabaikan perbedaan kepentingan. Perubahan perilaku yang saya amati memberi indikasi hasil positif, tetapi evaluasi yang lebih sistematis diperlukan untuk mengetahui apakah perbaikan bertahan.
 
 ## Self-assessment
 

@@ -38,6 +38,8 @@ Pertanyaan utama:
 
 ## Potongan transcript
 
+Potongan percakapan berikut merupakan rekonstruksi berdasarkan ingatan, bukan transkripsi verbatim dari rekaman Google Meet. Oleh karena itu, kutipan digunakan untuk menjelaskan urutan discovery, bukan untuk membuktikan ketepatan setiap kata.
+
 > **Saya:** “Biasanya yang paling bikin ribet pas kerja kelompok itu bagian apa?”
 > **Teman:** “Kadang tuh bukan orangnya nggak kerja, tapi gue tuh kaya, ngga tahu mereka udah ngerjain sampai mana. Update-nya nyampur sama chat lain gitu.”  
 > **Saya:** “Jadi masalahnya lebih ke progresnya susah kelihatan, bukan karena mereka nggak ngerjain?”  
@@ -61,12 +63,61 @@ Constraint yang muncul adalah kelompok tidak menginginkan proses tambahan yang r
 
 Teman saya menyetujui rumusan tersebut.
 
+## Analisis prinsip discovery dalam KIPP
+
+### Mendengarkan sebelum menawarkan solusi
+
+Discovery bertujuan menguji pemahaman mengenai kebutuhan person sebelum menentukan solusi. Pada awal percakapan, saya menghubungkan hambatan tugas kelompok dengan kurangnya keaktifan anggota. Namun, asumsi tersebut belum didukung informasi mengenai apa yang sebenarnya dilakukan anggota. Jika saya langsung menawarkan pembagian tugas yang lebih ketat, solusi tersebut berpotensi tidak menjawab masalah utama yang dialami teman saya.
+
+Pertanyaan terbuka mengenai bagian yang paling menghambat pekerjaan memberi ruang bagi teman saya untuk menjelaskan pengalamannya sendiri. Jawabannya membedakan dua keadaan: pekerjaan belum dilakukan dan pekerjaan sudah dilakukan tetapi progresnya tidak diketahui. Perbedaan ini penting karena keduanya membutuhkan penanganan yang berbeda. Paraphrase saya mengenai progres yang sulit terlihat berfungsi untuk memeriksa interpretasi tersebut; konfirmasi dan contoh pekerjaan ganda dari teman saya menjadi dasar untuk memperbarui asumsi awal.
+
+### Person, objective, state, dan PASK
+
+| Konsep | Penerapan dan cara kerja dalam percakapan |
+|---|---|
+| Person & Character | Teman saya merupakan sumber pengalaman langsung mengenai koordinasi kelompoknya. Saya berperan sebagai pendengar yang ingin memahami kebutuhan, bukan sebagai penilai kinerja anggota kelompoknya. |
+| Objective & State | Tujuan percakapan adalah membentuk pemahaman bersama. Sebelum discovery, saya memiliki dugaan mengenai masalah; setelah klarifikasi, saya memperoleh rumusan yang lebih sesuai dengan kebutuhan yang disampaikan teman. |
+| Perception | Saya mengoreksi persepsi awal bahwa hambatan terutama berasal dari anggota yang tidak aktif. Ketidakjelasan progres tidak otomatis menunjukkan bahwa seseorang tidak bekerja. |
+| Attitude | Kesediaan menerima koreksi memungkinkan saya mengubah fokus tanpa mempertahankan asumsi awal hanya karena asumsi tersebut terasa masuk akal. |
+| Skill | Pertanyaan terbuka, paraphrase, pertanyaan dampak, dan penggalian kondisi ideal membantu mengubah keluhan umum menjadi kebutuhan yang lebih spesifik. |
+| Knowledge | Percakapan menambah pemahaman saya mengenai perbedaan antara pembagian pekerjaan, visibilitas progres, dan biaya koordinasi. Pemahaman ini masih terbatas pada pengalaman satu narasumber. |
+
+### Mekanisme pertanyaan dan dasar penalaran
+
+| Tahap | Evidence dari rekonstruksi | Fungsi dan implikasi |
+|---|---|---|
+| Discovery awal | Teman menyatakan bahwa update progres bercampur dengan chat lain. | Mengidentifikasi masalah dari perspektif person, bukan memaksakan dugaan mengenai keaktifan anggota. |
+| Klarifikasi | Saya menanyakan apakah masalahnya progres yang sulit terlihat, lalu teman mengonfirmasi. | Menguji interpretasi saya dan mengurangi risiko salah memahami keluhan. |
+| Penggalian dampak | Teman menyebut pekerjaan ganda, waktu terbuang, serta tugas yang terlambat diketahui belum selesai. | Menghubungkan masalah dengan konsekuensi konkret yang relevan bagi kelompok. |
+| Kondisi yang diharapkan | Teman ingin mengetahui tanggung jawab dan progres tanpa menelusuri banyak chat. | Mendefinisikan kebutuhan yang dapat dijadikan kriteria evaluasi solusi. |
+| Constraint | Teman tidak ingin mempelajari aplikasi atau prosedur baru yang rumit. | Membatasi alternatif agar manfaat koordinasi tidak dikalahkan oleh beban tambahan. |
+| Agreement | Teman menyetujui shared problem statement. | Memeriksa kesesuaian rumusan masalah; belum membuktikan bahwa solusi tertentu telah diterima atau berhasil. |
+
+### Alternatif dan trade-off
+
+Setelah kebutuhan dipahami, beberapa alternatif berikut dapat dipertimbangkan. Alternatif ini merupakan analisis setelah percakapan, bukan usulan yang telah dibahas atau diterapkan bersama teman.
+
+| Alternatif | Kesesuaian dengan kebutuhan | Risiko atau keterbatasan |
+|---|---|---|
+| Membuat pembagian tugas lebih ketat | Memperjelas tanggung jawab apabila terdapat tugas tanpa penanggung jawab. | Tidak otomatis membuat progres terlihat; dapat menambah tekanan tanpa memperbaiki aliran informasi. |
+| Menetapkan format update singkat di grup yang sudah digunakan | Memanfaatkan sarana yang familier dan membuat status lebih mudah dikenali. | Update masih dapat tertimbun jika tidak ada mekanisme untuk merangkum informasi. |
+| Menggunakan satu pesan tersemat atau tabel progres bersama | Menyediakan rujukan mengenai penanggung jawab dan status tugas tanpa menelusuri banyak pesan. | Memerlukan kesepakatan mengenai siapa yang memperbarui status dan kapan pembaruan dilakukan. |
+| Menggunakan aplikasi manajemen proyek khusus | Dapat menyediakan pelacakan pekerjaan dan riwayat perubahan yang lebih terstruktur. | Biaya belajar dan pemeliharaan dapat bertentangan dengan constraint narasumber. |
+
+Alternatif yang menggunakan sarana komunikasi yang sudah dikenal layak dipertimbangkan terlebih dahulu, tetapi saya belum dapat menetapkan solusi terbaik hanya dari satu percakapan. Selain itu, tidak semua keterlambatan disebabkan oleh masalah informasi; kapasitas anggota, kesulitan teknis, atau ketergantungan antarpekerjaan juga dapat berpengaruh. Discovery lanjutan diperlukan untuk membedakan kemungkinan tersebut.
+
+### Evaluasi dan batas kesepakatan
+
+Keberhasilan discovery pada kasus ini ditunjukkan oleh perubahan rumusan masalah dan persetujuan teman terhadap rumusan tersebut. Akan tetapi, persetujuan atas masalah berbeda dari persetujuan atas solusi maupun bukti bahwa koordinasi kelompok sudah membaik. Tidak ada pengukuran frekuensi pekerjaan ganda, durasi pencarian informasi, atau perubahan progres sebelum dan sesudah suatu intervensi.
+
+Sebagai rencana latihan berikutnya, saya dapat melakukan discovery terhadap mahasiswa lain dengan pertanyaan serupa, membandingkan kebutuhan dan constraint mereka, lalu meminta konfirmasi terhadap ringkasan masing-masing. Jika kemudian disepakati sebuah metode koordinasi sederhana, indikator uji yang relevan adalah apakah anggota dapat mengetahui penanggung jawab dan status pekerjaan tanpa menelusuri seluruh percakapan, apakah pekerjaan ganda berkurang, serta apakah beban pembaruan status masih dapat diterima. Rencana tersebut belum dilakukan dalam pengalaman yang dilaporkan di sini.
+
 ## Evidence, feedback, dan next step
 
 - Tidak ada evidence konkret yang menyatakan isi percakapan karena percakapan dilakukan lewat google meet yang tidak direkam. Hanya ada chat ajakan call tanpa konteks.
 - Next practice: mencari pengalaman dari mahasiswa lain yang memiliki situasi serupa sebelum menyimpulkan bahwa masalah tersebut umum terjadi.
 
-AI dipakai untuk parafrase cerita awal yang saya berikan.
+AI dipakai untuk parafrase cerita awal yang saya berikan dan membantu menyusun analisis konseptual pada revisi ini. Pengalaman, konfirmasi partner, dan batas evidence tetap bersumber dari cerita pribadi; alternatif solusi dan indikator evaluasi merupakan rancangan reflektif, bukan hasil uji aktual.
 
 ## Self-assessment
 

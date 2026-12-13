@@ -44,12 +44,70 @@ Anggota kelompok tersebut menyetujui bahwa terdapat bug pada menu pause. Respons
 
 Namun, saat itu anggota tersebut sedang sibuk dengan demo tugas besar lain, sedangkan deadline tugas besar OOP sudah sangat dekat. Saya menyesuaikan tindakan dengan kondisi tersebut dan mengambil alih perbaikan bug agar pengerjaan game tidak terhambat. Setelah diperbaiki, menu pause berhasil muncul kembali.
 
+## Analisis prinsip komunikasi
+
+### Target: relevance, authority, dan state
+
+Pemilihan target dalam TAIDA tidak hanya didasarkan pada siapa yang mudah dihubungi. Relevance menunjukkan hubungan person dengan masalah, sedangkan authority menunjukkan kapasitasnya untuk memvalidasi masalah, mengambil keputusan, atau melakukan tindakan. Dalam kasus Nangor-Blast, anggota yang mengerjakan bagian terkait memiliki pengalaman teknis yang relevan untuk memeriksa bug. Ia menjadi target awal yang lebih tepat daripada seluruh kelompok karena konfirmasi teknis diperlukan sebelum menentukan tindak lanjut. Namun, tanggung jawab atas suatu bagian kode tidak selalu berarti bahwa anggota tersebut mempunyai waktu untuk memperbaikinya saat itu.
+
+Current state sebelum percakapan merupakan dugaan sementara. Saya mengetahui bahwa menu pause tidak muncul saat fitur digunakan, tetapi belum mengetahui apakah anggota tersebut sudah menyadarinya. Persetujuannya setelah menerima pesan memberi dasar untuk menyimpulkan bahwa masalah telah diakui. Persetujuan ini belum membuktikan bahwa ia tertarik pada solusi tertentu (Interest), menginginkan hasil solusi tersebut (Desire), atau berkomitmen memperbaikinya (Action).
+
+### Attention: menghubungkan masalah dengan kebutuhan target
+
+Attention bukan sekadar memperoleh balasan pesan. Dalam konteks TAIDA, pesan perlu menghubungkan issue dengan kepentingan target sehingga relevansinya dapat dipahami dan diperiksa. Pada kasus ini, hasil pengujian menunjukkan perbedaan antara perilaku game yang diharapkan (menu pause muncul ketika fitur digunakan) dan perilaku yang diamati (menu tidak muncul). Kedekatan deadline membuat perbedaan tersebut relevan bagi kesiapan game.
+
+Berikut pemisahan antara pengamatan, interpretasi, dan batas penalaran saya.
+
+| Unsur | Penerapan pada kasus | Batas penalaran |
+|---|---|---|
+| Pengamatan | Menu pause tidak muncul ketika fitur pause digunakan. | Belum menunjukkan penyebab teknis bug atau apakah bug selalu terjadi. |
+| Interpretasi | Fitur yang belum berfungsi dapat mengurangi kesiapan game sebelum pengumpulan. | Tidak berarti seluruh game gagal atau anggota terkait lalai. |
+| Validasi | Anggota terkait mengakui adanya bug melalui chat. | Pengakuan masalah bukan komitmen untuk memperbaiki sendiri. |
+| Constraint | Anggota sedang mempersiapkan demo tugas besar lain dan deadline OOP sudah dekat. | Kendala waktu tidak dapat disamakan dengan ketidakpedulian terhadap masalah. |
+| Tindak lanjut | Saya memperbaiki bug dan menu pause berhasil muncul. | Hasil tersebut tidak membuktikan seluruh fitur pause bebas dari bug lain. |
+
+Sebagai refleksi, pitch yang lebih operasional untuk situasi serupa dapat menggunakan format berikut (rancangan untuk latihan berikutnya, bukan kutipan chat asli):
+
+> Saat fitur pause digunakan, menu yang seharusnya tampil tidak muncul. Karena deadline sudah dekat, apakah kamu bisa mengonfirmasi perilaku ini? Kalau waktumu terbatas, kita bisa menentukan siapa yang menangani perbaikannya.
+
+Format tersebut memisahkan observasi dari dugaan penyebab, menghubungkan masalah dengan tujuan bersama, dan membuka kesempatan bagi target untuk mengklarifikasi atau menyampaikan kendala. Langkah reproduksi yang lengkap, kondisi pengujian, dan bukti tampilan dapat ditambahkan apabila tersedia.
+
+### PASK dan adaptasi terhadap respons
+
+| Dimensi | Mekanisme dalam kasus ini |
+|---|---|
+| Perception | Membedakan bug yang diamati dari asumsi mengenai penyebab teknis atau tanggung jawab personal. |
+| Attitude | Mempertimbangkan kesibukan anggota kelompok tanpa menyalahkannya atas keterbatasan waktu. |
+| Skill | Menyampaikan temuan melalui chat, menggunakan respons target sebagai dasar penilaian state, dan menyesuaikan tindak lanjut dengan situasi. |
+| Knowledge | Memanfaatkan pemahaman teknis untuk menguji game dan memperbaiki bug; rincian penyebab perlu ditelusuri melalui kode atau commit, bukan ditebak. |
+
+Adaptasi pada kasus ini terjadi pada tindakan setelah pitch: setelah masalah diakui, saya mempertimbangkan keterbatasan waktu anggota dan melakukan perbaikan sendiri. Adaptasi tersebut bukan bukti bahwa saya berhasil mengubah seluruh state TAIDA target. Keberhasilan teknis dan keberhasilan komunikasi perlu dievaluasi secara terpisah.
+
+### Alternatif pemilihan target dan tindak lanjut
+
+Alternatif berikut merupakan analisis setelah kejadian, bukan pilihan yang seluruhnya dibahas pada saat percakapan.
+
+| Alternatif | Manfaat | Risiko atau keterbatasan |
+|---|---|---|
+| Menghubungi anggota yang mengerjakan bagian terkait | Memungkinkan validasi langsung oleh person yang memahami kode. | Ketersediaan waktu anggota dapat membatasi tindak lanjut. |
+| Menyampaikan bug kepada seluruh kelompok | Meningkatkan visibilitas masalah dan membuka peluang bantuan. | Dapat menambah beban koordinasi atau menimbulkan kesan menyalahkan jika masalah belum diklarifikasi. |
+| Langsung memperbaiki tanpa menghubungi anggota terkait | Berpotensi menghemat waktu apabila penyebab telah dipahami. | Berisiko menimbulkan perubahan tumpang tindih atau kehilangan konteks kode. |
+| Mengonfirmasi masalah lalu mengambil alih perbaikan | Menggabungkan validasi masalah dengan tindakan yang sesuai keterbatasan waktu; mendekati tindakan yang saya lakukan. | Memerlukan kemampuan teknis dan koordinasi perubahan agar tidak mengganggu pekerjaan lain. |
+
+Dalam kondisi deadline dekat, pendekatan terakhir masuk akal karena saya dapat membantu memperbaiki masalah sementara anggota lain memiliki kesibukan. Akan tetapi, pendekatan ini tidak selalu terbaik. Untuk bug yang lebih kompleks atau berada di luar kemampuan saya, mengajak anggota terkait meninjau perubahan atau meminta bantuan tim dapat lebih tepat.
+
+### Evaluasi dan batas evidence
+
+Indikator komunikasi yang tersedia adalah pengakuan target terhadap bug, sedangkan indikator teknis adalah menu pause yang berhasil muncul setelah perbaikan. Screenshot chat dapat digunakan untuk memeriksa isi pesan dan respons; commit GitHub dapat digunakan untuk menelusuri perubahan kode. Karena keduanya belum dilampirkan, pembaca belum dapat memverifikasi secara independen rincian tersebut dari halaman ini. Tidak ada data pengujian regresi lengkap atau konfirmasi mengenai kesepakatan pembagian tanggung jawab yang dapat saya klaim dari cerita ini.
+
+Untuk latihan selanjutnya, ketika menemukan bug, saya akan mencatat kondisi awal, langkah reproduksi, hasil yang diharapkan, hasil aktual, dan bukti tampilan bila tersedia. Saya kemudian akan meminta target mengonfirmasi masalah dan kapasitas tindak lanjut. Setelah perbaikan, saya akan mengulangi langkah reproduksi dan mencatat hasilnya serta meminta pemeriksaan tambahan jika diperlukan. Rencana ini belum dilaksanakan sebagai prosedur formal pada pengalaman yang dilaporkan.
+
 ## Evidence dan refleksi
 
 - Screenshot chat mengenai penyampaian bug dan respons anggota kelompok tersedia.
 - Commit GitHub terkait perbaikan bug tersedia sebagai bukti tindak lanjut. Kedua bukti tersebut belum dilampirkan pada halaman ini.
 - Percakapan dirangkum berdasarkan ingatan, bukan ditulis sebagai transcript verbatim.
-- AI digunakan untuk menyusun dan memparafrasekan cerita yang saya berikan.
+- AI digunakan untuk menyusun dan memparafrasekan cerita yang saya berikan serta membantu mengembangkan analisis konseptual pada revisi ini. Alternatif, contoh pitch, dan rencana evaluasi merupakan hasil refleksi, bukan bukti percakapan atau pengujian tambahan.
 - Next practice: menyampaikan bug beserta langkah reproduksi dan mendiskusikan pembagian tanggung jawab perbaikan sejak awal.
 
 ## Self-assessment

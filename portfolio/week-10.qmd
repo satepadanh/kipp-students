@@ -35,6 +35,14 @@ Saya dan seorang teman berencana menonton film bersama. Kami berkuliah di kampus
 | Biaya transportasi menuju mal di tengah kota | Saya | Mempertimbangkan kembali lokasi pertemuan |
 | Penentuan lokasi dan waktu menonton | Saya dan teman | Memerlukan kesepakatan bersama |
 
+### Analisis prinsip desire–action gap dan authority
+
+Desire adalah keinginan terhadap hasil, sedangkan Action adalah pelaksanaan langkah untuk mencapai hasil tersebut. Dalam kasus ini, keinginan menonton sudah dimiliki kedua pihak sebelum diskusi. Hambatan bukan terutama kurangnya motivasi, melainkan ketidakcocokan alternatif awal dengan waktu dan kemampuan membayar perjalanan. Karena itu, mengulang ajakan menonton tanpa mengubah rencana tidak akan langsung mengatasi hambatan.
+
+Authority adalah kewenangan untuk mengambil keputusan, sedangkan responsibility adalah tanggung jawab melaksanakan keputusan. Saya berwenang menentukan batas biaya dan waktu saya sendiri, dan teman saya berwenang menentukan ketersediaan waktunya. Lokasi dan jadwal membutuhkan persetujuan bersama. Tidak satu pun pihak berwenang memutuskan bahwa pihak lain harus menginap atau mengeluarkan biaya di luar kemampuannya. Ketika muncul kendala pemesanan transportasi, tanggung jawab memesan dapat dialihkan kepada saya tanpa mengalihkan tanggung jawab pembayaran.
+
+Dalam kerangka PASK, perception membantu saya mengenali bahwa rencana belum layak, attitude mendorong penghargaan terhadap keterbatasan teman, skill digunakan untuk mengusulkan alternatif dan melakukan negosiasi, sedangkan knowledge berupa informasi jarak, waktu luang dan perkiraan ongkos membantu menilai kelayakan. Informasi biaya yang saya hitung merupakan dasar perubahan usulan, tetapi angka nominalnya tidak tercatat dalam refleksi ini.
+
 ## Options dan trade-off
 
 Diskusi dilakukan melalui telepon. Terdapat beberapa alternatif yang kami pertimbangkan sebelum mengambil keputusan.
@@ -47,6 +55,12 @@ Diskusi dilakukan melalui telepon. Terdapat beberapa alternatif yang kami pertim
 | Bertemu di mal yang berada kurang lebih di tengah antara kedua kos | Jarak lebih seimbang dan tidak perlu menginap | Keduanya tetap perlu mengatur transportasi dan waktu luang |
 
 Saya mengusulkan alternatif terakhir setelah mempertimbangkan biaya perjalanan. Teman saya menyetujuinya.
+
+### Mekanisme negosiasi dan pemilihan alternatif
+
+Posisi awal kami berbeda (lokasi dekat kos masing-masing), tetapi kepentingan dasarnya sama, yaitu dapat bertemu dan menonton tanpa mengabaikan kesibukan. Penolakan terhadap usulan menginap tidak berarti penolakan terhadap kegiatan menonton. Dengan memisahkan posisi dari kepentingan, diskusi dapat diarahkan pada cara lain untuk mencapai tujuan bersama.
+
+Usulan mal tengah kota menghilangkan kebutuhan menginap, tetapi belum memenuhi batas biaya saya. Usulan lokasi di antara kedua kos kemudian mengurangi ketimpangan jarak secara relatif. Lokasi di tengah bukan jaminan ongkos sama atau paling murah karena tarif dan akses kendaraan dapat berbeda; bukti yang tersedia hanya bahwa pilihan tersebut diterima dan akhirnya dilaksanakan. Alternatif lain yang dapat dipertimbangkan pada kesempatan berikutnya adalah menunda kegiatan sampai jadwal lebih longgar atau membandingkan biaya beberapa bioskop sebelum memilih. Kedua alternatif tambahan ini merupakan refleksi, bukan opsi yang saya ingat telah dibahas saat itu.
 
 ## Agreement eksplisit
 
@@ -63,6 +77,12 @@ Ketika menjalankan rencana, teman saya mengalami kendala dalam memesan transport
 
 Adaptasi ini tidak mengubah tujuan utama maupun pembagian biaya yang menjadi tanggung jawab masing-masing. Pada akhirnya kami berhasil bertemu dan menonton film bersama.
 
+### Evaluasi agreement dan adaptasi
+
+Agreement berbeda dari sekadar menyetujui sebuah gagasan karena menetapkan apa yang dilakukan, siapa yang bertanggung jawab, dan kapan kegiatan dijalankan. Pada kasus ini, lokasi dan jadwal disepakati, sementara pemesanan transportasi awalnya menjadi tanggung jawab masing-masing. Kesepakatan cukup untuk menghasilkan tindakan meskipun tidak dituangkan dalam dokumen formal. Namun, tanggal, jam, biaya maksimum, dan aturan jika terjadi kendala belum terdokumentasi sehingga pihak ketiga tidak dapat memeriksa rincian tersebut.
+
+Kendala pemesanan transportasi menguji kelayakan kesepakatan pada tahap pelaksanaan. Saya membantu melakukan pemesanan, sementara teman tetap membayar ongkosnya. Adaptasi tersebut mengubah cara pelaksanaan tanpa mengubah tujuan dan pembagian biaya. Keberhasilan bertemu dan menonton adalah indikator tindakan yang lebih kuat daripada sekadar persetujuan melalui telepon, tetapi tidak membuktikan bahwa lokasi tersebut paling ekonomis atau bahwa kedua pihak memiliki tingkat kepuasan yang sama.
+
 ## Evidence, AI, dan refleksi
 
 - Evidence utama adalah pelaksanaan kegiatan menonton film bersama berdasarkan ingatan saya.
@@ -71,6 +91,20 @@ Adaptasi ini tidak mengubah tujuan utama maupun pembagian biaya yang menjadi tan
 - Next practice: membandingkan estimasi biaya transportasi sejak awal dan mempersiapkan alternatif jika terjadi kendala pemesanan.
 
 Saya belajar bahwa keinginan yang sama belum tentu menghasilkan tindakan apabila hambatan masing-masing belum dipertimbangkan. Kesepakatan yang feasible perlu memperhatikan kondisi kedua pihak dan tetap fleksibel saat muncul kendala baru.
+
+### Jejak bukti dan batas penalaran
+
+| Pengamatan berdasarkan ingatan | Interpretasi prinsip | Batas bukti |
+|---|---|---|
+| Kedua usulan menginap tidak dapat dilaksanakan | Desire sudah ada, tetapi waktu menjadi barrier | Tidak ada rekaman telepon atau rincian jadwal |
+| Saya menghitung biaya menuju mal tengah kota dan mengusulkan lokasi lain | Informasi baru memicu adaptasi opsi | Tidak ada angka ongkos pembanding yang dilampirkan |
+| Kami menyepakati lokasi dan waktu luang bersama | Agreement dibentuk oleh pihak yang memiliki authority | Tidak ada catatan tanggal dan jam spesifik |
+| Saya membantu memesan kendaraan dan teman membayar ongkosnya | Adaptasi responsibility tanpa mengubah pembagian biaya | Tidak ada bukti transaksi yang dilampirkan |
+| Kami benar-benar menonton bersama | Action terlaksana menurut ingatan saya | Tidak ada dokumentasi independen atau pengukuran kepuasan |
+
+### Rencana next practice
+
+Untuk kegiatan berikutnya, saya akan memeriksa estimasi perjalanan kedua pihak sebelum menentukan lokasi, menyepakati jam dan lokasi melalui pesan tertulis, serta menetapkan alternatif apabila kendaraan tidak tersedia. Sebelum keberangkatan, masing-masing dapat mengonfirmasi kesiapan transportasi; apabila biaya atau jadwal tidak lagi sesuai, kami dapat meninjau kembali kesepakatan tanpa memaksakan rencana awal. Setelah kegiatan, evaluasi sederhana dapat memeriksa apakah kegiatan terlaksana, biaya masih sesuai batas masing-masing, dan apakah ada kendala yang perlu diantisipasi pada kesempatan berikutnya. Ini adalah rencana latihan, bukan tindakan atau hasil evaluasi yang telah dilakukan.
 
 ## Self-assessment
 

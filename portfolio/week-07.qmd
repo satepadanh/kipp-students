@@ -54,17 +54,81 @@ Pembagian ini menjadi gambaran konkret mengenai cara solusi diterapkan dalam str
 
 ## Response, hidden concern, dan adaptation
 
-Anggota kelompok menyetujui usulan tersebut. Respons ini menunjukkan bahwa mereka tidak hanya memahami masalah ketergantungan pekerjaan, tetapi juga menerima solusi yang ditawarkan (state Interest menuju Agreement).
+Anggota kelompok menyetujui usulan tersebut. Respons ini menunjukkan penerimaan terhadap solusi yang ditawarkan dan menjadi indikasi Interest menuju Agreement. Pemahaman dan motivasi masing-masing anggota tidak diukur secara terpisah.
 
 Selain pengelompokan package, terdapat pertimbangan mengenai keadilan dalam menentukan siapa yang memperoleh setiap bagian pengerjaan. Tidak ada keberatan spesifik yang saya ingat, tetapi kelompok akhirnya menggunakan spin wheel untuk menentukan pembagian tersebut secara acak agar adil.
 
 Pembagian tugas yang telah disepakati kemudian benar-benar digunakan dalam pengerjaan game. Meskipun pengelompokan package bertujuan mengurangi ketergantungan, integrasi dan koordinasi antarbagian masih diperlukan.
 
+## Analisis prinsip KIPP
+
+### Problem–solution fit dan mekanisme Interest
+
+Dalam TAIDA, Attention menunjukkan bahwa target menyadari relevansi masalah, sedangkan Interest muncul ketika target mulai mempertimbangkan solusi karena hubungan antara masalah, mekanisme, dan manfaatnya dapat dipahami. Dengan demikian, sebuah pitch tidak cukup hanya menyebutkan pembagian tugas; pitch perlu menjelaskan mengapa pembagian tersebut dapat membantu target mencapai tujuannya.
+
+Pada kasus ini, target saya adalah tiga anggota kelompok lain yang bersama-sama bertanggung jawab menyelesaikan game Nangor-Blast. Mereka memiliki kepentingan langsung terhadap kelancaran pengerjaan dan kewenangan untuk menyepakati pembagian tugas. Saya mengidentifikasi ketergantungan pekerjaan sebagai potensi hambatan, bukan sebagai keterlambatan yang sudah diukur. Usulan pengelompokan package merupakan solution hypothesis: apabila pekerjaan yang berkaitan dikelompokkan, sebagian koordinasi antaranggota dapat dialihkan menjadi koordinasi dalam pekerjaan satu anggota.
+
+| Feature | Mechanism | Benefit yang diharapkan | Value bagi target | Batas |
+|---|---|---|---|---|
+| Pengelompokan package berdasarkan keterkaitan | Satu anggota menangani beberapa komponen terkait sehingga keputusan internal dapat dibuat tanpa selalu menunggu anggota lain. | Mengurangi sebagian ketergantungan dan waktu tunggu. | Otonomi dalam mengerjakan bagian sendiri. | Ketergantungan lintas kelompok package tetap ada. |
+| Empat bagian pengerjaan | Tanggung jawab dibagi sehingga pekerjaan dapat berlangsung paralel. | Mengurangi kemungkinan satu anggota menjadi pusat seluruh pekerjaan. | Progres kelompok lebih mudah dikelola. | Banyaknya package tidak selalu sebanding dengan kompleksitas atau beban kerja. |
+| Spin wheel | Penentuan anggota untuk setiap bagian dilakukan secara acak. | Mengurangi kesan pilih kasih dalam penetapan bagian. | Keadilan prosedural dalam keputusan kelompok. | Pengacakan tidak menjamin kesetaraan beban atau kecocokan keterampilan. |
+
+Pengelompokan player, input, dan powerups, misalnya, memungkinkan satu anggota menyesuaikan interaksi antara masukan pemain dan perilaku pemain. Namun, player tetap perlu berinteraksi dengan map atau bomb yang berada pada kelompok pengerjaan lain. Karena itu, manfaat usulan bersifat pengurangan sebagian ketergantungan, bukan penghapusan seluruh kebutuhan koordinasi. Agar mekanisme tersebut berjalan, anggota tetap perlu menyepakati kontrak antarkomponen dan melakukan integrasi.
+
+### Pemilihan repertoire, language, dan state
+
+Saya menggunakan chat kelompok dan alasan singkat mengenai waktu tunggu. Bahasa tersebut sesuai dengan konteks rekan sesama mahasiswa yang telah memahami proyek. Saya tidak perlu menjelaskan seluruh teori modularitas untuk menunjukkan relevansi usulan. Pembagian konkret ke empat bagian memberikan gambaran penerapan, tetapi bukan demonstrasi bahwa waktu pengerjaan telah berkurang.
+
+| Tahap | Bukti atau pengamatan | Interpretasi dan batas |
+|---|---|---|
+| Target | Usulan disampaikan kepada anggota kelompok. | Mereka relevan dan dapat menentukan pembagian tugas bersama. |
+| Attention | Alasan usulan adalah potensi saling menunggu. | Masalah menjadi dasar pitch; belum ada bukti terpisah mengenai kapan masing-masing anggota menyadarinya. |
+| Interest | Anggota menerima usulan pembagian package. | Persetujuan mendukung interpretasi bahwa solusi dianggap layak, tetapi tidak mengungkap motivasi setiap anggota secara pasti. |
+| Desire | Manfaat yang ditawarkan adalah pekerjaan lebih mandiri. | Manfaat merupakan value yang diusulkan; keinginan personal setiap anggota tidak dikonfirmasi secara terpisah. |
+| Action dan Agreement | Kelompok membagi pekerjaan melalui spin wheel dan menggunakan pembagian tersebut. | Terdapat keputusan dan pelaksanaan nyata, tetapi efisiensinya belum diukur. |
+
+Tahapan tersebut tidak harus tampak sebagai lima percakapan terpisah. Saya menggunakan respons yang tersedia untuk menilai perubahan state secara terbatas, tanpa menganggap bahwa persetujuan kelompok membuktikan seluruh proses internal setiap anggota.
+
+### Hidden concern dan adaptation
+
+Pertimbangan keadilan dalam menentukan penanggung jawab berbeda dari persoalan ketergantungan teknis. Solusi awal menjawab cara mengelompokkan pekerjaan, sedangkan spin wheel menjawab cara mengalokasikan kelompok pekerjaan kepada anggota. Penggunaan spin wheel menunjukkan adanya penyesuaian mekanisme pembagian, tetapi saya tidak mengingat keberatan tertentu atau pertanyaan yang secara langsung mengungkap hidden concern. Oleh karena itu, saya tidak menyimpulkan bahwa setiap anggota semula merasa pembagian tidak adil.
+
+Dalam latihan berikutnya, saya dapat menguji concern tersebut melalui pertanyaan seperti: “Apakah pembagian ini sudah sesuai dengan perkiraan beban dan kemampuan masing-masing? Adakah bagian yang perlu disesuaikan sebelum kita mengundi?” Pertanyaan ini adalah rancangan perbaikan, bukan kutipan percakapan asli. Apabila muncul keberatan, kelompok dapat memperbaiki cakupan bagian terlebih dahulu, kemudian menentukan cara alokasi yang diterima bersama.
+
+### PASK dalam problem–solution pitch
+
+| Dimensi | Penerapan dan mekanisme |
+|---|---|
+| Perception | Mengidentifikasi ketergantungan package sebagai potensi hambatan struktural, bukan langsung menganggap anggota lain akan bekerja lambat. |
+| Attitude | Menempatkan kelancaran kerja dan keadilan kelompok sebagai kepentingan bersama, bukan memaksakan bagian yang menguntungkan diri sendiri. |
+| Skill | Menghubungkan alasan usulan dengan pembagian konkret melalui bahasa yang dipahami anggota, kemudian mempertimbangkan respons kelompok. |
+| Knowledge | Menggunakan pemahaman hubungan antarkomponen untuk menyusun kelompok pekerjaan; pemahaman ini tetap perlu diuji melalui integrasi dan perubahan kebutuhan proyek. |
+
+### Alternatif solusi dan trade-off
+
+Alternatif berikut merupakan refleksi setelah kejadian, bukan daftar opsi yang seluruhnya dibicarakan kelompok.
+
+| Alternatif | Kelebihan | Keterbatasan |
+|---|---|---|
+| Membagi setiap package secara terpisah | Tanggung jawab setiap package jelas. | Koordinasi antarpemilik package berpotensi lebih sering. |
+| Membagi berdasarkan fitur yang saling berkaitan (pendekatan yang digunakan) | Sebagian pekerjaan dapat dilakukan paralel dan keputusan internal lebih mandiri. | Pembagian tidak menghapus dependensi lintas bagian. |
+| Membagi berdasarkan keterampilan atau preferensi | Dapat menyesuaikan tugas dengan kompetensi anggota. | Bagian tertentu mungkin diminati beberapa orang, sedangkan bagian lain tidak diminati. |
+| Mengelompokkan package, menilai beban, lalu menyepakati alokasi | Mempertimbangkan keterkaitan teknis sekaligus keadilan substantif. | Membutuhkan diskusi tambahan dan perkiraan kompleksitas sebelum pengerjaan. |
+
+Pendekatan yang digunakan cukup praktis untuk kelompok empat orang karena menghasilkan keputusan yang dapat segera diterapkan. Namun, apabila kompleksitas tiap bagian sangat berbeda, saya akan mempertimbangkan penyeimbangan beban sebelum menggunakan pengacakan. Keadilan prosedural tidak selalu menghasilkan pembagian beban yang adil secara substantif.
+
+### Evaluasi evidence dan rencana pemeriksaan
+
+Bukti komunikasi yang saya laporkan adalah persetujuan anggota melalui chat dan penerapan pembagian tugas. Bukti chat belum dilampirkan, sehingga pembaca belum dapat memeriksa isi dan urutan respons secara independen melalui halaman ini. Penerapan pembagian mendukung kesimpulan bahwa usulan diterima, tetapi tidak cukup untuk membuktikan penghematan waktu atau peningkatan produktivitas. Tidak ada data pembanding waktu tunggu sebelum dan sesudah pembagian yang tersedia pada pengalaman ini.
+
+Untuk proyek berikutnya, saya akan memetakan dependensi antarkomponen dan memperkirakan kompleksitas sebelum menyampaikan usulan. Saya akan meminta anggota memeriksa pembagian tersebut sebelum menentukan penanggung jawab. Setelah satu checkpoint pengerjaan, kelompok dapat mencatat pekerjaan yang tertahan karena dependensi, durasi hambatan jika tersedia, serta kebutuhan redistribusi tugas. Hasil catatan tersebut dapat menjadi dasar untuk menyesuaikan solusi. Rencana ini belum dilaksanakan sebagai pengukuran formal pada proyek yang dilaporkan.
+
 ## Evidence, AI, dan refleksi
 
 - Percakapan mengenai usulan dan pembagian tugas dilakukan melalui chat. Bukti chat tersedia, tetapi belum dilampirkan.
 - Pembagian package diterapkan dalam pengerjaan tugas besar.
-- AI digunakan untuk menyusun dan memparafrasekan cerita yang saya berikan.
+- AI digunakan untuk menyusun dan memparafrasekan cerita yang saya berikan serta membantu memperluas analisis konseptual dalam revisi. Alternatif solusi, pertanyaan lanjutan, dan rencana evaluasi merupakan refleksi atau rancangan, bukan bukti tambahan dari kejadian asli.
 - Next practice: selain mempertimbangkan hubungan antar-package, memperkirakan beban kerja setiap bagian dan menentukan interface antarbagian lebih awal.
 
 ## Self-assessment
