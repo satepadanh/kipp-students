@@ -291,6 +291,14 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#target-map" id="toc-target-map" class="nav-link" data-scroll-target="#target-map">Target map</a></li>
   <li><a href="#attention-pitch" id="toc-attention-pitch" class="nav-link" data-scroll-target="#attention-pitch">Attention pitch</a></li>
   <li><a href="#response-dan-state-assessment" id="toc-response-dan-state-assessment" class="nav-link" data-scroll-target="#response-dan-state-assessment">Response dan state assessment</a></li>
+  <li><a href="#analisis-prinsip-komunikasi" id="toc-analisis-prinsip-komunikasi" class="nav-link" data-scroll-target="#analisis-prinsip-komunikasi">Analisis prinsip komunikasi</a>
+  <ul class="collapse">
+  <li><a href="#target-relevance-authority-dan-state" id="toc-target-relevance-authority-dan-state" class="nav-link" data-scroll-target="#target-relevance-authority-dan-state">Target: relevance, authority, dan state</a></li>
+  <li><a href="#attention-menghubungkan-masalah-dengan-kebutuhan-target" id="toc-attention-menghubungkan-masalah-dengan-kebutuhan-target" class="nav-link" data-scroll-target="#attention-menghubungkan-masalah-dengan-kebutuhan-target">Attention: menghubungkan masalah dengan kebutuhan target</a></li>
+  <li><a href="#pask-dan-adaptasi-terhadap-respons" id="toc-pask-dan-adaptasi-terhadap-respons" class="nav-link" data-scroll-target="#pask-dan-adaptasi-terhadap-respons">PASK dan adaptasi terhadap respons</a></li>
+  <li><a href="#alternatif-pemilihan-target-dan-tindak-lanjut" id="toc-alternatif-pemilihan-target-dan-tindak-lanjut" class="nav-link" data-scroll-target="#alternatif-pemilihan-target-dan-tindak-lanjut">Alternatif pemilihan target dan tindak lanjut</a></li>
+  <li><a href="#evaluasi-dan-batas-evidence" id="toc-evaluasi-dan-batas-evidence" class="nav-link" data-scroll-target="#evaluasi-dan-batas-evidence">Evaluasi dan batas evidence</a></li>
+  </ul></li>
   <li><a href="#evidence-dan-refleksi" id="toc-evidence-dan-refleksi" class="nav-link" data-scroll-target="#evidence-dan-refleksi">Evidence dan refleksi</a></li>
   <li><a href="#self-assessment-1" id="toc-self-assessment-1" class="nav-link" data-scroll-target="#self-assessment-1">Self-assessment</a></li>
   </ul>
@@ -514,13 +522,152 @@ ul.task-list li input[type="checkbox"] {
 <p>Anggota kelompok tersebut menyetujui bahwa terdapat bug pada menu pause. Respons ini menunjukkan bahwa masalah telah mendapatkan perhatian dan diakui oleh target (state Attention).</p>
 <p>Namun, saat itu anggota tersebut sedang sibuk dengan demo tugas besar lain, sedangkan deadline tugas besar OOP sudah sangat dekat. Saya menyesuaikan tindakan dengan kondisi tersebut dan mengambil alih perbaikan bug agar pengerjaan game tidak terhambat. Setelah diperbaiki, menu pause berhasil muncul kembali.</p>
 </section>
+<section id="analisis-prinsip-komunikasi" class="level2">
+<h2 class="anchored" data-anchor-id="analisis-prinsip-komunikasi">Analisis prinsip komunikasi</h2>
+<section id="target-relevance-authority-dan-state" class="level3">
+<h3 class="anchored" data-anchor-id="target-relevance-authority-dan-state">Target: relevance, authority, dan state</h3>
+<p>Pemilihan target dalam TAIDA tidak hanya didasarkan pada siapa yang mudah dihubungi. Relevance menunjukkan hubungan person dengan masalah, sedangkan authority menunjukkan kapasitasnya untuk memvalidasi masalah, mengambil keputusan, atau melakukan tindakan. Dalam kasus Nangor-Blast, anggota yang mengerjakan bagian terkait memiliki pengalaman teknis yang relevan untuk memeriksa bug. Ia menjadi target awal yang lebih tepat daripada seluruh kelompok karena konfirmasi teknis diperlukan sebelum menentukan tindak lanjut. Namun, tanggung jawab atas suatu bagian kode tidak selalu berarti bahwa anggota tersebut mempunyai waktu untuk memperbaikinya saat itu.</p>
+<p>Current state sebelum percakapan merupakan dugaan sementara. Saya mengetahui bahwa menu pause tidak muncul saat fitur digunakan, tetapi belum mengetahui apakah anggota tersebut sudah menyadarinya. Persetujuannya setelah menerima pesan memberi dasar untuk menyimpulkan bahwa masalah telah diakui. Persetujuan ini belum membuktikan bahwa ia tertarik pada solusi tertentu (Interest), menginginkan hasil solusi tersebut (Desire), atau berkomitmen memperbaikinya (Action).</p>
+</section>
+<section id="attention-menghubungkan-masalah-dengan-kebutuhan-target" class="level3">
+<h3 class="anchored" data-anchor-id="attention-menghubungkan-masalah-dengan-kebutuhan-target">Attention: menghubungkan masalah dengan kebutuhan target</h3>
+<p>Attention bukan sekadar memperoleh balasan pesan. Dalam konteks TAIDA, pesan perlu menghubungkan issue dengan kepentingan target sehingga relevansinya dapat dipahami dan diperiksa. Pada kasus ini, hasil pengujian menunjukkan perbedaan antara perilaku game yang diharapkan (menu pause muncul ketika fitur digunakan) dan perilaku yang diamati (menu tidak muncul). Kedekatan deadline membuat perbedaan tersebut relevan bagi kesiapan game.</p>
+<p>Berikut pemisahan antara pengamatan, interpretasi, dan batas penalaran saya.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Unsur</th>
+<th>Penerapan pada kasus</th>
+<th>Batas penalaran</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Pengamatan</td>
+<td>Menu pause tidak muncul ketika fitur pause digunakan.</td>
+<td>Belum menunjukkan penyebab teknis bug atau apakah bug selalu terjadi.</td>
+</tr>
+<tr class="even">
+<td>Interpretasi</td>
+<td>Fitur yang belum berfungsi dapat mengurangi kesiapan game sebelum pengumpulan.</td>
+<td>Tidak berarti seluruh game gagal atau anggota terkait lalai.</td>
+</tr>
+<tr class="odd">
+<td>Validasi</td>
+<td>Anggota terkait mengakui adanya bug melalui chat.</td>
+<td>Pengakuan masalah bukan komitmen untuk memperbaiki sendiri.</td>
+</tr>
+<tr class="even">
+<td>Constraint</td>
+<td>Anggota sedang mempersiapkan demo tugas besar lain dan deadline OOP sudah dekat.</td>
+<td>Kendala waktu tidak dapat disamakan dengan ketidakpedulian terhadap masalah.</td>
+</tr>
+<tr class="odd">
+<td>Tindak lanjut</td>
+<td>Saya memperbaiki bug dan menu pause berhasil muncul.</td>
+<td>Hasil tersebut tidak membuktikan seluruh fitur pause bebas dari bug lain.</td>
+</tr>
+</tbody>
+</table>
+<p>Sebagai refleksi, pitch yang lebih operasional untuk situasi serupa dapat menggunakan format berikut (rancangan untuk latihan berikutnya, bukan kutipan chat asli):</p>
+<blockquote class="blockquote">
+<p>Saat fitur pause digunakan, menu yang seharusnya tampil tidak muncul. Karena deadline sudah dekat, apakah kamu bisa mengonfirmasi perilaku ini? Kalau waktumu terbatas, kita bisa menentukan siapa yang menangani perbaikannya.</p>
+</blockquote>
+<p>Format tersebut memisahkan observasi dari dugaan penyebab, menghubungkan masalah dengan tujuan bersama, dan membuka kesempatan bagi target untuk mengklarifikasi atau menyampaikan kendala. Langkah reproduksi yang lengkap, kondisi pengujian, dan bukti tampilan dapat ditambahkan apabila tersedia.</p>
+</section>
+<section id="pask-dan-adaptasi-terhadap-respons" class="level3">
+<h3 class="anchored" data-anchor-id="pask-dan-adaptasi-terhadap-respons">PASK dan adaptasi terhadap respons</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Dimensi</th>
+<th>Mekanisme dalam kasus ini</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Perception</td>
+<td>Membedakan bug yang diamati dari asumsi mengenai penyebab teknis atau tanggung jawab personal.</td>
+</tr>
+<tr class="even">
+<td>Attitude</td>
+<td>Mempertimbangkan kesibukan anggota kelompok tanpa menyalahkannya atas keterbatasan waktu.</td>
+</tr>
+<tr class="odd">
+<td>Skill</td>
+<td>Menyampaikan temuan melalui chat, menggunakan respons target sebagai dasar penilaian state, dan menyesuaikan tindak lanjut dengan situasi.</td>
+</tr>
+<tr class="even">
+<td>Knowledge</td>
+<td>Memanfaatkan pemahaman teknis untuk menguji game dan memperbaiki bug; rincian penyebab perlu ditelusuri melalui kode atau commit, bukan ditebak.</td>
+</tr>
+</tbody>
+</table>
+<p>Adaptasi pada kasus ini terjadi pada tindakan setelah pitch: setelah masalah diakui, saya mempertimbangkan keterbatasan waktu anggota dan melakukan perbaikan sendiri. Adaptasi tersebut bukan bukti bahwa saya berhasil mengubah seluruh state TAIDA target. Keberhasilan teknis dan keberhasilan komunikasi perlu dievaluasi secara terpisah.</p>
+</section>
+<section id="alternatif-pemilihan-target-dan-tindak-lanjut" class="level3">
+<h3 class="anchored" data-anchor-id="alternatif-pemilihan-target-dan-tindak-lanjut">Alternatif pemilihan target dan tindak lanjut</h3>
+<p>Alternatif berikut merupakan analisis setelah kejadian, bukan pilihan yang seluruhnya dibahas pada saat percakapan.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Alternatif</th>
+<th>Manfaat</th>
+<th>Risiko atau keterbatasan</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Menghubungi anggota yang mengerjakan bagian terkait</td>
+<td>Memungkinkan validasi langsung oleh person yang memahami kode.</td>
+<td>Ketersediaan waktu anggota dapat membatasi tindak lanjut.</td>
+</tr>
+<tr class="even">
+<td>Menyampaikan bug kepada seluruh kelompok</td>
+<td>Meningkatkan visibilitas masalah dan membuka peluang bantuan.</td>
+<td>Dapat menambah beban koordinasi atau menimbulkan kesan menyalahkan jika masalah belum diklarifikasi.</td>
+</tr>
+<tr class="odd">
+<td>Langsung memperbaiki tanpa menghubungi anggota terkait</td>
+<td>Berpotensi menghemat waktu apabila penyebab telah dipahami.</td>
+<td>Berisiko menimbulkan perubahan tumpang tindih atau kehilangan konteks kode.</td>
+</tr>
+<tr class="even">
+<td>Mengonfirmasi masalah lalu mengambil alih perbaikan</td>
+<td>Menggabungkan validasi masalah dengan tindakan yang sesuai keterbatasan waktu; mendekati tindakan yang saya lakukan.</td>
+<td>Memerlukan kemampuan teknis dan koordinasi perubahan agar tidak mengganggu pekerjaan lain.</td>
+</tr>
+</tbody>
+</table>
+<p>Dalam kondisi deadline dekat, pendekatan terakhir masuk akal karena saya dapat membantu memperbaiki masalah sementara anggota lain memiliki kesibukan. Akan tetapi, pendekatan ini tidak selalu terbaik. Untuk bug yang lebih kompleks atau berada di luar kemampuan saya, mengajak anggota terkait meninjau perubahan atau meminta bantuan tim dapat lebih tepat.</p>
+</section>
+<section id="evaluasi-dan-batas-evidence" class="level3">
+<h3 class="anchored" data-anchor-id="evaluasi-dan-batas-evidence">Evaluasi dan batas evidence</h3>
+<p>Indikator komunikasi yang tersedia adalah pengakuan target terhadap bug, sedangkan indikator teknis adalah menu pause yang berhasil muncul setelah perbaikan. Screenshot chat dapat digunakan untuk memeriksa isi pesan dan respons; commit GitHub dapat digunakan untuk menelusuri perubahan kode. Karena keduanya belum dilampirkan, pembaca belum dapat memverifikasi secara independen rincian tersebut dari halaman ini. Tidak ada data pengujian regresi lengkap atau konfirmasi mengenai kesepakatan pembagian tanggung jawab yang dapat saya klaim dari cerita ini.</p>
+<p>Untuk latihan selanjutnya, ketika menemukan bug, saya akan mencatat kondisi awal, langkah reproduksi, hasil yang diharapkan, hasil aktual, dan bukti tampilan bila tersedia. Saya kemudian akan meminta target mengonfirmasi masalah dan kapasitas tindak lanjut. Setelah perbaikan, saya akan mengulangi langkah reproduksi dan mencatat hasilnya serta meminta pemeriksaan tambahan jika diperlukan. Rencana ini belum dilaksanakan sebagai prosedur formal pada pengalaman yang dilaporkan.</p>
+</section>
+</section>
 <section id="evidence-dan-refleksi" class="level2">
 <h2 class="anchored" data-anchor-id="evidence-dan-refleksi">Evidence dan refleksi</h2>
 <ul>
 <li>Screenshot chat mengenai penyampaian bug dan respons anggota kelompok tersedia.</li>
 <li>Commit GitHub terkait perbaikan bug tersedia sebagai bukti tindak lanjut. Kedua bukti tersebut belum dilampirkan pada halaman ini.</li>
 <li>Percakapan dirangkum berdasarkan ingatan, bukan ditulis sebagai transcript verbatim.</li>
-<li>AI digunakan untuk menyusun dan memparafrasekan cerita yang saya berikan.</li>
+<li>AI digunakan untuk menyusun dan memparafrasekan cerita yang saya berikan serta membantu mengembangkan analisis konseptual pada revisi ini. Alternatif, contoh pitch, dan rencana evaluasi merupakan hasil refleksi, bukan bukti percakapan atau pengujian tambahan.</li>
 <li>Next practice: menyampaikan bug beserta langkah reproduksi dan mendiskusikan pembagian tanggung jawab perbaikan sejak awal.</li>
 </ul>
 </section>
